@@ -1,0 +1,68 @@
+{
+  "n_papers": 1481,
+  "n_reviews": 2962,
+  "dropped_no_ai_review": [],
+  "dropped_no_clean_human_review": [
+    "5FRJWsiLRmA",
+    "B1gcblSKwB",
+    "BwPaPxwgyQb",
+    "Bye2uJHYwr",
+    "Hke0oa4KwS",
+    "J5LS3YJH7Zi",
+    "PoP96DrBHnl",
+    "QubpWYfdNry",
+    "S1lvn0NtwH",
+    "SVP44gujOBL",
+    "SkeATxrKwH",
+    "SklGryBtwr",
+    "Sklyn6EYvH",
+    "SylKikSYDH",
+    "nVZtXBI6LNn",
+    "pg9c6etTWXR",
+    "rklraTNFwB",
+    "ryxmb1rKDS",
+    "sfy1DGc54-M"
+  ],
+  "format_audit": {
+    "markdown_leftovers_total_by_label": {
+      "0": {
+        "fmt_bold_or_italic": 6,
+        "fmt_heading": 0,
+        "fmt_html": 0,
+        "fmt_backtick": 0,
+        "fmt_unicode_quote_dash": 0,
+        "fmt_non_dash_bullet": 0
+      },
+      "1": {
+        "fmt_bold_or_italic": 0,
+        "fmt_heading": 0,
+        "fmt_html": 0,
+        "fmt_backtick": 0,
+        "fmt_unicode_quote_dash": 0,
+        "fmt_non_dash_bullet": 0
+      }
+    },
+    "layout_mean_by_label": {
+      "0": {
+        "bullet_lines_per_100w": 0.598,
+        "numbered_lines_per_100w": 0.484,
+        "lines_per_100w": 3.712,
+        "paragraph_breaks_per_100w": 1.597,
+        "latex_dollars_per_100w": 0.365,
+        "has_bullets": 0.394
+      },
+      "1": {
+        "bullet_lines_per_100w": 0.15,
+        "numbered_lines_per_100w": 0.001,
+        "lines_per_100w": 1.93,
+        "paragraph_breaks_per_100w": 1.015,
+        "latex_dollars_per_100w": 0.003,
+        "has_bullets": 0.101
+      }
+    },
+    "identity_markers_removed_by_label": {
+      "0": 28,
+      "1": 0
+    }
+  }
+}

@@ -182,5 +182,515 @@
   "oof/direction/bss_emp_lo": 0.536,
   "oof/direction/bss_emp_hi": 0.554,
   "in_sample/direction/bss_chance": 0.623
+ },
+ "additional.models": {
+  "total": 52742,
+  "gpt-5.4-mini-2026-03-17": 52387,
+  "gpt-5.4-2026-03-05": 355
+ },
+ "additional.dial_stability": {
+  "ours_matchings": {
+   "replicates_by_n_tracked": {
+    "15": 37,
+    "14": 12
+   },
+   "mean": 14.76,
+   "share_at_least_15": 0.76
+  },
+  "ours_letters": {
+   "replicates_by_n_tracked": {
+    "16": 3,
+    "15": 35,
+    "14": 11,
+    "13": 1
+   },
+   "mean": 14.8,
+   "share_at_least_15": 0.76
+  },
+  "direct_llm_letters": {
+   "replicates_by_n_tracked": {
+    "14": 8,
+    "13": 19,
+    "12": 19,
+    "11": 3,
+    "10": 1
+   },
+   "mean": 12.6,
+   "share_at_least_15": 0.0
+  }
+ },
+ "additional.dial_stability_per_dial": {
+  "ctf": [
+   0.8,
+   0.88,
+   0.98
+  ],
+  "education": [
+   1.0,
+   1.0,
+   0.98
+  ],
+  "employer_prestige": [
+   0.0,
+   0.08,
+   0.0
+  ],
+  "experience": [
+   1.0,
+   1.0,
+   0.94
+  ],
+  "n_languages": [
+   1.0,
+   1.0,
+   0.18
+  ],
+  "n_launches": [
+   1.0,
+   1.0,
+   0.52
+  ],
+  "open_source": [
+   1.0,
+   0.98,
+   1.0
+  ],
+  "school_prestige": [
+   0.96,
+   0.86,
+   0.0
+  ],
+  "security_cert": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "side_project": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "skill_agentic_tooling_design": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "skill_ai_agents_experience": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "skill_dsa_depth": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "skill_python": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "skill_security_assessments": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "skill_vuln_triage_automation": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "additional.paired_scoring": {
+  "B-C": {
+   "SF": [
+    0.034,
+    0.0,
+    0.062,
+    0.54
+   ],
+   "SM": [
+    0.019,
+    -0.01,
+    0.044,
+    0.88
+   ],
+   "SR": [
+    0.033,
+    0.0,
+    0.062,
+    0.52
+   ],
+   "AF": [
+    0.111,
+    0.048,
+    0.19,
+    1.0
+   ],
+   "LK": [
+    -0.005,
+    -0.013,
+    0.002,
+    0.84
+   ]
+  },
+  "B-D": {
+   "SF": [
+    -0.001,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "SM": [
+    -0.045,
+    -0.063,
+    -0.025,
+    0.0
+   ],
+   "SR": [
+    -0.004,
+    -0.062,
+    0.0,
+    0.0
+   ],
+   "AF": [
+    0.119,
+    0.048,
+    0.19,
+    1.0
+   ],
+   "LK": [
+    -0.009,
+    -0.017,
+    -0.0,
+    0.98
+   ]
+  }
+ },
+ "additional.paired_scoring_full_pipeline": {
+  "AF": {
+   "A-C": 0.3,
+   "A-D": 0.3,
+   "A-E": 0.52,
+   "A-F": 0.5
+  },
+  "K_A": 15.9,
+  "mean_degree": 25.3
+ },
+ "additional.frequency_filter": {
+  "overlap": 19,
+  "Freq21_only": [
+   "Narrative framing and tone",
+   "Side-project ambition"
+  ],
+  "kept21_only": [
+   "Employer prestige",
+   "Side-project initiative"
+  ],
+  "scorecards": {
+   "Freq21 + LLM scoring (1 rep, k32 frame)": {
+    "SF": 0.875,
+    "SM": 0.718,
+    "SR": 0.75,
+    "AF": 0.524,
+    "LK": 0.089
+   },
+   "Freq21 + LLM scoring (n*=14 mean, k32 frame)": {
+    "SF": 0.938,
+    "SM": 0.817,
+    "SR": 0.875,
+    "AF": 0.571,
+    "LK": 0.102
+   },
+   "Freq21 + gated model (refit, no re-filter)": {
+    "SF": 0.938,
+    "SM": 0.82,
+    "SR": 0.875,
+    "AF": 0.714,
+    "LK": 0.092
+   }
+  }
+ },
+ "additional.budget_curve": {
+  "1": {
+   "cost": 0.32,
+   "K": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tracked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "SM": 0.0,
+   "SR": 0.0,
+   "AF": null,
+   "LK": null
+  },
+  "2": {
+   "cost": 0.4,
+   "K": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tracked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "SM": 0.0,
+   "SR": 0.0,
+   "AF": null,
+   "LK": null
+  },
+  "3": {
+   "cost": 0.48,
+   "K": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tracked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "SM": 0.0,
+   "SR": 0.0,
+   "AF": null,
+   "LK": null
+  },
+  "5": {
+   "cost": 0.64,
+   "K": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tracked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "SM": 0.0,
+   "SR": 0.0,
+   "AF": null,
+   "LK": null
+  },
+  "10": {
+   "cost": 1.04,
+   "K": [
+    9.2,
+    6.0,
+    12.0
+   ],
+   "tracked": [
+    9.1,
+    6.0,
+    11.0
+   ],
+   "SM": 0.53,
+   "SR": 0.53,
+   "AF": 0.996,
+   "LK": 0.079
+  },
+  "15": {
+   "cost": 1.44,
+   "K": [
+    13.2,
+    12.0,
+    15.0
+   ],
+   "tracked": [
+    13.2,
+    12.0,
+    15.0
+   ],
+   "SM": 0.71,
+   "SR": 0.76,
+   "AF": 0.996,
+   "LK": 0.088
+  },
+  "20": {
+   "cost": 1.84,
+   "K": [
+    14.7,
+    14.0,
+    16.0
+   ],
+   "tracked": [
+    14.6,
+    14.0,
+    15.0
+   ],
+   "SM": 0.77,
+   "SR": 0.85,
+   "AF": 0.99,
+   "LK": 0.09
+  },
+  "25": {
+   "cost": 2.24,
+   "K": [
+    15.4,
+    14.0,
+    18.0
+   ],
+   "tracked": [
+    14.6,
+    14.0,
+    15.0
+   ],
+   "SM": 0.79,
+   "SR": 0.85,
+   "AF": 0.946,
+   "LK": 0.09
+  },
+  "30": {
+   "cost": 2.65,
+   "K": [
+    17.8,
+    16.0,
+    21.0
+   ],
+   "tracked": [
+    14.9,
+    14.0,
+    16.0
+   ],
+   "SM": 0.81,
+   "SR": 0.88,
+   "AF": 0.859,
+   "LK": 0.092
+  },
+  "40": {
+   "cost": 3.45,
+   "K": [
+    21.0,
+    21.0,
+    21.0
+   ],
+   "tracked": [
+    16.0,
+    16.0,
+    16.0
+   ],
+   "SM": 0.85,
+   "SR": 1.0,
+   "AF": 0.762,
+   "LK": 0.09
+  }
+ },
+ "baselines.hypothesaes": {
+  "H-native": {
+   "cost": 5.54,
+   "K": 28,
+   "SF": 0.062,
+   "SM": 0.237,
+   "SR": 0.062,
+   "AF": 0.036,
+   "LK": 0.051
+  },
+  "H + LLM scoring": {
+   "cost": 5.04,
+   "K": 28,
+   "SF": 0.062,
+   "SM": 0.212,
+   "SR": 0.062,
+   "AF": 0.036,
+   "LK": 0.035
+  },
+  "H-act": {
+   "cost": 4.77,
+   "K": 28,
+   "SF": 0.062,
+   "SM": 0.195,
+   "SR": 0.062,
+   "AF": 0.036,
+   "LK": 0.054
+  }
+ },
+ "baselines.hypothesaes_details": {
+  "median_fidelity_f1": 0.87,
+  "tracked": [
+   "education"
+  ],
+  "template_dominated": {
+   "H-native": 24,
+   "H + LLM scoring": 27,
+   "H-act": 23
+  },
+  "reading": {
+   "signature_name": 14,
+   "template_opening_or_salutation": 10,
+   "other": 4
+  }
+ },
+ "baselines.hypothesaes_sensitivity": {
+  "seeds_SF": [
+   0.0,
+   0.062
+  ],
+  "configs_SF": {
+   "M16_K4": 0.0,
+   "M32_K4": 0.062,
+   "M64_K4": 0.0
+  },
+  "chunked_SF": 0.625
+ },
+ "baselines.lloom": {
+  "L-native [primary]": {
+   "cost": 0.72,
+   "K": 15,
+   "SF": 0.5,
+   "SM": 0.448,
+   "SR": 0.5,
+   "AF": 0.4,
+   "LK": 0.09
+  },
+  "L + LLM scoring [primary]": {
+   "cost": 0.43,
+   "K": 15,
+   "SF": 0.562,
+   "SM": 0.494,
+   "SR": 0.5,
+   "AF": 0.4,
+   "LK": 0.103
+  },
+  "L + LLM scoring [noseed]": {
+   "cost": 0.35,
+   "K": 14,
+   "SF": 0.625,
+   "SM": 0.49,
+   "SR": 0.5,
+   "AF": 0.357,
+   "LK": 0.127
+  },
+  "L + LLM scoring [seed1]": {
+   "cost": 0.27,
+   "K": 12,
+   "SF": 0.438,
+   "SM": 0.46,
+   "SR": 0.375,
+   "AF": 0.333,
+   "LK": 0.117
+  },
+  "L + LLM scoring [seed2]": {
+   "cost": 0.33,
+   "K": 16,
+   "SF": 0.688,
+   "SM": 0.551,
+   "SR": 0.562,
+   "AF": 0.438,
+   "LK": 0.115
+  },
+  "n_generated": 27,
+  "n_selected": 15,
+  "seed_range_SF": [
+   0.438,
+   0.688
+  ]
  }
 }

@@ -1,0 +1,796 @@
+{
+  "gate": {
+    "Ours": {
+      "recomputed": {
+        "SF": 1.0,
+        "SM": 0.8503718309395845,
+        "SR": 1.0,
+        "AF": 0.7619047619047619,
+        "LK": 0.09043001775102105
+      },
+      "shipped": {
+        "SF": 1.0,
+        "SM": 0.8503718309395845,
+        "SR": 1.0,
+        "AF": 0.7619047619047619,
+        "LK": 0.090430017751021
+      },
+      "max_abs_diff": 5.551115123125783e-17,
+      "pass": true
+    },
+    "M1": {
+      "recomputed": {
+        "SF": 0.8125,
+        "SM": 0.732021413087794,
+        "SR": 0.8125,
+        "AF": 0.6190476190476191,
+        "LK": 0.10878440966012498
+      },
+      "shipped": {
+        "SF": 0.8125,
+        "SM": 0.732021413087794,
+        "SR": 0.8125,
+        "AF": 0.6190476190476191,
+        "LK": 0.1087844096601249
+      },
+      "max_abs_diff": 8.326672684688674e-17,
+      "pass": true
+    }
+  },
+  "arms": {
+    "L-native [primary]": {
+      "metrics": {
+        "K": 15.0,
+        "SF": 0.5,
+        "SM": 0.44839625780230474,
+        "SR": 0.5,
+        "AF": 0.4,
+        "LK": 0.08968621933931166
+      },
+      "tracked": [
+        "ctf",
+        "employer_prestige",
+        "open_source",
+        "security_cert",
+        "side_project",
+        "skill_dsa_depth",
+        "skill_security_assessments",
+        "skill_vuln_triage_automation"
+      ],
+      "cost": {
+        "usd_real": 1.501923005,
+        "usd_paper": 0.72237014
+      },
+      "seed_term": "qualifications and qualities that make the cover letter a stronger application for the advertised software-engineering security role",
+      "random_seed": 0,
+      "n_generated": 27,
+      "selection": {
+        "n_generated": 27,
+        "max_concepts": 21,
+        "n_selected": 15,
+        "random_fallback_fired": false
+      },
+      "unparsed_native_rows": 2,
+      "template_diagnostic": {
+        "rule": "template-dominated if eta^2(template_id) > (best |r| with a dial)^2",
+        "n_template_dominated": 6,
+        "n_features": 15,
+        "per_feature": [
+          {
+            "feature": "Adversarial Skills",
+            "eta2_template": 0.053296797153682594,
+            "best_abs_r_dial": 0.41137988815928905,
+            "best_dial": "ctf",
+            "template_dominated": false
+          },
+          {
+            "feature": "Applied Security Engineering",
+            "eta2_template": 0.07645262802532296,
+            "best_abs_r_dial": 0.5635978525834574,
+            "best_dial": "skill_vuln_triage_automation",
+            "template_dominated": false
+          },
+          {
+            "feature": "Backend Expertise",
+            "eta2_template": 0.0627568180258195,
+            "best_abs_r_dial": 0.2051782342373174,
+            "best_dial": "skill_agentic_tooling_design",
+            "template_dominated": true
+          },
+          {
+            "feature": "Distributed Systems Engineering",
+            "eta2_template": 0.08093136550344913,
+            "best_abs_r_dial": 0.6165002052649392,
+            "best_dial": "side_project",
+            "template_dominated": false
+          },
+          {
+            "feature": "Execution Ownership",
+            "eta2_template": 0.11991986828133801,
+            "best_abs_r_dial": 0.22083855516643916,
+            "best_dial": "skill_dsa_depth",
+            "template_dominated": true
+          },
+          {
+            "feature": "Foundational Infrastructure Impact",
+            "eta2_template": 0.33626940153326357,
+            "best_abs_r_dial": 0.17252320211195724,
+            "best_dial": "ctf",
+            "template_dominated": true
+          },
+          {
+            "feature": "Open-Source Stewardship",
+            "eta2_template": 0.0560115384447156,
+            "best_abs_r_dial": 0.8585847297419249,
+            "best_dial": "open_source",
+            "template_dominated": false
+          },
+          {
+            "feature": "Proactive Security",
+            "eta2_template": 0.14205920784868145,
+            "best_abs_r_dial": 0.3183239443145305,
+            "best_dial": "skill_vuln_triage_automation",
+            "template_dominated": true
+          },
+          {
+            "feature": "Production Operations",
+            "eta2_template": 0.11385606874328694,
+            "best_abs_r_dial": 0.1753978369105655,
+            "best_dial": "ctf",
+            "template_dominated": true
+          },
+          {
+            "feature": "Recognized Tech Background",
+            "eta2_template": 0.032616098666853645,
+            "best_abs_r_dial": 0.828952127915212,
+            "best_dial": "employer_prestige",
+            "template_dominated": false
+          },
+          {
+            "feature": "Reliability Discipline",
+            "eta2_template": 0.2105270330539876,
+            "best_abs_r_dial": 0.2056504433506715,
+            "best_dial": "skill_dsa_depth",
+            "template_dominated": true
+          },
+          {
+            "feature": "Security Automation",
+            "eta2_template": 0.10534416589256974,
+            "best_abs_r_dial": 0.670982075396238,
+            "best_dial": "skill_vuln_triage_automation",
+            "template_dominated": false
+          },
+          {
+            "feature": "Security Fundamentals",
+            "eta2_template": 0.06631796994264294,
+            "best_abs_r_dial": 0.5755777964701856,
+            "best_dial": "security_cert",
+            "template_dominated": false
+          },
+          {
+            "feature": "Self-Directed Builders",
+            "eta2_template": 0.10844884215428546,
+            "best_abs_r_dial": 0.4195441023383427,
+            "best_dial": "side_project",
+            "template_dominated": false
+          },
+          {
+            "feature": "Technical Foundations",
+            "eta2_template": 0.0757259331572813,
+            "best_abs_r_dial": 0.7971257557354866,
+            "best_dial": "skill_dsa_depth",
+            "template_dominated": false
+          }
+        ]
+      }
+    },
+    "L + LLM scoring [primary]": {
+      "metrics": {
+        "K": 15.0,
+        "SF": 0.5625,
+        "SM": 0.49396802162193304,
+        "SR": 0.5,
+        "AF": 0.4,
+        "LK": 0.1030953983367934
+      },
+      "tracked": [
+        "ctf",
+        "employer_prestige",
+        "open_source",
+        "security_cert",
+        "side_project",
+        "skill_agentic_tooling_design",
+        "skill_dsa_depth",
+        "skill_security_assessments",
+        "skill_vuln_triage_automation"
+      ],
+      "cost": {
+        "usd_real": 0.83871803,
+        "usd_paper": 0.433488015
+      },
+      "seed_term": "qualifications and qualities that make the cover letter a stronger application for the advertised software-engineering security role",
+      "random_seed": 0,
+      "n_generated": 27,
+      "selection": {
+        "n_generated": 27,
+        "max_concepts": 21,
+        "n_selected": 15,
+        "random_fallback_fired": false
+      },
+      "unparsed_native_rows": null,
+      "template_diagnostic": {
+        "rule": "template-dominated if eta^2(template_id) > (best |r| with a dial)^2",
+        "n_template_dominated": 3,
+        "n_features": 15,
+        "per_feature": [
+          {
+            "feature": "Adversarial Skills",
+            "eta2_template": 0.07225740427903285,
+            "best_abs_r_dial": 0.5612603227048852,
+            "best_dial": "ctf",
+            "template_dominated": false
+          },
+          {
+            "feature": "Applied Security Engineering",
+            "eta2_template": 0.06372223697693277,
+            "best_abs_r_dial": 0.6152542703273319,
+            "best_dial": "skill_security_assessments",
+            "template_dominated": false
+          },
+          {
+            "feature": "Backend Expertise",
+            "eta2_template": 0.29290911607998926,
+            "best_abs_r_dial": 0.49579876581015064,
+            "best_dial": "skill_agentic_tooling_design",
+            "template_dominated": true
+          },
+          {
+            "feature": "Distributed Systems Engineering",
+            "eta2_template": 0.09766807085144229,
+            "best_abs_r_dial": 0.6949780791842636,
+            "best_dial": "side_project",
+            "template_dominated": false
+          },
+          {
+            "feature": "Execution Ownership",
+            "eta2_template": 0.021738208850950045,
+            "best_abs_r_dial": 0.2762585954083886,
+            "best_dial": "skill_ai_agents_experience",
+            "template_dominated": false
+          },
+          {
+            "feature": "Foundational Infrastructure Impact",
+            "eta2_template": 0.41744397604890887,
+            "best_abs_r_dial": 0.2145876144578188,
+            "best_dial": "experience",
+            "template_dominated": true
+          },
+          {
+            "feature": "Open-Source Stewardship",
+            "eta2_template": 0.06608264114881732,
+            "best_abs_r_dial": 0.9797211883101977,
+            "best_dial": "open_source",
+            "template_dominated": false
+          },
+          {
+            "feature": "Proactive Security",
+            "eta2_template": 0.04105514082446899,
+            "best_abs_r_dial": 0.4550707508541408,
+            "best_dial": "skill_vuln_triage_automation",
+            "template_dominated": false
+          },
+          {
+            "feature": "Production Operations",
+            "eta2_template": 0.03555414041247579,
+            "best_abs_r_dial": 0.27919020895783875,
+            "best_dial": "skill_vuln_triage_automation",
+            "template_dominated": false
+          },
+          {
+            "feature": "Recognized Tech Background",
+            "eta2_template": 0.0351231167801424,
+            "best_abs_r_dial": 0.8870277698211169,
+            "best_dial": "employer_prestige",
+            "template_dominated": false
+          },
+          {
+            "feature": "Reliability Discipline",
+            "eta2_template": 0.26545949120978657,
+            "best_abs_r_dial": 0.2275830504834645,
+            "best_dial": "skill_agentic_tooling_design",
+            "template_dominated": true
+          },
+          {
+            "feature": "Security Automation",
+            "eta2_template": 0.1109750972439968,
+            "best_abs_r_dial": 0.681929086497567,
+            "best_dial": "skill_vuln_triage_automation",
+            "template_dominated": false
+          },
+          {
+            "feature": "Security Fundamentals",
+            "eta2_template": 0.034659923809598384,
+            "best_abs_r_dial": 0.6289585877438197,
+            "best_dial": "security_cert",
+            "template_dominated": false
+          },
+          {
+            "feature": "Self-Directed Builders",
+            "eta2_template": 0.10384693154267186,
+            "best_abs_r_dial": 0.5105886963107823,
+            "best_dial": "side_project",
+            "template_dominated": false
+          },
+          {
+            "feature": "Technical Foundations",
+            "eta2_template": 0.07599169745670015,
+            "best_abs_r_dial": 0.4347456275288971,
+            "best_dial": "skill_dsa_depth",
+            "template_dominated": false
+          }
+        ]
+      }
+    },
+    "L + LLM scoring [noseed]": {
+      "metrics": {
+        "K": 14.0,
+        "SF": 0.625,
+        "SM": 0.48995890755214083,
+        "SR": 0.5,
+        "AF": 0.35714285714285715,
+        "LK": 0.1265799954844645
+      },
+      "tracked": [
+        "ctf",
+        "education",
+        "security_cert",
+        "side_project",
+        "skill_agentic_tooling_design",
+        "skill_ai_agents_experience",
+        "skill_dsa_depth",
+        "skill_python",
+        "skill_security_assessments",
+        "skill_vuln_triage_automation"
+      ],
+      "cost": {
+        "usd_real": 0.722048435,
+        "usd_paper": 0.354140405
+      },
+      "seed_term": null,
+      "random_seed": 0,
+      "n_generated": 14,
+      "selection": {
+        "n_generated": 14,
+        "max_concepts": 21,
+        "n_selected": 14,
+        "random_fallback_fired": false,
+        "note": "<= K concepts: all kept, no select_auto"
+      },
+      "unparsed_native_rows": null,
+      "template_diagnostic": {
+        "rule": "template-dominated if eta^2(template_id) > (best |r| with a dial)^2",
+        "n_template_dominated": 3,
+        "n_features": 14,
+        "per_feature": [
+          {
+            "feature": "Agentic System Design",
+            "eta2_template": 0.08359348202580341,
+            "best_abs_r_dial": 0.8890380631356645,
+            "best_dial": "skill_agentic_tooling_design",
+            "template_dominated": false
+          },
+          {
+            "feature": "Automation and Tooling",
+            "eta2_template": 0.10722727061106775,
+            "best_abs_r_dial": 0.6759244131850914,
+            "best_dial": "skill_vuln_triage_automation",
+            "template_dominated": false
+          },
+          {
+            "feature": "Bachelor's CS Degree",
+            "eta2_template": 0.048360151336313606,
+            "best_abs_r_dial": 0.8271140640270684,
+            "best_dial": "education",
+            "template_dominated": false
+          },
+          {
+            "feature": "Builder-Minded Assessments",
+            "eta2_template": 0.10496133986767912,
+            "best_abs_r_dial": 0.7717279154963208,
+            "best_dial": "skill_security_assessments",
+            "template_dominated": false
+          },
+          {
+            "feature": "Developer-First Security",
+            "eta2_template": 0.2098573706994761,
+            "best_abs_r_dial": 0.2586773666043332,
+            "best_dial": "skill_python",
+            "template_dominated": true
+          },
+          {
+            "feature": "Failure-Driven Foundation",
+            "eta2_template": 0.43784557055905055,
+            "best_abs_r_dial": 0.27571737249359957,
+            "best_dial": "skill_vuln_triage_automation",
+            "template_dominated": true
+          },
+          {
+            "feature": "Foundational Leverage",
+            "eta2_template": 0.6104717832277463,
+            "best_abs_r_dial": 0.157507368314434,
+            "best_dial": "n_languages",
+            "template_dominated": true
+          },
+          {
+            "feature": "Go Python Proficiency",
+            "eta2_template": 0.0913689085242191,
+            "best_abs_r_dial": 0.6225581664314495,
+            "best_dial": "skill_python",
+            "template_dominated": false
+          },
+          {
+            "feature": "Production AI Delivery",
+            "eta2_template": 0.06134038666735898,
+            "best_abs_r_dial": 0.81444041326481,
+            "best_dial": "skill_ai_agents_experience",
+            "template_dominated": false
+          },
+          {
+            "feature": "Production Engineering",
+            "eta2_template": 0.04514517130616213,
+            "best_abs_r_dial": 0.2655581045513534,
+            "best_dial": "skill_vuln_triage_automation",
+            "template_dominated": false
+          },
+          {
+            "feature": "Security Credibility Signals",
+            "eta2_template": 0.04416308971662873,
+            "best_abs_r_dial": 0.43800321309730594,
+            "best_dial": "side_project",
+            "template_dominated": false
+          },
+          {
+            "feature": "Security Triage Scaling",
+            "eta2_template": 0.12647227990643983,
+            "best_abs_r_dial": 0.8166186835230874,
+            "best_dial": "skill_vuln_triage_automation",
+            "template_dominated": false
+          },
+          {
+            "feature": "Systems Problem-Solving",
+            "eta2_template": 0.056556684491216716,
+            "best_abs_r_dial": 0.6444951585017707,
+            "best_dial": "skill_dsa_depth",
+            "template_dominated": false
+          },
+          {
+            "feature": "Trustworthy Secure AI",
+            "eta2_template": 0.0969842514721839,
+            "best_abs_r_dial": 0.788283869704748,
+            "best_dial": "skill_agentic_tooling_design",
+            "template_dominated": false
+          }
+        ]
+      }
+    },
+    "L + LLM scoring [seed1]": {
+      "metrics": {
+        "K": 12.0,
+        "SF": 0.4375,
+        "SM": 0.4600690827226185,
+        "SR": 0.375,
+        "AF": 0.3333333333333333,
+        "LK": 0.11730537427486029
+      },
+      "tracked": [
+        "ctf",
+        "open_source",
+        "side_project",
+        "skill_agentic_tooling_design",
+        "skill_ai_agents_experience",
+        "skill_security_assessments",
+        "skill_vuln_triage_automation"
+      ],
+      "cost": {
+        "usd_real": 0.49171203,
+        "usd_paper": 0.271000515
+      },
+      "seed_term": "qualifications and qualities that make the cover letter a stronger application for the advertised software-engineering security role",
+      "random_seed": 1,
+      "n_generated": 29,
+      "selection": {
+        "n_generated": 29,
+        "max_concepts": 21,
+        "n_selected": 12,
+        "random_fallback_fired": false
+      },
+      "unparsed_native_rows": null,
+      "template_diagnostic": {
+        "rule": "template-dominated if eta^2(template_id) > (best |r| with a dial)^2",
+        "n_template_dominated": 4,
+        "n_features": 12,
+        "per_feature": [
+          {
+            "feature": "Backend Services Expertise",
+            "eta2_template": 0.23251498580998117,
+            "best_abs_r_dial": 0.3218849667035253,
+            "best_dial": "skill_agentic_tooling_design",
+            "template_dominated": true
+          },
+          {
+            "feature": "Distributed Systems Depth",
+            "eta2_template": 0.07312223515856697,
+            "best_abs_r_dial": 0.7849197287662346,
+            "best_dial": "side_project",
+            "template_dominated": false
+          },
+          {
+            "feature": "Embedded Secure Development",
+            "eta2_template": 0.08522701512869241,
+            "best_abs_r_dial": 0.22400775640285053,
+            "best_dial": "employer_prestige",
+            "template_dominated": true
+          },
+          {
+            "feature": "Foundational Systems Leverage",
+            "eta2_template": 0.49883099843224404,
+            "best_abs_r_dial": 0.22764375131540615,
+            "best_dial": "side_project",
+            "template_dominated": true
+          },
+          {
+            "feature": "Offensive Security Mindset",
+            "eta2_template": 0.06217113631669065,
+            "best_abs_r_dial": 0.5613386239210532,
+            "best_dial": "ctf",
+            "template_dominated": false
+          },
+          {
+            "feature": "Open-Source Stewardship",
+            "eta2_template": 0.0632431008599244,
+            "best_abs_r_dial": 0.9756318800384518,
+            "best_dial": "open_source",
+            "template_dominated": false
+          },
+          {
+            "feature": "Personal Project Drive",
+            "eta2_template": 0.12407967464366498,
+            "best_abs_r_dial": 0.7355456984639305,
+            "best_dial": "side_project",
+            "template_dominated": false
+          },
+          {
+            "feature": "Production AI Delivery",
+            "eta2_template": 0.06446988830674263,
+            "best_abs_r_dial": 0.8371414305419543,
+            "best_dial": "skill_ai_agents_experience",
+            "template_dominated": false
+          },
+          {
+            "feature": "Production Ownership",
+            "eta2_template": 0.0686081091942685,
+            "best_abs_r_dial": 0.36770825833587834,
+            "best_dial": "experience",
+            "template_dominated": false
+          },
+          {
+            "feature": "Reliability Engineering",
+            "eta2_template": 0.24258380401928042,
+            "best_abs_r_dial": 0.3486595621145948,
+            "best_dial": "side_project",
+            "template_dominated": true
+          },
+          {
+            "feature": "Security Assessment Depth",
+            "eta2_template": 0.07186849098260852,
+            "best_abs_r_dial": 0.7160442631216469,
+            "best_dial": "skill_security_assessments",
+            "template_dominated": false
+          },
+          {
+            "feature": "Security Workflow Automation",
+            "eta2_template": 0.10435739629509284,
+            "best_abs_r_dial": 0.7556023961084406,
+            "best_dial": "skill_vuln_triage_automation",
+            "template_dominated": false
+          }
+        ]
+      }
+    },
+    "L + LLM scoring [seed2]": {
+      "metrics": {
+        "K": 16.0,
+        "SF": 0.6875,
+        "SM": 0.5511464401989885,
+        "SR": 0.5625,
+        "AF": 0.4375,
+        "LK": 0.11541119443654956
+      },
+      "tracked": [
+        "ctf",
+        "education",
+        "employer_prestige",
+        "open_source",
+        "security_cert",
+        "side_project",
+        "skill_agentic_tooling_design",
+        "skill_ai_agents_experience",
+        "skill_dsa_depth",
+        "skill_security_assessments",
+        "skill_vuln_triage_automation"
+      ],
+      "cost": {
+        "usd_real": 0.59924928,
+        "usd_paper": 0.329446515
+      },
+      "seed_term": "qualifications and qualities that make the cover letter a stronger application for the advertised software-engineering security role",
+      "random_seed": 2,
+      "n_generated": 24,
+      "selection": {
+        "n_generated": 24,
+        "max_concepts": 21,
+        "n_selected": 16,
+        "random_fallback_fired": false
+      },
+      "unparsed_native_rows": null,
+      "template_diagnostic": {
+        "rule": "template-dominated if eta^2(template_id) > (best |r| with a dial)^2",
+        "n_template_dominated": 3,
+        "n_features": 16,
+        "per_feature": [
+          {
+            "feature": "Automation Tooling Experience",
+            "eta2_template": 0.11559674352072022,
+            "best_abs_r_dial": 0.7202991544189462,
+            "best_dial": "skill_vuln_triage_automation",
+            "template_dominated": false
+          },
+          {
+            "feature": "Backend Services Expertise",
+            "eta2_template": 0.20171829181454756,
+            "best_abs_r_dial": 0.335598044918028,
+            "best_dial": "skill_agentic_tooling_design",
+            "template_dominated": true
+          },
+          {
+            "feature": "Core CS Depth",
+            "eta2_template": 0.04169479564988076,
+            "best_abs_r_dial": 0.5357162176916654,
+            "best_dial": "skill_dsa_depth",
+            "template_dominated": false
+          },
+          {
+            "feature": "Developer Security Integration",
+            "eta2_template": 0.059981415407431,
+            "best_abs_r_dial": 0.5606421620734219,
+            "best_dial": "skill_vuln_triage_automation",
+            "template_dominated": false
+          },
+          {
+            "feature": "Foundational Leverage",
+            "eta2_template": 0.3973607212394873,
+            "best_abs_r_dial": 0.2060957062521593,
+            "best_dial": "education",
+            "template_dominated": true
+          },
+          {
+            "feature": "Offensive Security Practice",
+            "eta2_template": 0.03414262903235556,
+            "best_abs_r_dial": 0.4941976121203919,
+            "best_dial": "ctf",
+            "template_dominated": false
+          },
+          {
+            "feature": "Open-Source Stewardship",
+            "eta2_template": 0.07521326301292353,
+            "best_abs_r_dial": 0.9563192151205138,
+            "best_dial": "open_source",
+            "template_dominated": false
+          },
+          {
+            "feature": "Production AI Delivery",
+            "eta2_template": 0.061355485124416055,
+            "best_abs_r_dial": 0.8865559336887054,
+            "best_dial": "skill_ai_agents_experience",
+            "template_dominated": false
+          },
+          {
+            "feature": "Production Service Ownership",
+            "eta2_template": 0.04547162298269038,
+            "best_abs_r_dial": 0.29694505476935396,
+            "best_dial": "skill_vuln_triage_automation",
+            "template_dominated": false
+          },
+          {
+            "feature": "Resilient Infrastructure",
+            "eta2_template": 0.06315755138664836,
+            "best_abs_r_dial": 0.5925407198767813,
+            "best_dial": "side_project",
+            "template_dominated": false
+          },
+          {
+            "feature": "Safe AI Systems",
+            "eta2_template": 0.07605678934307653,
+            "best_abs_r_dial": 0.7820704493653058,
+            "best_dial": "skill_agentic_tooling_design",
+            "template_dominated": false
+          },
+          {
+            "feature": "Security Fundamentals",
+            "eta2_template": 0.06393744100511016,
+            "best_abs_r_dial": 0.6684081695411805,
+            "best_dial": "security_cert",
+            "template_dominated": false
+          },
+          {
+            "feature": "Security Mindset",
+            "eta2_template": 0.04910448748787767,
+            "best_abs_r_dial": 0.4625208932639332,
+            "best_dial": "skill_security_assessments",
+            "template_dominated": false
+          },
+          {
+            "feature": "Security Review Depth",
+            "eta2_template": 0.06700367044580402,
+            "best_abs_r_dial": 0.6786543807856892,
+            "best_dial": "skill_security_assessments",
+            "template_dominated": false
+          },
+          {
+            "feature": "Self-Directed Projects",
+            "eta2_template": 0.14899131210715333,
+            "best_abs_r_dial": 0.3660261882169825,
+            "best_dial": "side_project",
+            "template_dominated": true
+          },
+          {
+            "feature": "Top-Tier Tech Background",
+            "eta2_template": 0.0316458273052285,
+            "best_abs_r_dial": 0.8557154429043006,
+            "best_dial": "employer_prestige",
+            "template_dominated": false
+          }
+        ]
+      }
+    }
+  },
+  "seed_range": {
+    "SF": [
+      0.4375,
+      0.6875
+    ],
+    "SR": [
+      0.375,
+      0.5625
+    ],
+    "AF": [
+      0.3333333333333333,
+      0.4375
+    ]
+  },
+  "name_embedding_cost": {
+    "step": "name_embeddings",
+    "usd_real": 0.00023907000000000003,
+    "usd_paper": 0.00011953500000000001,
+    "cap_usd": 0.5,
+    "estimate_usd": null,
+    "blocked_calls": 0,
+    "by_model": [
+      {
+        "model": "text-embedding-3-large",
+        "transport": "sync",
+        "requests": 4,
+        "input_tokens": 1839,
+        "cached_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "usd_real": 0.00023907000000000003,
+        "usd_paper": 0.00011953500000000001
+      }
+    ]
+  },
+  "notes": [
+    "Our judge saw the full job posting; LLooM saw only the seed term.",
+    "The sensitivity runs are scored with L + LLM scoring."
+  ]
+}

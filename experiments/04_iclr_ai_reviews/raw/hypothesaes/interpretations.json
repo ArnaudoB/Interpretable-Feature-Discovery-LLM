@@ -1,0 +1,198 @@
+{
+  "interpretations": {
+    "23": [
+      "The review is written as concrete author-facing feedback, giving a checklist of specific requested revisions/clarifications (e.g., more baselines, extra experimental details, notation or wording fixes) rather than only a high-level overall assessment.",
+      "the review explicitly argues that the paper is not yet publishable because its contribution/novelty is too weak or insufficiently validated, often citing missing baselines/ablations or only marginal empirical gains",
+      "the review explicitly says the paper’s novelty/original contribution is insufficient or too incremental compared with prior work, and uses that as the main reason for rejection"
+    ],
+    "7": [
+      "The review discusses a paper whose main theme is causal/explainable/disentangled modeling or a clinically/biologically motivated ML application (e.g., medical or protein data), rather than a generic optimization/architecture/compression method.",
+      "the review centers on a paper that claims a structured or interpretable internal representation/decomposition (such as disentangled latent spaces, identifiable confounders, class selectivity, or target/background contributions) and explicitly questions whether the experiments truly demonstrate that claimed structure",
+      "The review is split into multiple explicit labeled sections that separate a paper summary from the critique and a closing verdict (e.g., headers like 'Summary of the paper'/'Main review'/'Summary of the review' or 'Pros'/'Cons'/'Overall')."
+    ],
+    "55": [
+      "the review repeatedly criticizes the paper for leaving key methodological details underexplained, asking for clarification of specific technical details such as equations, algorithm updates, notation, or the role of individual components",
+      "The review centers on missing or unclear technical exposition, explicitly complaining that equations, notation, algorithm steps, or training objectives are insufficiently described or hard to follow.",
+      "the review repeatedly cites exact manuscript locations (e.g., specific equations, figures, sections, tables, pages, or appendix/supplement) to ask for clarifications or point out missing/incorrect details"
+    ],
+    "52": [
+      "The review is about a reinforcement-learning/control/decision-making method and is explicitly critical that the contribution is insufficiently justified or not clearly novel (e.g., weak theory, unclear motivation, or inadequate empirical support).",
+      "The review explicitly discusses reward/utility-based decision-making methods, mentioning constructs such as a utility or reward function, Q/value learning or value iteration, regret, or policy optimization.",
+      "The review is primarily about a reinforcement-learning or tree-search paper and repeatedly uses RL-specific jargon/acronyms such as policy, Q/value function, MDP, regret, offline RL, or MCTS/UCT."
+    ],
+    "53": [
+      "a checklist-style list of detailed clarification questions about experimental/setup details (e.g., datasets, hyperparameters, tables/figures), usually written as numbered or bulleted points",
+      "The review centers on multiple concrete clarification requests about experimental or implementation details (e.g., preprocessing, data splits, hyperparameters, fusion/missing-modality settings), often presented as a list of specific questions/comments.",
+      "the review summarizes the paper and then lists concrete clarification requests about experimental protocol details—such as baselines, dataset splits, hyperparameters, preprocessing, or runtime"
+    ],
+    "60": [
+      "The review is about a paper whose core contribution changes how spatial/geometric structure is represented in a neural network—for example via scattering features, shuffling/removing late-layer spatial layout, spherical/graph/manifold convolutions, deformable kernels, or reshaping a 1-D waveform into a 2-D grid.",
+      "the review is primarily about a neural-network architecture paper for convolutional/spatial signal processing, explicitly discussing concrete building blocks such as CNN/convolution layers, kernels or filters, pooling/receptive fields, or sampling grids",
+      "After summarizing the paper, the review gives an overall positive or accept-leaning assessment and frames its criticisms mainly as concrete requests for extra experiments/ablations or clearer justification of design choices."
+    ],
+    "34": [
+      "The review contains multiple concrete, paper-specific technical nitpicks or questions tied to exact details such as a named loss term, theorem assumption, algorithm step, or specific table/figure result.",
+      "the review is predominantly critical, devoting most of its content to weaknesses/concerns and specific requested clarifications or extra experiments, with little emphasis on strengths",
+      "The review grounds its criticism in specific paper artifacts—explicitly referring to equations, theorems/lemmas, tables/figures, or named benchmarks/results."
+    ],
+    "12": [
+      "formatted as a structured review with explicit top-level headers such as 'Summary of the paper:' followed by 'Main review:' (often also 'Summary of the review:')",
+      "the review is explicitly organized with section headers in the NeurIPS-style template: 'Summary of the paper:', 'Main review:', and a concluding 'Summary of the review:'",
+      "the review is explicitly divided into three labeled sections: 'Summary of the paper', 'Main review', and 'Summary of the review'"
+    ],
+    "17": [
+      "The review explicitly says the paper/idea is interesting or promising, then asks for clearer exposition and stronger ablations/analysis to isolate which components or design choices actually drive the reported gains.",
+      "A detailed, constructive weak-accept style review: it begins with a technical summary of the paper, then gives paper-specific requests for more clarification/ablations/analysis while still describing the work as interesting, solid, or promising.",
+      "the method summary focuses on learned representations/embeddings for structured or geometric domains (e.g., disentangled latents, knowledge-graph/entity embeddings, spherical/manifold features, protein geometry, or user-item embeddings)"
+    ],
+    "32": [
+      "the review itself is written in awkward, non-fluent English, with multiple obvious grammar/spelling mistakes in the reviewer's own text",
+      "The review itself is written in noticeably non-fluent English, with repeated grammatical mistakes and awkward phrasing throughout.",
+      "the review explicitly says the paper is unclear or confusing to understand, using phrases like 'it is not clear', 'I’m confused', 'difficult to understand', or 'hard to follow'"
+    ],
+    "26": [
+      "The review is about a paper whose main contribution is improving computational or model efficiency/compactness—e.g., quantization or binarization, reduced width/parameter count, or faster/lower-memory transforms/algorithms.",
+      "the review is about a paper whose main contribution is computational/model efficiency, and it explicitly discusses resource metrics such as bit-width or hidden width, runtime/Big-O speedups, memory/FLOPs, or storage/compression",
+      "The review is about a low-level numerical/mathematical methods paper, explicitly discussing topics like quantization/binarization, polynomial or Fourier transforms, or minimum-width universal approximation of neural networks."
+    ],
+    "50": [
+      "The review explicitly mentions a graph-neural architecture by name or acronym (e.g., GNN, GCN, GAT, graph transformer, GTNN/PF-GNN) when describing the paper.",
+      "the review is of a graph-focused paper and repeatedly mentions graph-specific terms such as graph neural networks (GNNs), graph attention, graph classification, or graph distribution shift",
+      "the review’s opening sentence explicitly frames the paper as a graph-focused work, using terms such as GNN, graph transformer, graph classification, graph-tree, or graph-distribution shift"
+    ],
+    "4": [
+      "The review explicitly discusses neural-network sparsity or architectural scale, mentioning sparse/pruned subnetworks or width/parameter-count tradeoffs.",
+      "the review is about neural-network structural scaling/compression, explicitly discussing architecture variables such as pruning or sparsity, width/depth, or neuron/filter/path counts",
+      "The review is about a paper whose primary focus is neural-network structural organization at the connectivity/parameter level—such as pruning or masking weights/neurons, extracting sparse subnetworks, counting effective paths, or analyzing width/parameter tradeoffs—rather than a task-specific application."
+    ],
+    "0": [
+      "the review is about a paper whose core contribution is a representation-learning method centered on embeddings or contrastive learning (e.g., n-gram embeddings, embedding compression/pruning, or InfoNCE-style objectives)",
+      "the review is about a representation-learning paper centered on embeddings or contrastive learning (e.g., n-gram/word embeddings, embedding compression, or contrastive-loss analysis)",
+      "The review is of a paper whose main method concerns learned representations—specifically embedding vectors/matrices or contrastive-loss formulations (e.g., InfoNCE, negative samples)."
+    ],
+    "9": [
+      "The review is about a theory-heavy optimization or reinforcement-learning paper and explicitly discusses or questions convergence claims using theorem/assumption references and rate notation (e.g., O(·), stationarity, critical points).",
+      "The review is primarily about a paper’s convergence theory for an optimization or reinforcement-learning algorithm, discussing theorem assumptions/rates/proof details rather than model architecture.",
+      "The review is centered on a paper whose main contribution is a theorem-level convergence/complexity analysis of an optimization or reinforcement-learning algorithm, explicitly discussing assumptions or rates (e.g., sublinear/linear, O(·), stationary-point convergence)."
+    ],
+    "45": [
+      "the review centers on a theory-heavy optimization/generalization paper and explicitly discusses theorems or proof assumptions in idealized analytic settings (e.g., linear/kernel regression, NTK/RKHS, or ODE/Markov-chain models)",
+      "The review discusses a paper whose main focus is analyzing training/optimization dynamics or generalization behavior of learning algorithms—using concepts like gradients, Hessians, step sizes, convergence, bias-variance, or double descent—rather than proposing a new task-specific architecture.",
+      "The review is of a theory-heavy paper about optimization/learning dynamics and generalization (e.g., SGD/GD/TD behavior, preconditioning, heavy tails, double descent), with explicit discussion of theorems/proofs in simplified analytical settings."
+    ],
+    "13": [
+      "The review is about a method built around an explicitly defined dependence/relationship criterion—such as mutual information/correlation, a fairness or kernel similarity measure, or multiplex relations between objects—as the paper's core modeling idea.",
+      "the review explicitly questions whether the paper’s proposed dependence/relationship measure or objective really captures the intended property, and asks for clearer conceptual justification",
+      "the review explicitly questions whether the paper’s central proxy measure/objective (such as a bound, kernel, correlation, or MI-based regularizer) really captures the higher-level property the authors claim it represents"
+    ],
+    "43": [
+      "the review is about transfer to new tasks or domains—explicitly discussing adaptation/generalization to unseen tasks, few-shot episodes, meta-learning tasks, or source-to-target domain adaptation",
+      "the review discusses a paper on adapting models to new tasks or domains, explicitly mentioning meta-learning, few-shot learning, or domain/task adaptation",
+      "the review is centrally about adapting a model or representation to new tasks or domains, explicitly discussing domain adaptation, transfer learning, meta-learning, few-shot learning, or task adaptation"
+    ],
+    "41": [
+      "The review is about a gradient-based optimization/training method paper, discussing how the algorithm modifies updates or gradient handling (e.g., clipping, variance reduction, compression, Langevin-style dynamics, or gradient alignment).",
+      "The review is about a paper proposing a new gradient-based optimization/training update rule (e.g., dynamics, clipping, variance reduction, compression, or balancing), and it discusses the method’s formal convergence/complexity claims or assumptions.",
+      "the review is of a gradient-based optimization/sampling paper, with discussion centered on quantities like gradients or Hessians and on algorithmic assumptions or complexity/convergence properties"
+    ],
+    "6": [
+      "The review says the paper has an interesting or technically strong core idea, but argues that the practical/empirical support is weaker or less convincing (e.g., limited toy/synthetic validation, a weaker secondary application, or unclear real-world usefulness).",
+      "The review discusses a mathematically structured neural architecture or layer and focuses on its formal structural properties (e.g., invariance/equivariance, expressivity/universality, or recurrence-based parameterization).",
+      "The review repeatedly discusses permutation/set symmetry as the paper’s main topic, using terms like invariant, equivariant, set-equivariant, or multiset-equivariant."
+    ],
+    "16": [
+      "The review is about a paper that explicitly partitions the problem into subpopulations—most often federated-learning clients/parties or fairness groups defined by a sensitive attribute—and discusses the method in terms of performance or constraints across those groups.",
+      "the review is about a multi-group ML setting, explicitly referring to federated clients/parties or to fairness-sensitive groups/attributes",
+      "the review explicitly uses fairness/federated-learning terminology, e.g. mentions sensitive attributes or demographic parity, or mentions federated clients/non-iid data"
+    ],
+    "35": [
+      "The review’s opening summary mentions non-natural technical artifacts such as EMG spike trains, model manifests/runtimes/frameworks, source code, expression trees, or x86 assembly programs.",
+      "free-form review split into three or more unlabeled paragraphs/blocks, rather than using explicit section headers like 'Summary of the paper', 'Main review', or 'Pros/Cons'",
+      "Begins with a standalone 'Review:' line and then uses free-form multi-paragraph prose, without labeled sections like 'Summary of the paper' or references to specific figure/table/section/theorem numbers"
+    ],
+    "47": [
+      "the review focuses on formal technical details, explicitly pointing out issues with assumptions, notation/definitions, or derivation/proof steps",
+      "the review raises concrete technical clarification/rigor concerns about the paper's mathematical or algorithmic details (e.g., equations, proofs, assumptions, or undefined variables)",
+      "the review explicitly points to unclear or possibly incorrect technical details—such as specific equations, proof steps, assumptions, definitions, or algorithm parameters—and asks the authors to clarify or correct them"
+    ],
+    "40": [
+      "The review explicitly balances praise for strong/promising empirical or qualitative results with criticism that the paper’s technical novelty is limited/incremental and that stronger evaluation or ablations are needed.",
+      "The review explicitly says the paper’s empirical results are strong or promising, but argues that the technical novelty is limited/incremental and that stronger evidence (e.g., ablations or broader evaluation) is needed.",
+      "The review is about a structured-output vision/graph paper (e.g., image/font/graph generation, rendering, or segmentation) and explicitly says the empirical results are strong/promising while arguing that the novelty or evidence is limited/overstated."
+    ],
+    "8": [
+      "the review is for a purely theoretical neural-network paper: it discusses theorems/proofs about network properties (e.g., width/depth, memorization, or local minima) and does not mention any experimental datasets or benchmark results",
+      "The review discusses a theoretical neural-network paper, focusing on formal properties such as network width/depth, memorization capacity, or the existence of spurious/local minima rather than benchmark results.",
+      "The review is about a theoretical paper on fully connected/ReLU (or deep linear) networks, explicitly discussing formal properties such as minimum width/universal approximation, memorization capacity, or the absence of spurious local minima."
+    ],
+    "27": [
+      "the review is about a trustworthy-ML paper on the reliability of a classifier or language model—explicitly focusing on bias/fairness, OOD or adversarial robustness, or certification/verification—rather than on a new task model",
+      "The review discusses a paper whose main topic is model robustness/reliability—e.g., OOD detection, adversarial or poisoning robustness/certification, bias/sensitivity analysis, verification, or bug detection.",
+      "The review is about a robustness/bias/OOD/failure-mode paper and explicitly criticizes the work for using a narrow, specialized, or proxy evaluation/threat setting that may not reflect realistic use or generalize broadly."
+    ],
+    "59": [
+      "the review is about a temporally evolving/control-style problem, explicitly using time/state-space terms such as delay, consecutive observations, past/future windows, time steps, trajectories, policies, or initial conditions",
+      "The review is about a time-evolving dynamical/control problem and explicitly uses temporal-systems language such as frames, states, delays, trajectories, time steps, or reachability.",
+      "The review is about a time-evolving or sequential system and explicitly uses temporal-dynamics language such as trajectories, past/future windows, tracking across frames, recurrent evolution, or continuous-time control."
+    ],
+    "20": [
+      "the review explicitly names specific reinforcement-learning or imitation-learning methods/baselines by acronym or title (e.g., PPO, SAC/HER, A2C, BC, RND, option-critic, Go-Explore)",
+      "the review discusses a reinforcement-learning paper, explicitly using RL terms such as agent/policy/reward/exploration/Markov game",
+      "the review is about a reinforcement/imitation-learning paper in a sequential environment or Markov game, discussing RL-specific objects such as policies, value functions, rewards, or trajectories"
+    ],
+    "42": [
+      "The review uses a ‘promising idea, but not ready yet’ structure: it first calls the paper/idea interesting or solid, then explicitly argues that the current version needs substantial clarification or stronger experiments/evaluation before acceptance.",
+      "The review uses an explicit itemized critique format (numbered points or pros/cons-style lists) and refers to specific paper artifacts such as figures, tables, equations, sections, or page numbers.",
+      "The review explicitly frames the paper as an interesting/promising idea, then pivots to a detailed argument that the current version is not convincing because key details, comparisons, or experimental validation are missing."
+    ],
+    "39": [
+      "the review is about a graph neural network / graph representation learning paper, explicitly discussing graph-specific concepts such as GNNs/GCNs, node neighborhoods, adjacency matrices, message passing, or graph structure learning",
+      "the review is about a graph-learning / graph neural network paper, explicitly mentioning graph-specific concepts such as GNN/GCN, nodes, neighborhoods, adjacency, graph structure learning, or node classification",
+      "the review explicitly uses graph-/edge-structure terminology, discussing things like graph structure, neighborhoods, adjacency/Laplacian columns, node or edge weights, or preserved edges"
+    ]
+  },
+  "config": {
+    "sampling": "sample_percentile_bins",
+    "high_percentile": [
+      80,
+      100
+    ],
+    "n_examples": 20,
+    "n_candidates": 3,
+    "max_words_per_example": 512,
+    "random_seed": 0,
+    "task_specific_instructions": "All texts are peer reviews of machine-learning papers. Features should describe a specific, observable characteristic of the review. For example: \"the review lists the paper's weaknesses as numbered points\"; \"the review asks the authors a direct question about an experimental detail\"."
+  },
+  "usage": {
+    "step": "interpret",
+    "usd_real": 6.548267499999997,
+    "usd_paper": 4.725819999999998,
+    "cap_usd": 11.55,
+    "estimate_usd": 7.7,
+    "blocked_calls": 0,
+    "by_model": [
+      {
+        "model": "gpt-5.4-2026-03-05",
+        "transport": "batch",
+        "requests": 89,
+        "input_tokens": 888912,
+        "cached_tokens": 11520,
+        "output_tokens": 717509,
+        "reasoning_tokens": 713299,
+        "usd_real": 6.479497499999997,
+        "usd_paper": 4.698684999999998
+      },
+      {
+        "model": "gpt-5.4-2026-03-05",
+        "transport": "sync",
+        "requests": 1,
+        "input_tokens": 10108,
+        "cached_tokens": 0,
+        "output_tokens": 2900,
+        "reasoning_tokens": 2856,
+        "usd_real": 0.06877,
+        "usd_paper": 0.027135
+      }
+    ]
+  }
+}

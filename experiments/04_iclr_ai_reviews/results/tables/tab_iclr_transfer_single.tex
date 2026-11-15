@@ -1,0 +1,12 @@
+\begin{tabular}{@{}l c c c c@{}}
+\toprule
+& & \multicolumn{3}{c}{D minus each other feature set (AUC points)} \\
+\cmidrule(l){3-5}
+Test reviews & D & L ($9$ features) & P ($18$ features) & H ($30$ features) \\
+\midrule
+\textsc{GPT}, original & $0.995$ & $+2.3$ \scriptsize{$[1.7,\ 2.9]$} & $-0.5$ \scriptsize{$[-0.8,\ -0.3]$} & $+0.7$ \scriptsize{$[0.2,\ 1.1]$} \\
+\textsc{GPT}, voice & $0.976$ & $+6.5$ \scriptsize{$[5.3,\ 7.8]$} & $-1.9$ \scriptsize{$[-2.5,\ -1.4]$} & $+18.0$ \scriptsize{$[16.2,\ 19.8]$} \\
+Haiku, original & $0.993$ & $+14.5$ \scriptsize{$[12.9,\ 16.0]$} & $-0.5$ \scriptsize{$[-0.8,\ -0.2]$} & $+15.4$ \scriptsize{$[13.9,\ 17.1]$} \\
+Haiku, voice & $0.932$ & $+21.7$ \scriptsize{$[19.5,\ 23.7]$} & $-4.5$ \scriptsize{$[-5.5,\ -3.5]$} & $+28.2$ \scriptsize{$[25.9,\ 30.6]$} \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,326 @@
+{
+  "protocol": "fit_select L1, random_state=0, signed within-pair differences, boot_indices(800, 4000, seed=0); references refitted here",
+  "gate_refs_within_1_pair": {
+    "D + PW": {
+      "refit": 501,
+      "shipped": 501,
+      "diff_pairs": 0,
+      "pass": true
+    },
+    "Dr + PW": {
+      "refit": 497,
+      "shipped": 497,
+      "diff_pairs": 0,
+      "pass": true
+    },
+    "P + PW": {
+      "refit": 490,
+      "shipped": 490,
+      "diff_pairs": 0,
+      "pass": true
+    },
+    "S + PW": {
+      "refit": 478,
+      "shipped": 479,
+      "diff_pairs": -1,
+      "pass": true
+    },
+    "Emb.": {
+      "refit": 493,
+      "shipped": 493,
+      "diff_pairs": 0,
+      "pass": true
+    }
+  },
+  "arms": {
+    "D + PW": {
+      "acc": 0.62625,
+      "ci": [
+        0.59375,
+        0.66
+      ],
+      "n_correct": 501,
+      "nnz": 12,
+      "dims": 29,
+      "best_C": 0.1,
+      "cv_acc": 0.6775,
+      "nan_cells": 0
+    },
+    "Dr + PW": {
+      "acc": 0.62125,
+      "ci": [
+        0.58875,
+        0.655
+      ],
+      "n_correct": 497,
+      "nnz": 4,
+      "dims": 16,
+      "best_C": 0.03162277660168379,
+      "cv_acc": 0.675,
+      "nan_cells": 0
+    },
+    "P + PW": {
+      "acc": 0.6125,
+      "ci": [
+        0.58,
+        0.64625
+      ],
+      "n_correct": 490,
+      "nnz": 12,
+      "dims": 16,
+      "best_C": 0.31622776601683794,
+      "cv_acc": 0.67,
+      "nan_cells": 0
+    },
+    "S + PW": {
+      "acc": 0.5975,
+      "ci": [
+        0.5625,
+        0.63125
+      ],
+      "n_correct": 478,
+      "nnz": 32,
+      "dims": 42,
+      "best_C": 0.31622776601683794,
+      "cv_acc": 0.6575,
+      "nan_cells": 0
+    },
+    "Emb.": {
+      "acc": 0.61625,
+      "ci": [
+        0.5825,
+        0.65
+      ],
+      "n_correct": 493,
+      "nnz": 10,
+      "dims": 3072,
+      "best_C": 0.03162277660168379,
+      "cv_acc": 0.655,
+      "nan_cells": 0
+    },
+    "H + PW": {
+      "acc": 0.58125,
+      "ci": [
+        0.5475,
+        0.615
+      ],
+      "n_correct": 465,
+      "nnz": 29,
+      "dims": 29,
+      "best_C": 10.0,
+      "cv_acc": 0.6325000000000001,
+      "nan_cells": 1
+    },
+    "H-native": {
+      "acc": 0.55625,
+      "ci": [
+        0.52125,
+        0.59125
+      ],
+      "n_correct": 445,
+      "nnz": 22,
+      "dims": 29,
+      "best_C": 0.31622776601683794,
+      "cv_acc": 0.5549999999999999,
+      "nan_cells": 0
+    },
+    "H-act": {
+      "acc": 0.53625,
+      "ci": [
+        0.50125,
+        0.57
+      ],
+      "n_correct": 429,
+      "nnz": 29,
+      "dims": 29,
+      "best_C": 1.0,
+      "cv_acc": 0.6375000000000001,
+      "nan_cells": 0
+    },
+    "L + PW": {
+      "acc": 0.5925,
+      "ci": [
+        0.5575,
+        0.62625
+      ],
+      "n_correct": 474,
+      "nnz": 4,
+      "dims": 4,
+      "best_C": 31.622776601683793,
+      "cv_acc": 0.6699999999999999,
+      "nan_cells": 0
+    }
+  },
+  "contrasts": [
+    {
+      "A": "H + PW",
+      "B": "D + PW",
+      "acc_A": 0.58125,
+      "acc_B": 0.62625,
+      "diff_pp": -4.5,
+      "ci_lo_pp": -8.125,
+      "ci_hi_pp": -1.0,
+      "b": 94,
+      "c": 130,
+      "p_mcnemar": 0.01915733886339021,
+      "n": 800,
+      "p_holm": 0.1724160497705119
+    },
+    {
+      "A": "H + PW",
+      "B": "Dr + PW",
+      "acc_A": 0.58125,
+      "acc_B": 0.62125,
+      "diff_pp": -4.0,
+      "ci_lo_pp": -7.75,
+      "ci_hi_pp": -0.25,
+      "b": 101,
+      "c": 133,
+      "p_mcnemar": 0.042479994391775924,
+      "n": 800,
+      "p_holm": 0.3398399551342074
+    },
+    {
+      "A": "H + PW",
+      "B": "P + PW",
+      "acc_A": 0.58125,
+      "acc_B": 0.6125,
+      "diff_pp": -3.125,
+      "ci_lo_pp": -6.75,
+      "ci_hi_pp": 0.625,
+      "b": 109,
+      "c": 134,
+      "p_mcnemar": 0.12348131946059535,
+      "n": 800,
+      "p_holm": 0.6387360132498847
+    },
+    {
+      "A": "H + PW",
+      "B": "S + PW",
+      "acc_A": 0.58125,
+      "acc_B": 0.5975,
+      "diff_pp": -1.625,
+      "ci_lo_pp": -5.5,
+      "ci_hi_pp": 2.125,
+      "b": 116,
+      "c": 129,
+      "p_mcnemar": 0.44335336772611783,
+      "n": 800,
+      "p_holm": 0.8867067354522357
+    },
+    {
+      "A": "H + PW",
+      "B": "Emb.",
+      "acc_A": 0.58125,
+      "acc_B": 0.61625,
+      "diff_pp": -3.5000000000000004,
+      "ci_lo_pp": -7.625,
+      "ci_hi_pp": 0.625,
+      "b": 126,
+      "c": 154,
+      "p_mcnemar": 0.10645600220831411,
+      "n": 800,
+      "p_holm": 0.6387360132498847
+    },
+    {
+      "A": "H-native",
+      "B": "D + PW",
+      "acc_A": 0.55625,
+      "acc_B": 0.62625,
+      "diff_pp": -7.000000000000001,
+      "ci_lo_pp": -11.375,
+      "ci_hi_pp": -2.75,
+      "b": 132,
+      "c": 188,
+      "p_mcnemar": 0.002060063064112072,
+      "n": 800,
+      "p_holm": 0.02266069370523279
+    },
+    {
+      "A": "H-native",
+      "B": "P + PW",
+      "acc_A": 0.55625,
+      "acc_B": 0.6125,
+      "diff_pp": -5.625,
+      "ci_lo_pp": -10.0,
+      "ci_hi_pp": -1.25,
+      "b": 141,
+      "c": 186,
+      "p_mcnemar": 0.01483938512016411,
+      "n": 800,
+      "p_holm": 0.14839385120164109
+    },
+    {
+      "A": "L + PW",
+      "B": "D + PW",
+      "acc_A": 0.5925,
+      "acc_B": 0.62625,
+      "diff_pp": -3.375,
+      "ci_lo_pp": -7.000000000000001,
+      "ci_hi_pp": 0.375,
+      "b": 96,
+      "c": 123,
+      "p_mcnemar": 0.07869373377196463,
+      "n": 800,
+      "p_holm": 0.5508561364037524
+    },
+    {
+      "A": "L + PW",
+      "B": "Dr + PW",
+      "acc_A": 0.5925,
+      "acc_B": 0.62125,
+      "diff_pp": -2.875,
+      "ci_lo_pp": -6.5,
+      "ci_hi_pp": 1.0,
+      "b": 105,
+      "c": 128,
+      "p_mcnemar": 0.14935248220520578,
+      "n": 800,
+      "p_holm": 0.6387360132498847
+    },
+    {
+      "A": "L + PW",
+      "B": "P + PW",
+      "acc_A": 0.5925,
+      "acc_B": 0.6125,
+      "diff_pp": -2.0,
+      "ci_lo_pp": -5.5,
+      "ci_hi_pp": 1.5,
+      "b": 94,
+      "c": 110,
+      "p_mcnemar": 0.29360245397937806,
+      "n": 800,
+      "p_holm": 0.8808073619381342
+    },
+    {
+      "A": "L + PW",
+      "B": "H + PW",
+      "acc_A": 0.5925,
+      "acc_B": 0.58125,
+      "diff_pp": 1.125,
+      "ci_lo_pp": -3.0,
+      "ci_hi_pp": 5.253125000000011,
+      "b": 151,
+      "c": 142,
+      "p_mcnemar": 0.6403135571638745,
+      "n": 800,
+      "p_holm": 0.8867067354522357
+    }
+  ],
+  "holm_family": [
+    "H + PW - D + PW",
+    "H + PW - Dr + PW",
+    "H + PW - P + PW",
+    "H + PW - S + PW",
+    "H + PW - Emb.",
+    "H-native - D + PW",
+    "H-native - P + PW",
+    "L + PW - D + PW",
+    "L + PW - Dr + PW",
+    "L + PW - P + PW",
+    "L + PW - H + PW"
+  ],
+  "not_run": {
+    "L-native": "LLooM's own scorer is not run on CMV"
+  }
+}

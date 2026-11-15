@@ -1,0 +1,42 @@
+{
+  "n_items": 300,
+  "n_pairs": 6000,
+  "degree": 40,
+  "n_forbidden_same_paper_edges": 150,
+  "n_same_paper_pairs": 0,
+  "n_duplicates": 0,
+  "per_degree": {
+    "5": {
+      "regular": true,
+      "components": 1,
+      "fiedler": 1.0452258610222538
+    },
+    "10": {
+      "regular": true,
+      "components": 1,
+      "fiedler": 4.126574067007121
+    },
+    "20": {
+      "regular": true,
+      "components": 1,
+      "fiedler": 11.756011531629646
+    },
+    "30": {
+      "regular": true,
+      "components": 1,
+      "fiedler": 19.991039457302893
+    },
+    "40": {
+      "regular": true,
+      "components": 1,
+      "fiedler": 28.871371885630044
+    }
+  },
+  "edge_label_mix": {
+    "human-human": 1502,
+    "human-AI": 2996,
+    "AI-AI": 1502
+  },
+  "shown_first_is_a": 0.49816666666666665,
+  "all_ok": true
+}

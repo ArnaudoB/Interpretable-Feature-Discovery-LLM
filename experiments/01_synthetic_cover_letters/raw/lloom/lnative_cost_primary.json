@@ -1,0 +1,25 @@
+{
+  "cost": {
+    "step": "score_primary",
+    "usd_real": 0.9698462250000004,
+    "usd_paper": 0.41182912499999985,
+    "cap_usd": 4.5,
+    "estimate_usd": 3.0,
+    "blocked_calls": 0,
+    "by_model": [
+      {
+        "model": "gpt-5.4-mini-2026-03-17",
+        "transport": "batch",
+        "requests": 615,
+        "input_tokens": 1351393,
+        "cached_tokens": 247296,
+        "output_tokens": 242905,
+        "reasoning_tokens": 0,
+        "usd_real": 0.9698462250000004,
+        "usd_paper": 0.41182912499999985
+      }
+    ]
+  },
+  "rows": 3000,
+  "retries": 0
+}

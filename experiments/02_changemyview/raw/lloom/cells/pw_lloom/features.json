@@ -1,0 +1,22 @@
+{
+  "n_features": 4,
+  "source": "LLooM concepts (results/lloom/concepts.json, kept); name = concept name, definition = its inclusion prompt",
+  "criteria": [
+    {
+      "name": "Supportive Reinforcement",
+      "definition": "Determine whether the challenger mainly agrees with, elaborates on, or reinforces the OP's existing position rather than challenging it, so the OP's view would likely remain unchanged."
+    },
+    {
+      "name": "Dismissive Tone",
+      "definition": "Determine whether sarcasm, insults, contempt, or an aggressively dismissive tone is likely to make the OP defensive and reduce the reply's persuasive power."
+    },
+    {
+      "name": "Constructive Challenge",
+      "definition": "Determine whether the challenger meaningfully engages the OP's core claim through evidence, clear reasoning, clarification, or reframing in a way that could plausibly shift the OP's view."
+    },
+    {
+      "name": "Weak Engagement",
+      "definition": "Determine whether the challenger fails to squarely address the OP's main claim by either repeating prior points or drifting into abstract, procedural, or tangential discussion, making persuasion unlikely."
+    }
+  ]
+}

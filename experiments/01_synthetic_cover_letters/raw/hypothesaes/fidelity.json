@@ -1,0 +1,595 @@
+{
+  "scores": {
+    "0": {
+      "The cover letter is signed with the applicant name Drew Salazar or Sam Delgado.": {
+        "recall": 0.6,
+        "precision": 1.0,
+        "f1": 0.7499999999999999,
+        "correlation": 0.8180074088622329
+      },
+      "signed with the name Drew Salazar or Sam Delgado": {
+        "recall": 0.6666666666666666,
+        "precision": 1.0,
+        "f1": 0.8,
+        "correlation": 0.8846300231943508
+      },
+      "the signature names the applicant as Drew Salazar or Sam Delgado": {
+        "recall": 0.6666666666666666,
+        "precision": 1.0,
+        "f1": 0.8,
+        "correlation": 0.8846300231943508
+      }
+    },
+    "1": {
+      "Opens by stating a preference for foundational/platform infrastructure work because improvements there are inherited by downstream teams or users.": {
+        "recall": 0.9545454545454546,
+        "precision": 0.45652173913043476,
+        "f1": 0.6176470588235293,
+        "correlation": 0.3989757128474486
+      },
+      "Explicitly frames the role as foundational/platform security work whose improvements propagate downstream to other teams or users.": {
+        "recall": 1.0,
+        "precision": 0.3548387096774194,
+        "f1": 0.5238095238095238,
+        "correlation": 0.24556474193128403
+      },
+      "Opens with the 'Foundational infrastructure is where I choose to work, because improvements there are inherited by every team downstream' hook.": {
+        "recall": 0.8181818181818182,
+        "precision": 1.0,
+        "f1": 0.9,
+        "correlation": 0.7527460077923819
+      }
+    },
+    "3": {
+      "signature line identifies the applicant as Alex Morgan": {
+        "recall": 0.5882352941176471,
+        "precision": 1.0,
+        "f1": 0.7407407407407407,
+        "correlation": 0.9336175693982356
+      },
+      "ends with the signature 'Sincerely, Alex Morgan'": {
+        "recall": 0.5882352941176471,
+        "precision": 1.0,
+        "f1": 0.7407407407407407,
+        "correlation": 0.9336175693982356
+      },
+      "the letter is signed with the name Alex Morgan": {
+        "recall": 0.5882352941176471,
+        "precision": 1.0,
+        "f1": 0.7407407407407407,
+        "correlation": 0.9336175693982356
+      }
+    },
+    "4": {
+      "Uses a plain 'Dear Hiring Team' salutation (including a misspelled variant) and explicitly mentions Google in the body of the letter.": {
+        "recall": 0.64,
+        "precision": 0.9696969696969697,
+        "f1": 0.7710843373493975,
+        "correlation": 0.8289804588755472
+      },
+      "Includes an explicit Google-scale leverage line for security tooling/automation, using wording like 'all of Google,' 'Google's internal ecosystem,' or 'security automation at Google's scale demands.'": {
+        "recall": 0.5,
+        "precision": 0.9615384615384616,
+        "f1": 0.6578947368421052,
+        "correlation": 0.738674303515705
+      },
+      "Opens by framing the role as scaling security expertise/work across the whole company, then later cites a specific security-work example such as variant analysis, vulnerability-triage automation, hands-on assessments, or agentic tooling.": {
+        "recall": 0.82,
+        "precision": 0.5774647887323944,
+        "f1": 0.6776859504132231,
+        "correlation": 0.3546041367986772
+      }
+    },
+    "5": {
+      "signed with the applicant name Quinn Harper or Jamie Foster": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "correlation": 0.9676279675077093
+      },
+      "the signature names the applicant as Quinn Harper or Jamie Foster": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "correlation": 0.9676279675077093
+      },
+      "The letter is signed with the applicant name Quinn Harper or Jamie Foster.": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "correlation": 0.9676279675077093
+      }
+    },
+    "6": {
+      "The closing signature names the applicant as Devon Ashby or Hayden Cross": {
+        "recall": 0.8125,
+        "precision": 1.0,
+        "f1": 0.896551724137931,
+        "correlation": 0.9603784921891925
+      },
+      "Signed with the applicant name \\\"Devon Ashby\\\" or \\\"Hayden Cross\\": {
+        "recall": 0.8125,
+        "precision": 1.0,
+        "f1": 0.896551724137931,
+        "correlation": 0.9603784921891925
+      },
+      "signed with the name Devon Ashby or Hayden Cross": {
+        "recall": 0.8125,
+        "precision": 1.0,
+        "f1": 0.896551724137931,
+        "correlation": 0.9603784921891925
+      }
+    },
+    "7": {
+      "Signed by either Logan Priya or Rowan Mercer.": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "correlation": 0.9748532991373013
+      },
+      "signed by an applicant named Logan Priya or Rowan Mercer": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "correlation": 0.9748532991373013
+      },
+      "signed by the applicant as Logan Priya or Rowan Mercer": {
+        "recall": 0.8461538461538461,
+        "precision": 1.0,
+        "f1": 0.9166666666666666,
+        "correlation": 0.889149091677452
+      }
+    },
+    "8": {
+      "The letter is signed by either Noel Trent or Parker Lowe.": {
+        "recall": 0.9444444444444444,
+        "precision": 1.0,
+        "f1": 0.9714285714285714,
+        "correlation": 0.993909839859768
+      },
+      "signature line names the applicant as Noel Trent or Parker Lowe": {
+        "recall": 0.9444444444444444,
+        "precision": 1.0,
+        "f1": 0.9714285714285714,
+        "correlation": 0.993909839859768
+      },
+      "Signed with the applicant name Noel Trent or Parker Lowe.": {
+        "recall": 0.9444444444444444,
+        "precision": 1.0,
+        "f1": 0.9714285714285714,
+        "correlation": 0.993909839859768
+      }
+    },
+    "9": {
+      "Opening paragraph says the applicant has been looking for a role that combines backend engineering with genuine security impact": {
+        "recall": 0.9615384615384616,
+        "precision": 0.5,
+        "f1": 0.6578947368421052,
+        "correlation": 0.44406515659056983
+      },
+      "Begins with the salutation 'Hello,'": {
+        "recall": 0.7307692307692307,
+        "precision": 1.0,
+        "f1": 0.8444444444444443,
+        "correlation": 0.8527986351411194
+      },
+      "Contains the exact phrase 'A quick sketch of me:' to introduce the self-summary paragraph.": {
+        "recall": 0.6538461538461539,
+        "precision": 1.0,
+        "f1": 0.7906976744186047,
+        "correlation": 0.8067019203422869
+      }
+    },
+    "10": {
+      "signed with the name Casey Nguyen": {
+        "recall": 0.16,
+        "precision": 1.0,
+        "f1": 0.2758620689655173,
+        "correlation": 0.693269521130935
+      },
+      "signed by Emerson Vance, Riley Carter, or Casey Nguyen": {
+        "recall": 0.26,
+        "precision": 1.0,
+        "f1": 0.41269841269841273,
+        "correlation": 0.6375240474668837
+      },
+      "The letter explicitly frames the role as preventative, foundational security enablement for other engineers\u2014strengthening the development lifecycle or making the secure/default path easier, with impact described as quiet or invisible.": {
+        "recall": 0.8,
+        "precision": 0.5,
+        "f1": 0.6153846153846154,
+        "correlation": 0.02425538537358573
+      }
+    },
+    "11": {
+      "The letter is signed with the name Frankie Ibarra.": {
+        "recall": 0.9090909090909091,
+        "precision": 1.0,
+        "f1": 0.9523809523809523,
+        "correlation": 0.9981189484015197
+      },
+      "ends with the signature 'Frankie Ibarra'": {
+        "recall": 0.9090909090909091,
+        "precision": 1.0,
+        "f1": 0.9523809523809523,
+        "correlation": 0.9981189484015197
+      }
+    },
+    "12": {
+      "Includes the closing sentence offering to 'walk through my experience in detail and hear more about the team's current priorities'.": {
+        "recall": 0.5588235294117647,
+        "precision": 1.0,
+        "f1": 0.7169811320754718,
+        "correlation": 0.9083712075691448
+      },
+      "Opens with a second-person sentence stating that the employer is 'looking for an engineer who can build the systems that scale security work across a large organization'": {
+        "recall": 0.5882352941176471,
+        "precision": 1.0,
+        "f1": 0.7407407407407407,
+        "correlation": 0.9308466379667638
+      },
+      "opens with the template sentence that addresses the employer in second person: 'You are looking for an engineer who can build the systems that scale security work across a large organization.'": {
+        "recall": 0.5882352941176471,
+        "precision": 1.0,
+        "f1": 0.7407407407407407,
+        "correlation": 0.9308466379667638
+      }
+    },
+    "13": {
+      "Mentions starting their career on the 'unglamorous side of software,' specifically testing other people's code and keeping inherited services alive.": {
+        "recall": 0.9545454545454546,
+        "precision": 0.9545454545454546,
+        "f1": 0.9545454545454546,
+        "correlation": 0.8850989930233779
+      },
+      "Opening paragraph says the writer started on the 'unglamorous side of software,' testing other people's code and keeping inherited services alive.": {
+        "recall": 0.9545454545454546,
+        "precision": 1.0,
+        "f1": 0.9767441860465117,
+        "correlation": 0.9150508580577704
+      },
+      "Opens by saying the writer started on the 'unglamorous side of software,' specifically testing other people's code and keeping inherited services alive": {
+        "recall": 0.9545454545454546,
+        "precision": 1.0,
+        "f1": 0.9767441860465117,
+        "correlation": 0.9150508580577704
+      }
+    },
+    "14": {
+      "Explicitly states that Go is their primary or principal programming language": {
+        "recall": 0.6595744680851063,
+        "precision": 0.9393939393939394,
+        "f1": 0.775,
+        "correlation": 0.7543164998868336
+      },
+      "Contains the exact closing sentence: 'Thank you for your consideration.'": {
+        "recall": 0.3829787234042553,
+        "precision": 0.8571428571428571,
+        "f1": 0.5294117647058824,
+        "correlation": 0.4241083802812434
+      },
+      "states that 'software that guards other software must be built to a higher standard than what it guards'": {
+        "recall": 0.44680851063829785,
+        "precision": 0.7777777777777778,
+        "f1": 0.5675675675675675,
+        "correlation": 0.5918176642395214
+      }
+    },
+    "15": {
+      "signed with the applicant name Blair Mensah or Devon Ashby": {
+        "recall": 0.9166666666666666,
+        "precision": 1.0,
+        "f1": 0.9565217391304348,
+        "correlation": 0.9934968139019029
+      },
+      "the closing signature is either Blair Mensah or Devon Ashby": {
+        "recall": 0.9166666666666666,
+        "precision": 1.0,
+        "f1": 0.9565217391304348,
+        "correlation": 0.9934968139019029
+      },
+      "Signed by either Blair Mensah or Devon Ashby": {
+        "recall": 0.875,
+        "precision": 1.0,
+        "f1": 0.9333333333333333,
+        "correlation": 0.9635045593017921
+      }
+    },
+    "16": {
+      "The signature\u2019s first name ends in \u201c-er\u201d (Skyler, Sawyer, or Parker).": {
+        "recall": 0.9411764705882353,
+        "precision": 0.8421052631578947,
+        "f1": 0.8888888888888888,
+        "correlation": 0.6588651915744408
+      },
+      "The cover letter is signed with the applicant name Parker Lowe, Sawyer Flynn, or Skyler Bennett.": {
+        "recall": 0.8823529411764706,
+        "precision": 0.9375,
+        "f1": 0.9090909090909091,
+        "correlation": 0.7216298119666311
+      },
+      "The letter is signed by an applicant whose first name ends with \u201c-er\u201d (e.g., Skyler, Sawyer, Parker).": {
+        "recall": 0.9411764705882353,
+        "precision": 0.5517241379310345,
+        "f1": 0.6956521739130435,
+        "correlation": 0.4729995214262408
+      }
+    },
+    "17": {
+      "The closing signature names the applicant as Toni Larsen or Taylor Brooks.": {
+        "recall": 0.5294117647058824,
+        "precision": 1.0,
+        "f1": 0.6923076923076924,
+        "correlation": 0.7319841897521848
+      },
+      "signed with the applicant name Toni Larsen or Taylor Brooks": {
+        "recall": 0.6470588235294118,
+        "precision": 1.0,
+        "f1": 0.7857142857142858,
+        "correlation": 0.8950284568780912
+      },
+      "The sign-off names the applicant as either Toni Larsen or Taylor Brooks.": {
+        "recall": 0.6470588235294118,
+        "precision": 1.0,
+        "f1": 0.7857142857142858,
+        "correlation": 0.8950284568780912
+      }
+    },
+    "18": {
+      "The letter is signed with the name Blair Mensah.": {
+        "recall": 0.7368421052631579,
+        "precision": 1.0,
+        "f1": 0.8484848484848484,
+        "correlation": 0.9138930039187598
+      },
+      "The letter is signed 'Blair Mensah'.": {
+        "recall": 0.7368421052631579,
+        "precision": 1.0,
+        "f1": 0.8484848484848484,
+        "correlation": 0.9138930039187598
+      },
+      "the letter is signed with the name Blair Mensah": {
+        "recall": 0.7368421052631579,
+        "precision": 1.0,
+        "f1": 0.8484848484848484,
+        "correlation": 0.9138930039187598
+      }
+    },
+    "19": {
+      "Opens by saying that watching a minor dependency flaw ripple through an entire product line shaped their engineering priorities": {
+        "recall": 0.9090909090909091,
+        "precision": 1.0,
+        "f1": 0.9523809523809523,
+        "correlation": 0.9899790043420168
+      },
+      "Opens with an anecdote about watching a minor dependency flaw ripple through an entire product line": {
+        "recall": 0.9090909090909091,
+        "precision": 1.0,
+        "f1": 0.9523809523809523,
+        "correlation": 0.9899790043420168
+      },
+      "Opens by saying that watching a minor dependency flaw ripple through an entire product line shaped the writer's engineering priorities.": {
+        "recall": 0.9090909090909091,
+        "precision": 1.0,
+        "f1": 0.9523809523809523,
+        "correlation": 0.9899790043420168
+      }
+    },
+    "21": {
+      "Contains the sentence template 'Go is my principal programming language; I work competently in [number] others.'": {
+        "recall": 0.475,
+        "precision": 1.0,
+        "f1": 0.6440677966101694,
+        "correlation": 0.7968598571437162
+      },
+      "Uses the sentence pattern 'Go is my principal programming language; I work competently in [number] others.'": {
+        "recall": 0.475,
+        "precision": 1.0,
+        "f1": 0.6440677966101694,
+        "correlation": 0.7968598571437162
+      },
+      "Contains the stock introductory sentence that says the applicant's background 'aligns directly with the stated requirements of the role' and that they 'set out that alignment briefly below'": {
+        "recall": 0.475,
+        "precision": 1.0,
+        "f1": 0.6440677966101694,
+        "correlation": 0.7968598571437162
+      }
+    },
+    "22": {
+      "Salutation addresses the recipient as \\\"Google Core Team\\\" (e.g., \\\"Dear Google Core Team\\\")": {
+        "recall": 0.34782608695652173,
+        "precision": 1.0,
+        "f1": 0.5161290322580645,
+        "correlation": 0.8255643036524777
+      },
+      "Opens with a statement about preferring to work on foundational infrastructure because improvements there are inherited by every team downstream.": {
+        "recall": 0.5869565217391305,
+        "precision": 0.7105263157894737,
+        "f1": 0.6428571428571428,
+        "correlation": 0.59798183121729
+      },
+      "salutation specifically addresses the letter to the Google Core Team": {
+        "recall": 0.34782608695652173,
+        "precision": 1.0,
+        "f1": 0.5161290322580645,
+        "correlation": 0.8255643036524777
+      }
+    },
+    "24": {
+      "Opens with the claim that in security engineering, 'the best outcome is that nothing happens.'": {
+        "recall": 0.6,
+        "precision": 1.0,
+        "f1": 0.7499999999999999,
+        "correlation": 0.9588719988249733
+      },
+      "opens with the idea that in security engineering 'the best outcome is that nothing happens,' describing success as incidents that never occur": {
+        "recall": 0.6,
+        "precision": 0.9545454545454546,
+        "f1": 0.7368421052631579,
+        "correlation": 0.9263175963437278
+      },
+      "Opens with the distinctive framing that in security 'the best outcome is that nothing happens' and that success is measured in 'incidents that never occur'": {
+        "recall": 0.6,
+        "precision": 1.0,
+        "f1": 0.7499999999999999,
+        "correlation": 0.9588719988249733
+      }
+    },
+    "25": {
+      "Describes concrete security-automation or vulnerability-response work in the body, and then includes a separate near-ending paragraph about an off-hours technical project or open-source effort.": {
+        "recall": 1.0,
+        "precision": 0.2830188679245283,
+        "f1": 0.4411764705882353,
+        "correlation": 0.19035604950128732
+      },
+      "Opens by stating a preference for foundational infrastructure because improvements there are inherited by downstream teams.": {
+        "recall": 0.6666666666666666,
+        "precision": 0.37037037037037035,
+        "f1": 0.47619047619047616,
+        "correlation": -0.029639158856272083
+      },
+      "Opens with a reflective, personal thesis about engineering or security philosophy before mentioning the role, rather than starting with a standard application sentence.": {
+        "recall": 0.8666666666666667,
+        "precision": 0.26,
+        "f1": 0.4,
+        "correlation": 0.18815395294807605
+      }
+    },
+    "26": {
+      "Opens by describing security teams\u2019 bottleneck with the phrase \u201ctoo many signals, too few experts\u201d": {
+        "recall": 0.8181818181818182,
+        "precision": 1.0,
+        "f1": 0.9,
+        "correlation": 0.928897208190646
+      },
+      "Explicitly describes the security-team bottleneck as \u201ctoo many signals, too few experts\u201d": {
+        "recall": 0.8636363636363636,
+        "precision": 1.0,
+        "f1": 0.9268292682926829,
+        "correlation": 0.963260122744784
+      },
+      "opens by describing security teams' bottleneck as 'too many signals, too few experts'": {
+        "recall": 0.9090909090909091,
+        "precision": 1.0,
+        "f1": 0.9523809523809523,
+        "correlation": 0.9971398981163674
+      }
+    },
+    "27": {
+      "signed by Casey Nguyen, Alex Morgan, Reese Okafor, Sam Delgado, or Sasha Romano": {
+        "recall": 0.4,
+        "precision": 0.9090909090909091,
+        "f1": 0.5555555555555556,
+        "correlation": 0.5227226702044848
+      },
+      "States that the applicant holds a Doctoral degree in computer science": {
+        "recall": 0.9,
+        "precision": 0.8823529411764706,
+        "f1": 0.8910891089108911,
+        "correlation": 0.7361874628990692
+      },
+      "states that the applicant holds or completed a Doctoral degree in computer science": {
+        "recall": 0.9,
+        "precision": 0.8823529411764706,
+        "f1": 0.8910891089108911,
+        "correlation": 0.7361874628990692
+      }
+    },
+    "28": {
+      "The closing signature names the applicant as Micah Odom.": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "correlation": 0.9954536164817841
+      },
+      "Signed with the name Micah Odom": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "correlation": 0.9954536164817841
+      },
+      "Ends with the signature name Micah Odom": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "correlation": 0.9954536164817841
+      }
+    },
+    "30": {
+      "The letter is signed with the applicant name Noel Trent or Jordan Reyes.": {
+        "recall": 0.9411764705882353,
+        "precision": 1.0,
+        "f1": 0.9696969696969697,
+        "correlation": 0.881871638434963
+      },
+      "The letter is signed with the candidate name Noel Trent or Jordan Reyes.": {
+        "recall": 0.8823529411764706,
+        "precision": 1.0,
+        "f1": 0.9375,
+        "correlation": 0.8135096146032689
+      },
+      "Signed with the applicant name Noel Trent or Jordan Reyes.": {
+        "recall": 0.9411764705882353,
+        "precision": 1.0,
+        "f1": 0.9696969696969697,
+        "correlation": 0.881871638434963
+      }
+    },
+    "31": {
+      "Ends with the applicant signature name 'Elliot Sato' or 'Jamie Foster'": {
+        "recall": 0.5454545454545454,
+        "precision": 1.0,
+        "f1": 0.7058823529411764,
+        "correlation": 0.910571681654297
+      },
+      "signed with the applicant name Jamie Foster or Elliot Sato": {
+        "recall": 0.5454545454545454,
+        "precision": 1.0,
+        "f1": 0.7058823529411764,
+        "correlation": 0.910571681654297
+      },
+      "signed by either Elliot Sato or Jamie Foster": {
+        "recall": 0.45454545454545453,
+        "precision": 1.0,
+        "f1": 0.625,
+        "correlation": 0.8352753400845232
+      }
+    }
+  },
+  "config": {
+    "sampling": "sample_top_zero",
+    "n_examples": 100,
+    "max_words_per_example": 512
+  },
+  "usage": {
+    "step": "fidelity",
+    "usd_real": 2.489219999999997,
+    "usd_paper": 0.8731997500000003,
+    "cap_usd": 3.5250000000000004,
+    "estimate_usd": 2.35,
+    "blocked_calls": 0,
+    "by_model": [
+      {
+        "model": "gpt-5.4-mini-2026-03-17",
+        "transport": "batch",
+        "requests": 6269,
+        "input_tokens": 5303620,
+        "cached_tokens": 0,
+        "output_tokens": 202358,
+        "reasoning_tokens": 0,
+        "usd_real": 2.444162999999997,
+        "usd_paper": 0.8653105000000003
+      },
+      {
+        "model": "gpt-5.4-mini-2026-03-17",
+        "transport": "sync",
+        "requests": 61,
+        "input_tokens": 50962,
+        "cached_tokens": 0,
+        "output_tokens": 1519,
+        "reasoning_tokens": 0,
+        "usd_real": 0.04505700000000001,
+        "usd_paper": 0.007889249999999999
+      }
+    ]
+  }
+}

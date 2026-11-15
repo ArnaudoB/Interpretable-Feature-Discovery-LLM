@@ -1,0 +1,1 @@
+{"request_hash": "b9faec3dc5089171d8b6c804bf0adfd652c9e249ead8cc009d25bcc1da26d554", "custom_id": "zsp:aTzMi4yV_RO:2", "model": "gpt-5.4-mini-2026-03-17", "endpoint": "/v1/responses", "text": "{\"ai_review\":\"B\"}", "usage": {"input_tokens": 707, "output_tokens": 15}, "source": "batch", "batch_id": "batch_6af5269dea5c81909fc191aa900886b8", "error": null}

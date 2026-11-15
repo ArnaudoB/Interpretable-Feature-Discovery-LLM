@@ -1,0 +1,122 @@
+{
+  "n_features": 29,
+  "source": "HypotheSAEs hypotheses (results/hypothesaes/hypotheses.json); name = hypothesis text, definition = the same sentence",
+  "criteria": [
+    {
+      "name": "Uses a concrete everyday anecdote or simple hypothetical\u2014often about the commenter or someone close to them\u2014as the main support for the argument",
+      "definition": "Uses a concrete everyday anecdote or simple hypothetical\u2014often about the commenter or someone close to them\u2014as the main support for the argument"
+    },
+    {
+      "name": "Discusses companies or stores in a consumer/economic context, such as buying products, prices, advertising, revenue, labeling, or customer tracking.",
+      "definition": "Discusses companies or stores in a consumer/economic context, such as buying products, prices, advertising, revenue, labeling, or customer tracking."
+    },
+    {
+      "name": "Uses child/parent-family vocabulary\u2014e.g., child/children/kid, parent/mom/dad, custody, adoption, or foster care.",
+      "definition": "Uses child/parent-family vocabulary\u2014e.g., child/children/kid, parent/mom/dad, custody, adoption, or foster care."
+    },
+    {
+      "name": "Explicitly references academic disciplines or scholarly roles in the STEM/humanities sphere (e.g., science, engineering, mathematics, humanities, social science, scientist)",
+      "definition": "Explicitly references academic disciplines or scholarly roles in the STEM/humanities sphere (e.g., science, engineering, mathematics, humanities, social science, scientist)"
+    },
+    {
+      "name": "mentions children or family/reproduction demographics (e.g. fetus/child, parents/family members, birth rates or population growth)",
+      "definition": "mentions children or family/reproduction demographics (e.g. fetus/child, parents/family members, birth rates or population growth)"
+    },
+    {
+      "name": "Discusses concrete public-safety mechanics in a firearms or road-traffic debate (e.g., guns/self-defense, seatbelts, speed limits, or cyclist-driver interactions).",
+      "definition": "Discusses concrete public-safety mechanics in a firearms or road-traffic debate (e.g., guns/self-defense, seatbelts, speed limits, or cyclist-driver interactions)."
+    },
+    {
+      "name": "The reply shifts to a meta-level discussion of how a belief should be justified\u2014explicitly talking about evidence, proof, experiments/scientific method, expert consensus, or the limits of what humans can know.",
+      "definition": "The reply shifts to a meta-level discussion of how a belief should be justified\u2014explicitly talking about evidence, proof, experiments/scientific method, expert consensus, or the limits of what humans can know."
+    },
+    {
+      "name": "Presents a concrete hypothetical/example scenario in order to argue about responsibility or blame (who is at fault, what intent counts, or who else is affected).",
+      "definition": "Presents a concrete hypothetical/example scenario in order to argue about responsibility or blame (who is at fault, what intent counts, or who else is affected)."
+    },
+    {
+      "name": "Explicitly mentions marriage or weddings (e.g., 'marry,' 'married,' 'marriage,' or 'wedding')",
+      "definition": "Explicitly mentions marriage or weddings (e.g., 'marry,' 'married,' 'marriage,' or 'wedding')"
+    },
+    {
+      "name": "The reply is primarily about consumer computing technology, naming specific devices/platforms or software (e.g., Mac/PC, smartphone, Android/iOS, Word, Google Glass) and discussing their features or comparisons.",
+      "definition": "The reply is primarily about consumer computing technology, naming specific devices/platforms or software (e.g., Mac/PC, smartphone, Android/iOS, Word, Google Glass) and discussing their features or comparisons."
+    },
+    {
+      "name": "Discusses abortion, including pro-choice/pro-life positions or whether a fetus/pregnancy counts as a life/person.",
+      "definition": "Discusses abortion, including pro-choice/pro-life positions or whether a fetus/pregnancy counts as a life/person."
+    },
+    {
+      "name": "Reframes the issue by contrasting a broad category with a narrower context-dependent version\u2014arguing that the thing is not inherently the problem or value, but only in a specific use, subset, or social context.",
+      "definition": "Reframes the issue by contrasting a broad category with a narrower context-dependent version\u2014arguing that the thing is not inherently the problem or value, but only in a specific use, subset, or social context."
+    },
+    {
+      "name": "Contains domain-specific policy/medical/scientific terminology plus concrete operational details about how a real-world system or intervention works.",
+      "definition": "Contains domain-specific policy/medical/scientific terminology plus concrete operational details about how a real-world system or intervention works."
+    },
+    {
+      "name": "Explicitly discusses a media work or outlet (such as a TV show, book series, or news channel), including people watching or reading it.",
+      "definition": "Explicitly discusses a media work or outlet (such as a TV show, book series, or news channel), including people watching or reading it."
+    },
+    {
+      "name": "Uses explicit movement labels like \\\"feminism\\\"/\\\"feminist\\\" or \\\"nationalism\\\"/\\\"patriotism\\\"/\\\"national pride\\\" as the main subject of the reply.",
+      "definition": "Uses explicit movement labels like \\\"feminism\\\"/\\\"feminist\\\" or \\\"nationalism\\\"/\\\"patriotism\\\"/\\\"national pride\\\" as the main subject of the reply."
+    },
+    {
+      "name": "Uses a counseling-style, empathy-focused narrative: it directly addresses the OP in second person while describing subjective feelings or relationship consequences, often with personal self-disclosure.",
+      "definition": "Uses a counseling-style, empathy-focused narrative: it directly addresses the OP in second person while describing subjective feelings or relationship consequences, often with personal self-disclosure."
+    },
+    {
+      "name": "The reply rebuts the view by walking through concrete real-world logistics or implementation details (e.g., labor, timing, serving size, delivery, legal procedure, workload).",
+      "definition": "The reply rebuts the view by walking through concrete real-world logistics or implementation details (e.g., labor, timing, serving size, delivery, legal procedure, workload)."
+    },
+    {
+      "name": "Contains explicit discussion of literal death or killing of people or animals (e.g., die/dead/killed/murder/corpse/life support).",
+      "definition": "Contains explicit discussion of literal death or killing of people or animals (e.g., die/dead/killed/murder/corpse/life support)."
+    },
+    {
+      "name": "The reply pushes back on a blanket rule about how people talk or argue, saying that a specific word/label/tone/debate tactic is not automatically invalid or bad and can be acceptable depending on context.",
+      "definition": "The reply pushes back on a blanket rule about how people talk or argue, saying that a specific word/label/tone/debate tactic is not automatically invalid or bad and can be acceptable depending on context."
+    },
+    {
+      "name": "Explicitly discusses rights as entitlements, using the noun form 'right' or 'rights' in phrases like 'natural rights,' 'human rights,' 'right to life,' or 'right to self-defense/reproduce/parent/speak'",
+      "definition": "Explicitly discusses rights as entitlements, using the noun form 'right' or 'rights' in phrases like 'natural rights,' 'human rights,' 'right to life,' or 'right to self-defense/reproduce/parent/speak'"
+    },
+    {
+      "name": "Mentions software or video games, including gaming platforms (PC/consoles) or open-source code/projects.",
+      "definition": "Mentions software or video games, including gaming platforms (PC/consoles) or open-source code/projects."
+    },
+    {
+      "name": "Discusses feminist or women\u2019s-rights issues, especially gender inequality, bodily autonomy/consent, abortion, prostitution/sex work, topless protests, or the wage gap.",
+      "definition": "Discusses feminist or women\u2019s-rights issues, especially gender inequality, bodily autonomy/consent, abortion, prostitution/sex work, topless protests, or the wage gap."
+    },
+    {
+      "name": "The reply is about the mechanics of a formal/technical system\u2014e.g., calendar structure, password policy/security, or programming languages\u2014and explains how the system would work in practice.",
+      "definition": "The reply is about the mechanics of a formal/technical system\u2014e.g., calendar structure, password policy/security, or programming languages\u2014and explains how the system would work in practice."
+    },
+    {
+      "name": "Contains explicit discussion of taboo or stigmatized intimate/body-related topics, such as smoking/drug use, sex or sexual abuse, masturbation, pubic hair, farting, or STDs",
+      "definition": "Contains explicit discussion of taboo or stigmatized intimate/body-related topics, such as smoking/drug use, sex or sexual abuse, masturbation, pubic hair, farting, or STDs"
+    },
+    {
+      "name": "Discusses national political systems or geopolitical conflict, explicitly referring to regimes/ideologies and violent state-level events such as communism, dictatorships, wars, coups, revolutions, or terrorist attacks.",
+      "definition": "Discusses national political systems or geopolitical conflict, explicitly referring to regimes/ideologies and violent state-level events such as communism, dictatorships, wars, coups, revolutions, or terrorist attacks."
+    },
+    {
+      "name": "Discussion of politics/governance: the reply explicitly mentions political systems or actors such as democracy/government, senators/presidents/candidates, dictators, parties, or ideological labels.",
+      "definition": "Discussion of politics/governance: the reply explicitly mentions political systems or actors such as democracy/government, senators/presidents/candidates, dictators, parties, or ideological labels."
+    },
+    {
+      "name": "mentions crime-related acts or offenders explicitly, using terms like rape/rapist, crime/criminal, prison, or gangster",
+      "definition": "mentions crime-related acts or offenders explicitly, using terms like rape/rapist, crime/criminal, prison, or gangster"
+    },
+    {
+      "name": "mentions nonhuman animals, plant life, or biological species/ecosystems as part of the argument",
+      "definition": "mentions nonhuman animals, plant life, or biological species/ecosystems as part of the argument"
+    },
+    {
+      "name": "explicitly mentions voting or elections (e.g., vote, voters, ballot, election, candidates)",
+      "definition": "explicitly mentions voting or elections (e.g., vote, voters, ballot, election, candidates)"
+    }
+  ]
+}

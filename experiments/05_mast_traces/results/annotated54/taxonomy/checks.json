@@ -1,0 +1,17 @@
+{
+  "n_dimensions": 633,
+  "citation_coverage": 0.6906488923740443,
+  "n_criteria_listed": 25,
+  "n_criteria_in_mapping": 28,
+  "n_unplaced": 3,
+  "unplaced": [
+    "plan coherence",
+    "relevance filtering",
+    "hallucinated evidence"
+  ],
+  "n_duplicate_indices": 0,
+  "n_out_of_range": 0,
+  "n_name_mismatches": 0,
+  "name_mismatches": [],
+  "has_other": true
+}

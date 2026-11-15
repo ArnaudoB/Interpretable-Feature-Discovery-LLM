@@ -1,0 +1,10 @@
+{
+  "n_items": 54,
+  "by_framework": {
+    "AG2": 26,
+    "HyperAgent": 28
+  },
+  "degree": 40,
+  "taxonomy_min_cite": 2,
+  "taxonomy_max_output_tokens": 60000
+}

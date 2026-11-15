@@ -1,0 +1,71 @@
+{
+  "n_papers": 1500,
+  "by_year_decision": {
+    "2020": {
+      "accept": 134,
+      "reject": 298,
+      "withdrawn": 68
+    },
+    "2021": {
+      "accept": 144,
+      "reject": 291,
+      "withdrawn": 65
+    },
+    "2022": {
+      "accept": 162,
+      "reject": 226,
+      "withdrawn": 112
+    }
+  },
+  "reviews_per_paper": 3.5893333333333333,
+  "n_human_reviews": 5384,
+  "selected_human_words_median_by_year": {
+    "2020": 320.0,
+    "2021": 374.0,
+    "2022": 409.0
+  },
+  "target_words_median_by_year": {
+    "2020": 362.5,
+    "2021": 401.5,
+    "2022": 417.0
+  },
+  "prompt_words_median_by_year": {
+    "2020": 362.5,
+    "2021": 401.5,
+    "2022": 326.0
+  },
+  "pages_kept_median": 9.0,
+  "pages_total_median": 15.0,
+  "cut_fallback_full": 1,
+  "reencoded": 1,
+  "main_text_mb_max": 28.883391,
+  "revision_after_deadline_gt_1day": 2,
+  "revision_before_deadline_minus_30days": 3,
+  "papers_revised_after_submission": 1096,
+  "review_month": {
+    "2020": "October 2019",
+    "2021": "October 2020",
+    "2022": "October 2021"
+  },
+  "post_discussion_reviews_share": 0.16716196136701336,
+  "papers_excluded_no_clean_review": 19,
+  "papers_excluded_by_year": {
+    "2020": 10,
+    "2021": 8,
+    "2022": 1
+  },
+  "form_text_fields": {
+    "2020": [
+      "review"
+    ],
+    "2021": [
+      "title",
+      "review"
+    ],
+    "2022": [
+      "summary_of_the_paper",
+      "main_review",
+      "summary_of_the_review"
+    ]
+  }
+}

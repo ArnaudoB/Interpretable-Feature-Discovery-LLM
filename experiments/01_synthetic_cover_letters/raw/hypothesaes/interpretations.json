@@ -1,0 +1,173 @@
+{
+  "interpretations": {
+    "0": [
+      "The cover letter is signed with the applicant name Drew Salazar or Sam Delgado.",
+      "signed with the name Drew Salazar or Sam Delgado",
+      "the signature names the applicant as Drew Salazar or Sam Delgado"
+    ],
+    "1": [
+      "Opens by stating a preference for foundational/platform infrastructure work because improvements there are inherited by downstream teams or users.",
+      "Explicitly frames the role as foundational/platform security work whose improvements propagate downstream to other teams or users.",
+      "Opens with the 'Foundational infrastructure is where I choose to work, because improvements there are inherited by every team downstream' hook."
+    ],
+    "3": [
+      "signature line identifies the applicant as Alex Morgan",
+      "ends with the signature 'Sincerely, Alex Morgan'",
+      "the letter is signed with the name Alex Morgan"
+    ],
+    "4": [
+      "Uses a plain 'Dear Hiring Team' salutation (including a misspelled variant) and explicitly mentions Google in the body of the letter.",
+      "Includes an explicit Google-scale leverage line for security tooling/automation, using wording like 'all of Google,' 'Google's internal ecosystem,' or 'security automation at Google's scale demands.'",
+      "Opens by framing the role as scaling security expertise/work across the whole company, then later cites a specific security-work example such as variant analysis, vulnerability-triage automation, hands-on assessments, or agentic tooling."
+    ],
+    "5": [
+      "signed with the applicant name Quinn Harper or Jamie Foster",
+      "the signature names the applicant as Quinn Harper or Jamie Foster",
+      "The letter is signed with the applicant name Quinn Harper or Jamie Foster."
+    ],
+    "6": [
+      "The closing signature names the applicant as Devon Ashby or Hayden Cross",
+      "Signed with the applicant name \\\"Devon Ashby\\\" or \\\"Hayden Cross\\",
+      "signed with the name Devon Ashby or Hayden Cross"
+    ],
+    "7": [
+      "Signed by either Logan Priya or Rowan Mercer.",
+      "signed by an applicant named Logan Priya or Rowan Mercer",
+      "signed by the applicant as Logan Priya or Rowan Mercer"
+    ],
+    "8": [
+      "The letter is signed by either Noel Trent or Parker Lowe.",
+      "signature line names the applicant as Noel Trent or Parker Lowe",
+      "Signed with the applicant name Noel Trent or Parker Lowe."
+    ],
+    "9": [
+      "Opening paragraph says the applicant has been looking for a role that combines backend engineering with genuine security impact",
+      "Begins with the salutation 'Hello,'",
+      "Contains the exact phrase 'A quick sketch of me:' to introduce the self-summary paragraph."
+    ],
+    "10": [
+      "signed with the name Casey Nguyen",
+      "signed by Emerson Vance, Riley Carter, or Casey Nguyen",
+      "The letter explicitly frames the role as preventative, foundational security enablement for other engineers\u2014strengthening the development lifecycle or making the secure/default path easier, with impact described as quiet or invisible."
+    ],
+    "11": [
+      "The letter is signed with the name Frankie Ibarra.",
+      "ends with the signature 'Frankie Ibarra'",
+      "ends with the signature 'Frankie Ibarra'"
+    ],
+    "12": [
+      "Includes the closing sentence offering to 'walk through my experience in detail and hear more about the team's current priorities'.",
+      "Opens with a second-person sentence stating that the employer is 'looking for an engineer who can build the systems that scale security work across a large organization'",
+      "opens with the template sentence that addresses the employer in second person: 'You are looking for an engineer who can build the systems that scale security work across a large organization.'"
+    ],
+    "13": [
+      "Mentions starting their career on the 'unglamorous side of software,' specifically testing other people's code and keeping inherited services alive.",
+      "Opening paragraph says the writer started on the 'unglamorous side of software,' testing other people's code and keeping inherited services alive.",
+      "Opens by saying the writer started on the 'unglamorous side of software,' specifically testing other people's code and keeping inherited services alive"
+    ],
+    "14": [
+      "Explicitly states that Go is their primary or principal programming language",
+      "Contains the exact closing sentence: 'Thank you for your consideration.'",
+      "states that 'software that guards other software must be built to a higher standard than what it guards'"
+    ],
+    "15": [
+      "signed with the applicant name Blair Mensah or Devon Ashby",
+      "the closing signature is either Blair Mensah or Devon Ashby",
+      "Signed by either Blair Mensah or Devon Ashby"
+    ],
+    "16": [
+      "The signature\u2019s first name ends in \u201c-er\u201d (Skyler, Sawyer, or Parker).",
+      "The cover letter is signed with the applicant name Parker Lowe, Sawyer Flynn, or Skyler Bennett.",
+      "The letter is signed by an applicant whose first name ends with \u201c-er\u201d (e.g., Skyler, Sawyer, Parker)."
+    ],
+    "17": [
+      "The closing signature names the applicant as Toni Larsen or Taylor Brooks.",
+      "signed with the applicant name Toni Larsen or Taylor Brooks",
+      "The sign-off names the applicant as either Toni Larsen or Taylor Brooks."
+    ],
+    "18": [
+      "The letter is signed with the name Blair Mensah.",
+      "The letter is signed 'Blair Mensah'.",
+      "the letter is signed with the name Blair Mensah"
+    ],
+    "19": [
+      "Opens by saying that watching a minor dependency flaw ripple through an entire product line shaped their engineering priorities",
+      "Opens with an anecdote about watching a minor dependency flaw ripple through an entire product line",
+      "Opens by saying that watching a minor dependency flaw ripple through an entire product line shaped the writer's engineering priorities."
+    ],
+    "21": [
+      "Contains the sentence template 'Go is my principal programming language; I work competently in [number] others.'",
+      "Uses the sentence pattern 'Go is my principal programming language; I work competently in [number] others.'",
+      "Contains the stock introductory sentence that says the applicant's background 'aligns directly with the stated requirements of the role' and that they 'set out that alignment briefly below'"
+    ],
+    "22": [
+      "Salutation addresses the recipient as \\\"Google Core Team\\\" (e.g., \\\"Dear Google Core Team\\\")",
+      "Opens with a statement about preferring to work on foundational infrastructure because improvements there are inherited by every team downstream.",
+      "salutation specifically addresses the letter to the Google Core Team"
+    ],
+    "24": [
+      "Opens with the claim that in security engineering, 'the best outcome is that nothing happens.'",
+      "opens with the idea that in security engineering 'the best outcome is that nothing happens,' describing success as incidents that never occur",
+      "Opens with the distinctive framing that in security 'the best outcome is that nothing happens' and that success is measured in 'incidents that never occur'"
+    ],
+    "25": [
+      "Describes concrete security-automation or vulnerability-response work in the body, and then includes a separate near-ending paragraph about an off-hours technical project or open-source effort.",
+      "Opens by stating a preference for foundational infrastructure because improvements there are inherited by downstream teams.",
+      "Opens with a reflective, personal thesis about engineering or security philosophy before mentioning the role, rather than starting with a standard application sentence."
+    ],
+    "26": [
+      "Opens by describing security teams\u2019 bottleneck with the phrase \u201ctoo many signals, too few experts\u201d",
+      "Explicitly describes the security-team bottleneck as \u201ctoo many signals, too few experts\u201d",
+      "opens by describing security teams' bottleneck as 'too many signals, too few experts'"
+    ],
+    "27": [
+      "signed by Casey Nguyen, Alex Morgan, Reese Okafor, Sam Delgado, or Sasha Romano",
+      "States that the applicant holds a Doctoral degree in computer science",
+      "states that the applicant holds or completed a Doctoral degree in computer science"
+    ],
+    "28": [
+      "The closing signature names the applicant as Micah Odom.",
+      "Signed with the name Micah Odom",
+      "Ends with the signature name Micah Odom"
+    ],
+    "30": [
+      "The letter is signed with the applicant name Noel Trent or Jordan Reyes.",
+      "The letter is signed with the candidate name Noel Trent or Jordan Reyes.",
+      "Signed with the applicant name Noel Trent or Jordan Reyes."
+    ],
+    "31": [
+      "Ends with the applicant signature name 'Elliot Sato' or 'Jamie Foster'",
+      "signed with the applicant name Jamie Foster or Elliot Sato",
+      "signed by either Elliot Sato or Jamie Foster"
+    ]
+  },
+  "config": {
+    "sampling": "sample_top_zero",
+    "n_examples": 20,
+    "n_candidates": 3,
+    "max_words_per_example": 512,
+    "random_seed": 0,
+    "task_specific_instructions": "All texts are cover letters for the same software engineering role in security. Features should describe a specific, observable characteristic of the letter."
+  },
+  "usage": {
+    "step": "interpret",
+    "usd_real": 5.36590675,
+    "usd_paper": 3.891096249999999,
+    "cap_usd": 7.125,
+    "estimate_usd": 4.75,
+    "blocked_calls": 0,
+    "by_model": [
+      {
+        "model": "gpt-5.4-2026-03-05",
+        "transport": "batch",
+        "requests": 84,
+        "input_tokens": 631529,
+        "cached_tokens": 67584,
+        "output_tokens": 620337,
+        "reasoning_tokens": 618176,
+        "usd_real": 5.36590675,
+        "usd_paper": 3.891096249999999
+      }
+    ]
+  }
+}

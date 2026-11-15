@@ -1,0 +1,167 @@
+{
+  "citation_counts_32": {
+    "AI experience": 2450,
+    "Security assessment experience": 2383,
+    "Security automation experience": 2248,
+    "Agentic systems experience": 2177,
+    "Professional experience": 2125,
+    "Algorithmic strength": 2097,
+    "Security certification": 1779,
+    "Education level": 1657,
+    "Open-source contribution": 1567,
+    "Off-hours security practice": 1528,
+    "Python experience": 1459,
+    "Programming language breadth": 1171,
+    "Prestige signaling": 1084,
+    "Production delivery scope": 1056,
+    "Mission and company motivation": 1031,
+    "Side-project ambition": 774,
+    "Platform and developer enablement orientation": 768,
+    "Go experience": 764,
+    "Narrative framing and tone": 635,
+    "Security philosophy": 531,
+    "Motivation narrative": 483,
+    "Systems and technical depth": 446,
+    "Side-project initiative": 376,
+    "General security grounding": 372,
+    "Role alignment": 365,
+    "Employer prestige": 296,
+    "Impact quantification": 270,
+    "Maintenance orientation": 213,
+    "Closing posture": 198,
+    "Learning posture": 187,
+    "Engineering rigor": 113,
+    "Writing polish": 35
+  },
+  "Freq21": [
+    "AI experience",
+    "Security assessment experience",
+    "Security automation experience",
+    "Agentic systems experience",
+    "Professional experience",
+    "Algorithmic strength",
+    "Security certification",
+    "Education level",
+    "Open-source contribution",
+    "Off-hours security practice",
+    "Python experience",
+    "Programming language breadth",
+    "Prestige signaling",
+    "Production delivery scope",
+    "Mission and company motivation",
+    "Side-project ambition",
+    "Platform and developer enablement orientation",
+    "Go experience",
+    "Narrative framing and tone",
+    "Security philosophy",
+    "Motivation narrative"
+  ],
+  "kept21": [
+    "AI experience",
+    "Agentic systems experience",
+    "Algorithmic strength",
+    "Education level",
+    "Employer prestige",
+    "Go experience",
+    "Mission and company motivation",
+    "Motivation narrative",
+    "Off-hours security practice",
+    "Open-source contribution",
+    "Platform and developer enablement orientation",
+    "Prestige signaling",
+    "Production delivery scope",
+    "Professional experience",
+    "Programming language breadth",
+    "Python experience",
+    "Security assessment experience",
+    "Security automation experience",
+    "Security certification",
+    "Security philosophy",
+    "Side-project initiative"
+  ],
+  "Freq21_intersect_kept21": {
+    "n": 19,
+    "features": [
+      "AI experience",
+      "Agentic systems experience",
+      "Algorithmic strength",
+      "Education level",
+      "Go experience",
+      "Mission and company motivation",
+      "Motivation narrative",
+      "Off-hours security practice",
+      "Open-source contribution",
+      "Platform and developer enablement orientation",
+      "Prestige signaling",
+      "Production delivery scope",
+      "Professional experience",
+      "Programming language breadth",
+      "Python experience",
+      "Security assessment experience",
+      "Security automation experience",
+      "Security certification",
+      "Security philosophy"
+    ],
+    "Freq21_only": [
+      "Narrative framing and tone",
+      "Side-project ambition"
+    ],
+    "kept21_only": [
+      "Employer prestige",
+      "Side-project initiative"
+    ],
+    "tie_at_rank_21": false
+  },
+  "scorecards": {
+    "Freq21 + LLM scoring (1 rep, k32 frame)": {
+      "K": 21.0,
+      "SF": 0.875,
+      "SM": 0.7176638346743015,
+      "SR": 0.75,
+      "AF": 0.5238095238095238,
+      "LK": 0.08897474931152846
+    },
+    "Freq21 + LLM scoring (n*=14 mean, k32 frame)": {
+      "K": 21.0,
+      "SF": 0.9375,
+      "SM": 0.8174563854023238,
+      "SR": 0.875,
+      "AF": 0.5714285714285714,
+      "LK": 0.10214877529332908
+    },
+    "Freq21 + gated model (refit, no re-filter)": {
+      "K": 21.0,
+      "SF": 0.9375,
+      "SM": 0.8198661678263042,
+      "SR": 0.875,
+      "AF": 0.7142857142857143,
+      "LK": 0.09233825310030294
+    }
+  },
+  "reference_rows": {
+    "Ours (kept21 + gated model, tab:main)": {
+      "K": 21.0,
+      "SF": 1.0,
+      "SM": 0.8503718309395845,
+      "SR": 1.0,
+      "AF": 0.7619047619047619,
+      "LK": 0.090430017751021
+    },
+    "Reliable features + LLM scoring (PW-21 1 rep, tab:main)": {
+      "K": 21.0,
+      "SF": 0.9375,
+      "SM": 0.7919155623247507,
+      "SR": 0.9375,
+      "AF": 0.6666666666666666,
+      "LK": 0.0975940562947869
+    },
+    "Reliable features + LLM scoring-Multi-score (PW-21 n*=20, tab:main)": {
+      "K": 21.0,
+      "SF": 1.0,
+      "SM": 0.868099534101374,
+      "SR": 1.0,
+      "AF": 0.6666666666666666,
+      "LK": 0.10262826042032
+    }
+  }
+}

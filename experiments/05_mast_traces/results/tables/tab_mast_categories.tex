@@ -1,0 +1,29 @@
+\begin{table}[!htbp]
+\centering
+\small
+\begin{tabular}{@{}l r r r@{}}
+\toprule
+Category & AG2 & HyperAgent & Total \\
+ & ($n=26$) & ($n=28$) & \\
+\midrule
+Evaluator agent fails to be critical                         & 19 & --  & 19 \\
+No attempt to verify outcome                                 &  7 & 10  & 17 \\
+Trajectory restart                                           &  0 & 13  & 13 \\
+Invented content                                             &  3 &  6  &  9 \\
+Fail to detect ambiguities/contradictions                    &  5 &  4  &  9 \\
+Derailing from task objectives                               &  2 &  6  &  8 \\
+Proceed with incorrect assumptions                           &  7 & --  &  7 \\
+Step repetition                                              &  0 &  7  &  7 \\
+Blurring role(s)                                             &  0 &  4  &  4 \\
+Withholding relevant information                             &  0 &  4  &  4 \\
+Fail to elicit clarification                                 &  4 & --  &  4 \\
+Misalignment between internal thoughts and response message  &  0 &  2  &  2 \\
+Ignoring good suggestions from other agent                   &  0 &  2  &  2 \\
+Poor adherence to specified constraints                      &  1 & --  &  1 \\
+Claiming that a task is done while it is not true            &  0 &  1  &  1 \\
+Discontinued reasoning                                       &  0 &  1  &  1 \\
+\bottomrule
+\end{tabular}
+\caption{Failure categories that the MAST researchers flagged on the traces we analysed. Each entry counts the annotated traces on which the category was ticked. The traces are 26 AG2 traces (\textsc{GPT-4o} on GSM maths word problems) and 28 HyperAgent traces (SWE-bench Lite): the annotated subset of our 249 failed executions. The categories are the researchers' early-taxonomy labels as released, which come without definitions. ``--'' marks a category absent from that system's annotation form. Seven further categories on the forms were never flagged on these traces.}
+\label{tab:reb-mast-categories}
+\end{table}

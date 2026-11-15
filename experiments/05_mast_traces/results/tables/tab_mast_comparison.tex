@@ -1,0 +1,42 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.27\linewidth} r >{\raggedright\arraybackslash}X c@{}}
+\toprule
+MAST failure mode & Flags & Our discovered feature(s), 54 traces & Match \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{System design issues}} \\
+1.1 Disobey Task Specification        &  1 & Problem Interpretation; Answer Targeting; Output Format and Exactness & \cmark \\
+1.2 Disobey Role Specification        &  4 & --- & \xmark \\
+1.3 Step Repetition                   &  7 & Convergence and Completion; Execution Focus & \cmark$^{*}$ \\
+1.4 Loss of Conversation History      &  0 & State Tracking & \cmark$^{*}$ \\
+1.5 Unaware of Termination Conditions &  0 & Convergence and Completion & \cmark$^{*}$ \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Inter-agent misalignment}} \\
+2.1 Conversation Reset                & 13 & Convergence and Completion & \cmark$^{*}$ \\
+2.2 Fail to Ask for Clarification     &  4 & --- & \xmark \\
+2.3 Task Derailment                   &  8 & Execution Focus; Scope Control & \cmark \\
+2.4 Information Withholding           &  4 & --- & \xmark \\
+2.5 Ignored Other Agent's Input       &  2 & --- & \xmark \\
+2.6 Action-Reasoning Mismatch         &  2 & Reasoning Coherence & \cmark$^{*}$ \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Task verification}} \\
+3.1 Premature Termination             &  2 & Unsupported Closure & \cmark \\
+3.2 Weak Verification                 & 19 & Verification Fidelity & \cmark \\
+3.3 No or Incorrect Verification      & 17 & Verification Follow-Through; Sanity Checking & \cmark \\
+\midrule
+\multicolumn{4}{@{}l}{\textbf{Discovered by our method, with no MAST failure mode}} \\
+\textbf{Grounding} & 16 & \textbf{Unsupported Assumptions; Evidence Grounding; Codebase Grounding} & \\
+\textbf{Problem understanding} & 9 & \textbf{Problem Interpretation} & \\
+\textbf{Problem solving} & -- & \textbf{Quantitative Modeling; Calculation Accuracy; Diagnostic Accuracy; Localization and Targeting; Fix Alignment; Edit Quality} & \\
+\textbf{Tools and environment} & -- & \textbf{Environment and Tool Hygiene; Result Interpretation} & \\
+\bottomrule
+\end{tabularx}
+\caption{Correspondence between the 14 failure modes of the final MAST taxonomy (Table~\ref{tab:mast-taxonomy}) and the features our method discovers, without labels, on the 54 annotated traces (Table~\ref{tab:reb-mast-features-annotated}). Only features of the taxonomy are listed, not the single dimensions it left unplaced.
+\emph{Flags}: number of annotated traces on which the researchers ticked an early-taxonomy category corresponding to the mode. We map each early category to its final mode (e.g.\ \emph{Trajectory restart} to 2.1, \emph{Evaluator agent fails to be critical} to 3.2).
+In the bottom block, flags count early categories that were dropped from the final taxonomy: \emph{Invented content} and \emph{Proceed with incorrect assumptions} (Grounding), and \emph{Fail to detect ambiguities/contradictions} (Problem understanding).
+\cmark: our feature describes the same failure. \cmark$^{*}$: partial counterpart, our feature being broader (including when it is the closest feature for several modes) or not attributing the failure to a specific agent. \xmark: no counterpart. Matches are assessed by the authors.
+\emph{Final Correctness}, which records the outcome rather than a reason for failure, is omitted.}
+\label{tab:mast-comparison}
+\end{table}

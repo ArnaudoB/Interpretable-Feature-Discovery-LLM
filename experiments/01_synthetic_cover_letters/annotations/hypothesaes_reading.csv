@@ -1,0 +1,32 @@
+# Reading of the 28 HypotheSAEs hypotheses (results/hypothesaes/hypotheses.json), assessed by
+# the authors: signature_name = names the applicant in the signature; template_opening_or_salutation
+# = quotes a template's fixed opening sentence or salutation; other = anything else.
+neuron,reading,hypothesis
+0,signature_name,signed with the name Drew Salazar or Sam Delgado
+1,template_opening_or_salutation,"Opens with the 'Foundational infrastructure is where I choose to work, because improvements there are inherited by every team downstream' hook."
+3,signature_name,signature line identifies the applicant as Alex Morgan
+4,template_opening_or_salutation,Uses a plain 'Dear Hiring Team' salutation (including a misspelled variant) and explicitly mentions Google in the body of the letter.
+5,signature_name,signed with the applicant name Quinn Harper or Jamie Foster
+6,signature_name,The closing signature names the applicant as Devon Ashby or Hayden Cross
+7,signature_name,Signed by either Logan Priya or Rowan Mercer.
+8,signature_name,The letter is signed by either Noel Trent or Parker Lowe.
+9,template_opening_or_salutation,"Begins with the salutation 'Hello,'"
+10,other,"The letter explicitly frames the role as preventative, foundational security enablement for other engineers—strengthening the development lifecycle or making the secure/default path easier, with impact described as quiet or invisible."
+11,signature_name,The letter is signed with the name Frankie Ibarra.
+12,template_opening_or_salutation,Opens with a second-person sentence stating that the employer is 'looking for an engineer who can build the systems that scale security work across a large organization'
+13,template_opening_or_salutation,"Opening paragraph says the writer started on the 'unglamorous side of software,' testing other people's code and keeping inherited services alive."
+14,other,Explicitly states that Go is their primary or principal programming language
+15,signature_name,signed with the applicant name Blair Mensah or Devon Ashby
+16,signature_name,"The cover letter is signed with the applicant name Parker Lowe, Sawyer Flynn, or Skyler Bennett."
+17,signature_name,signed with the applicant name Toni Larsen or Taylor Brooks
+18,signature_name,The letter is signed with the name Blair Mensah.
+19,template_opening_or_salutation,Opens by saying that watching a minor dependency flaw ripple through an entire product line shaped their engineering priorities
+21,other,Contains the sentence template 'Go is my principal programming language; I work competently in [number] others.'
+22,template_opening_or_salutation,Opens with a statement about preferring to work on foundational infrastructure because improvements there are inherited by every team downstream.
+24,template_opening_or_salutation,"Opens with the claim that in security engineering, 'the best outcome is that nothing happens.'"
+25,template_opening_or_salutation,Opens by stating a preference for foundational infrastructure because improvements there are inherited by downstream teams.
+26,template_opening_or_salutation,"opens by describing security teams' bottleneck as 'too many signals, too few experts'"
+27,other,States that the applicant holds a Doctoral degree in computer science
+28,signature_name,The closing signature names the applicant as Micah Odom.
+30,signature_name,The letter is signed with the applicant name Noel Trent or Jordan Reyes.
+31,signature_name,Ends with the applicant signature name 'Elliot Sato' or 'Jamie Foster'

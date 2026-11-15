@@ -1,0 +1,30 @@
+{
+  "n_records": 52742,
+  "by_model": {
+    "gpt-5.4-mini-2026-03-17": 52387,
+    "gpt-5.4-2026-03-05": 355
+  },
+  "by_model_and_kind": {
+    "gpt-5.4-mini-2026-03-17": {
+      "pw_run": 10000,
+      "pwtx": 9800,
+      "m1score": 6339,
+      "pw": 6048,
+      "pw_pooled": 5400,
+      "pw_open": 4000,
+      "cmp": 4000,
+      "pwcanon_k21": 4000,
+      "pwcanon_k32": 2800
+    },
+    "gpt-5.4-2026-03-05": {
+      "rubric_stab": 100,
+      "rubric_stab_open": 51,
+      "taxo_boot": 50,
+      "letterboot_taxo": 50,
+      "m1boot_elic": 50,
+      "taxo_pool": 50,
+      "rubric": 3,
+      "taxonomy_v2": 1
+    }
+  }
+}

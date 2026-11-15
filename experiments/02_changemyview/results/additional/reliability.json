@@ -1,0 +1,57 @@
+{
+  "sanity_gate": {
+    "observed": {
+      "D + PW": 0.8296260351958094,
+      "D + BT (half)": 0.7602395071107684,
+      "D + BT (Spearman-Brown of median)": 0.863790983033456
+    },
+    "paper_values": {
+      "D + PW": 0.83,
+      "D + BT (half)": 0.76,
+      "D + BT (Spearman-Brown of median)": 0.86
+    },
+    "passed": true
+  },
+  "medians": {
+    "D (29)": {
+      "test_retest_PW": 0.8296260351958094,
+      "test_retest_BT_half": 0.7602395071107684,
+      "test_retest_BT_spearman_brown": 0.863790983033456,
+      "cross_protocol_PW_vs_BT": 0.7472569589395693,
+      "n": 29
+    },
+    "Dr (16, kept)": {
+      "test_retest_PW": 0.8419656970177061,
+      "test_retest_BT_half": 0.7684030058354205,
+      "test_retest_BT_spearman_brown": 0.8690334044083281,
+      "cross_protocol_PW_vs_BT": 0.7479379285926302,
+      "n": 16
+    },
+    "D minus Dr (13, dropped)": {
+      "test_retest_PW": 0.8073622869834455,
+      "test_retest_BT_half": 0.7527008907645073,
+      "test_retest_BT_spearman_brown": 0.85890398610591,
+      "cross_protocol_PW_vs_BT": 0.7472569589395693,
+      "n": 13
+    }
+  },
+  "minimum": {
+    "test_retest_PW": {
+      "min": 0.5900170196169273,
+      "feature": "Audience tailoring"
+    },
+    "test_retest_BT_half": {
+      "min": 0.6517148831353353,
+      "feature": "Reframing and normalization"
+    },
+    "test_retest_BT_spearman_brown": {
+      "min": 0.7891372655046014,
+      "feature": "Reframing and normalization"
+    },
+    "cross_protocol_PW_vs_BT": {
+      "min": 0.5986456435428367,
+      "feature": "Audience tailoring"
+    }
+  },
+  "notes": "test-retest values read back from results/dimensionality/reliability.parquet; cross-protocol Spearman over the 1,600 heldout exchanges, PW two-run mean vs BT, joined on (pair_id, side)"
+}

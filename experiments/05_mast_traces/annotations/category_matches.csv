@@ -1,0 +1,23 @@
+# Researchers' categories vs. discovered features on the 54 annotated traces (Table tab:mast-match),
+# assessed by the authors. One row per early-taxonomy category flagged at least once on these traces.
+# category: the category as released (trailing period dropped); table_label: as shown in the table;
+# flags: annotated traces on which it was ticked (step 07 checks this against the labels of step 01);
+# closest_feature: the closest feature of results/annotated54/taxonomy (empty: none);
+# match: direct (same failure) | partial (the feature is broader, or does not blame a specific agent) | none.
+category,table_label,flags,closest_feature,match
+Evaluator agent fails to be critical,Evaluator agent fails to be critical,19,Verification Fidelity,partial
+No attempt to verify outcome,No attempt to verify outcome,17,Verification Follow-Through,direct
+Trajectory restart,Trajectory restart,13,Convergence and Completion,partial
+Invented content,Invented content,9,Evidence Grounding,partial
+Fail to detect ambiguities/contradictions,Fail to detect ambiguities/contradictions,9,Problem Interpretation,partial
+Derailing from task objectives,Derailing from task objectives,8,Execution Focus,direct
+Proceed with incorrect assumptions,Proceed with incorrect assumptions,7,Unsupported Assumptions,direct
+Step repetition,Step repetition,7,Convergence and Completion,partial
+Misalignment between internal thoughts and response message,Misalignment between thoughts and response,2,Reasoning Coherence,partial
+Poor adherence to specified constraints,Poor adherence to specified constraints,1,Output Format and Exactness,direct
+Claiming that a task is done while it is not true,Claiming that a task is done while it is not,1,Unsupported Closure,direct
+Discontinued reasoning,Discontinued reasoning,1,Convergence and Completion,partial
+Blurring role(s),Blurring role(s),4,,none
+Withholding relevant information,Withholding relevant information,4,,none
+Fail to elicit clarification,Fail to elicit clarification,4,,none
+Ignoring good suggestions from other agent,Ignoring good suggestions from other agent,2,,none

@@ -1,0 +1,203 @@
+{
+  "sae": {
+    "M": 64,
+    "K": 4,
+    "seed": 0,
+    "n_train": 720,
+    "n_val": 80,
+    "n_epochs": 200,
+    "patience": 5,
+    "checkpoint_dir": "raw/hypothesaes/sae/M64_K4_seed0"
+  },
+  "alive_neurons_train": 64,
+  "n_select": 30,
+  "selected": [
+    {
+      "neuron": 23,
+      "coef": -0.5395853511955955,
+      "prevalence_all": 0.09790681971640783,
+      "prevalence_train": 0.10125
+    },
+    {
+      "neuron": 7,
+      "coef": 0.4205795265730891,
+      "prevalence_all": 0.08338960162052667,
+      "prevalence_train": 0.085
+    },
+    {
+      "neuron": 55,
+      "coef": -0.3897577881604421,
+      "prevalence_all": 0.0688723835246455,
+      "prevalence_train": 0.06875
+    },
+    {
+      "neuron": 52,
+      "coef": 0.334266143741379,
+      "prevalence_all": 0.1137744767049291,
+      "prevalence_train": 0.10125
+    },
+    {
+      "neuron": 53,
+      "coef": -0.2824131819324389,
+      "prevalence_all": 0.07528696826468602,
+      "prevalence_train": 0.075
+    },
+    {
+      "neuron": 60,
+      "coef": -0.27122464862955165,
+      "prevalence_all": 0.09149223497636733,
+      "prevalence_train": 0.075
+    },
+    {
+      "neuron": 34,
+      "coef": -0.24185619058015617,
+      "prevalence_all": 0.08035111411208642,
+      "prevalence_train": 0.09375
+    },
+    {
+      "neuron": 12,
+      "coef": 0.213490857564099,
+      "prevalence_all": 0.08845374746792707,
+      "prevalence_train": 0.08875
+    },
+    {
+      "neuron": 17,
+      "coef": 0.16697971758086969,
+      "prevalence_all": 0.07056043214044565,
+      "prevalence_train": 0.07625
+    },
+    {
+      "neuron": 32,
+      "coef": -0.15236396626644838,
+      "prevalence_all": 0.09081701553004727,
+      "prevalence_train": 0.07125
+    },
+    {
+      "neuron": 26,
+      "coef": -0.14119491378115426,
+      "prevalence_all": 0.07326130992572587,
+      "prevalence_train": 0.07
+    },
+    {
+      "neuron": 50,
+      "coef": 0.13127557008443982,
+      "prevalence_all": 0.08912896691424713,
+      "prevalence_train": 0.0925
+    },
+    {
+      "neuron": 4,
+      "coef": 0.11585178455327386,
+      "prevalence_all": 0.09858203916272788,
+      "prevalence_train": 0.105
+    },
+    {
+      "neuron": 0,
+      "coef": 0.11417098041806778,
+      "prevalence_all": 0.05739365293720459,
+      "prevalence_train": 0.05125
+    },
+    {
+      "neuron": 9,
+      "coef": -0.09910018935706567,
+      "prevalence_all": 0.05536799459824443,
+      "prevalence_train": 0.06375
+    },
+    {
+      "neuron": 45,
+      "coef": 0.07527595889921147,
+      "prevalence_all": 0.08338960162052667,
+      "prevalence_train": 0.085
+    },
+    {
+      "neuron": 13,
+      "coef": 0.07259092199353746,
+      "prevalence_all": 0.0661715057393653,
+      "prevalence_train": 0.07125
+    },
+    {
+      "neuron": 43,
+      "coef": -0.0674783844367449,
+      "prevalence_all": 0.08406482106684672,
+      "prevalence_train": 0.075
+    },
+    {
+      "neuron": 41,
+      "coef": -0.057310721257645754,
+      "prevalence_all": 0.051654287643484134,
+      "prevalence_train": 0.05
+    },
+    {
+      "neuron": 6,
+      "coef": 0.04409147224666165,
+      "prevalence_all": 0.03409858203916273,
+      "prevalence_train": 0.045
+    },
+    {
+      "neuron": 16,
+      "coef": -0.037705814517034766,
+      "prevalence_all": 0.062457798784604994,
+      "prevalence_train": 0.0675
+    },
+    {
+      "neuron": 35,
+      "coef": 0.03409156583797981,
+      "prevalence_all": 0.0550303848750844,
+      "prevalence_train": 0.05625
+    },
+    {
+      "neuron": 47,
+      "coef": -0.027929643173328297,
+      "prevalence_all": 0.039837947332883185,
+      "prevalence_train": 0.0525
+    },
+    {
+      "neuron": 40,
+      "coef": 0.020398783407837486,
+      "prevalence_all": 0.07528696826468602,
+      "prevalence_train": 0.08125
+    },
+    {
+      "neuron": 8,
+      "coef": -0.018850101317889258,
+      "prevalence_all": 0.04152599594868332,
+      "prevalence_train": 0.0425
+    },
+    {
+      "neuron": 27,
+      "coef": 0.016394953146967737,
+      "prevalence_all": 0.10060769750168805,
+      "prevalence_train": 0.08
+    },
+    {
+      "neuron": 59,
+      "coef": -0.011771042033879976,
+      "prevalence_all": 0.0925050641458474,
+      "prevalence_train": 0.09
+    },
+    {
+      "neuron": 20,
+      "coef": -0.007032572481923696,
+      "prevalence_all": 0.09689399054692775,
+      "prevalence_train": 0.08
+    },
+    {
+      "neuron": 42,
+      "coef": -0.005901771012560409,
+      "prevalence_all": 0.048953409858203914,
+      "prevalence_train": 0.04875
+    },
+    {
+      "neuron": 39,
+      "coef": -0.002628258488658098,
+      "prevalence_all": 0.04794058068872384,
+      "prevalence_train": 0.06375
+    }
+  ],
+  "selection": {
+    "method": "lasso",
+    "classification": true,
+    "np_random_seed": 0,
+    "n_train_pairs": 400,
+    "design": "(Z_AI - Z_human) x sign"
+  }
+}

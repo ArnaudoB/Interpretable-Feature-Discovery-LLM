@@ -1,0 +1,79 @@
+{
+  "2020": {
+    "text": [
+      "review"
+    ],
+    "rating": "rating",
+    "confidence": "experience_assessment",
+    "enum": [
+      "rating",
+      "experience_assessment",
+      "review_assessment:_thoroughness_in_paper_reading",
+      "review_assessment:_checking_correctness_of_derivations_and_theory",
+      "review_assessment:_checking_correctness_of_experiments"
+    ],
+    "order": [
+      "title",
+      "review",
+      "rating",
+      "experience_assessment",
+      "review_assessment:_thoroughness_in_paper_reading",
+      "review_assessment:_checking_correctness_of_derivations_and_theory",
+      "review_assessment:_checking_correctness_of_experiments"
+    ],
+    "dropped": [
+      "title"
+    ]
+  },
+  "2021": {
+    "text": [
+      "title",
+      "review"
+    ],
+    "rating": "rating",
+    "confidence": "confidence",
+    "enum": [
+      "rating",
+      "confidence"
+    ],
+    "order": [
+      "title",
+      "review",
+      "rating",
+      "confidence"
+    ],
+    "dropped": []
+  },
+  "2022": {
+    "text": [
+      "summary_of_the_paper",
+      "main_review",
+      "summary_of_the_review"
+    ],
+    "rating": "recommendation",
+    "confidence": "confidence",
+    "enum": [
+      "correctness",
+      "technical_novelty_and_significance",
+      "empirical_novelty_and_significance",
+      "flag_for_ethics_review",
+      "recommendation",
+      "confidence"
+    ],
+    "order": [
+      "summary_of_the_paper",
+      "main_review",
+      "summary_of_the_review",
+      "correctness",
+      "technical_novelty_and_significance",
+      "empirical_novelty_and_significance",
+      "flag_for_ethics_review",
+      "details_of_ethics_concerns",
+      "recommendation",
+      "confidence"
+    ],
+    "dropped": [
+      "details_of_ethics_concerns"
+    ]
+  }
+}

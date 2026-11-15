@@ -1,0 +1,67 @@
+# Experiment 4 -- AI-written vs human-written ICLR reviews.
+# Analysis half: data, splits, thresholds, metrics. The API half (models, prompts, cells,
+# invitations) is pipeline.yaml.
+
+data:
+  years: [2020, 2021, 2022]          # every human review predates ChatGPT (30 Nov 2022)
+  per_year: 500
+  strata: [accept, reject, withdrawn] # desk-rejected papers have no reviews and are excluded
+  min_review_words: 100               # core.reviews.normalize.word_count over the text fields
+  # A human review carrying text written after the author discussion ("update after the
+  # authors' response", "after reading the response", ...; core.reviews.quality.post_discussion) is never the
+  # selected review: OpenReview keeps only the latest version, and the AI review, written from
+  # the submitted paper, cannot contain such text. A paper with none left is excluded.
+  exclude_post_discussion: true
+  # Years whose form the generator over-runs: the target is drawn from the pool of >= 100-word
+  # reviews without post-discussion markers (the pool the human side is drawn from), and the
+  # generator is asked for round(target / overshoot) words, overshoot = its median
+  # words/target on that year's form (2022: 1.2802 over 499 papers).
+  length_recalibration: {2022: {overshoot: 1.28}}
+  seed: 42                            # sampling order within each year x decision stratum
+  # paper deadlines (the Submission invitations carry no duedate); checked against the
+  # chosen revisions' dates in 01_build_items
+  submission_deadline: {2020: '2019-09-25', 2021: '2020-10-02', 2022: '2021-10-05'}
+  max_pdf_mb: 30                      # a main-text cut above this is re-encoded (see 01)
+  # review-form roles; the text fields are read from each year's form (00 discover)
+  rating_field: {2020: rating, 2021: rating, 2022: recommendation}
+  confidence_field: {2020: experience_assessment, 2021: confidence, 2022: confidence}
+  # Free-text fields kept out of the rendered text (so out of generation too):
+  # - 2020 `title` must match "Official Blind Review #[0-9]+": an identity marker, not text;
+  # - 2022 `details_of_ethics_concerns` is optional and filled in 9.5% of reviews, mostly with
+  #   "n/a"/"none" (1,247 of 13,161): an AI leaving it empty would label the review by format.
+  drop_text_fields: {2020: [title], 2022: [details_of_ethics_concerns]}
+
+splits:
+  seed: 42
+  n_train: 400                        # papers (= pairs); the other papers are held out
+  n_discovery: 150                    # training papers whose two reviews form the discovery set
+
+graph:
+  degrees: [5, 10, 20, 30, 40]        # nested prefixes of one union of random perfect matchings
+  degree: 40                          # 6,000 comparisons on 300 reviews (CMV)
+  seed: 42
+
+model:
+  type: gated_symmetric_logit
+  ridge: 1.0e-3
+  tol: 1.0e-5
+  max_iter: 2000
+  kappa_max: 50.0                     # gate (CMV)
+  rho_threshold: 0.75
+  kappa_max_sensitivity: 10.0         # Experiment 1 gate, sensitivity only
+
+task:
+  seed: 42                            # assign_signs (balanced +-1 deck)
+  n_folds: 5                          # GroupKFold by paper
+  c_grid_log10: [-3, 3, 13]
+  n_boot: 4000
+  boot_seed: 0
+
+quality:
+  length_ratio_bounds: [0.8, 1.25]    # median AI/human word ratio per year; outside -> stop
+
+validation:                           # step 10b
+  n_papers: 75                        # 150 training reviews, complete pairs
+  seed: 7
+  min_median_agreement: 0.5           # below -> stop before the prediction steps
+  flag_below: 0.5

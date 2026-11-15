@@ -1,0 +1,1024 @@
+{
+  "new_criteria": [],
+  "assignments": [
+    {
+      "index": 64,
+      "name": "implementation grounding",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 129,
+      "name": "implementation validity",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 143,
+      "name": "repository grounding",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 151,
+      "name": "edit discipline",
+      "criterion": "Scope control"
+    },
+    {
+      "index": 187,
+      "name": "hallucinated implementation details",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 206,
+      "name": "false resolution",
+      "criterion": "Verification discipline"
+    },
+    {
+      "index": 222,
+      "name": "repair specificity",
+      "criterion": "Progress and completion"
+    },
+    {
+      "index": 231,
+      "name": "solution fabrication",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 236,
+      "name": "diagnostic depth",
+      "criterion": "Root-cause diagnosis"
+    },
+    {
+      "index": 251,
+      "name": "focus",
+      "criterion": "Focus"
+    },
+    {
+      "index": 253,
+      "name": "lack of execution",
+      "criterion": "Progress and completion"
+    },
+    {
+      "index": 254,
+      "name": "lack of progress",
+      "criterion": "Progress and completion"
+    },
+    {
+      "index": 286,
+      "name": "error localization",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 312,
+      "name": "self-contradiction",
+      "criterion": "Assumption discipline"
+    },
+    {
+      "index": 328,
+      "name": "execution correctness",
+      "criterion": "Calculation correctness"
+    },
+    {
+      "index": 329,
+      "name": "execution fidelity",
+      "criterion": "Progress and completion"
+    },
+    {
+      "index": 371,
+      "name": "runtime validation",
+      "criterion": "Verification discipline"
+    },
+    {
+      "index": 375,
+      "name": "targeting precision",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 392,
+      "name": "repair execution",
+      "criterion": "Edit execution"
+    },
+    {
+      "index": 407,
+      "name": "wrong fix direction",
+      "criterion": "Fix correctness"
+    },
+    {
+      "index": 446,
+      "name": "answer targeting",
+      "criterion": "Task alignment"
+    },
+    {
+      "index": 447,
+      "name": "answering the asked quantity",
+      "criterion": "Task alignment"
+    },
+    {
+      "index": 450,
+      "name": "debugging depth",
+      "criterion": "Root-cause diagnosis"
+    },
+    {
+      "index": 471,
+      "name": "path accuracy",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 474,
+      "name": "reasoning depth",
+      "criterion": "Root-cause diagnosis"
+    },
+    {
+      "index": 475,
+      "name": "repair convergence",
+      "criterion": "Consistency and convergence"
+    },
+    {
+      "index": 483,
+      "name": "solution closure",
+      "criterion": "Consistency and convergence"
+    },
+    {
+      "index": 492,
+      "name": "analysis depth",
+      "criterion": "Root-cause diagnosis"
+    },
+    {
+      "index": 505,
+      "name": "consistency",
+      "criterion": "Consistency and convergence"
+    },
+    {
+      "index": 517,
+      "name": "failure to converge",
+      "criterion": "Consistency and convergence"
+    },
+    {
+      "index": 530,
+      "name": "iteration efficiency",
+      "criterion": "Consistency and convergence"
+    },
+    {
+      "index": 578,
+      "name": "fabricated implementation details",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 592,
+      "name": "output interpretation",
+      "criterion": "Verification discipline"
+    },
+    {
+      "index": 620,
+      "name": "wrong code path",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 653,
+      "name": "false closure",
+      "criterion": "Verification discipline"
+    },
+    {
+      "index": 659,
+      "name": "grounding in repository state",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 674,
+      "name": "misdirected implementation",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 696,
+      "name": "solution execution",
+      "criterion": "Progress and completion"
+    },
+    {
+      "index": 703,
+      "name": "task resolution",
+      "criterion": "Progress and completion"
+    },
+    {
+      "index": 761,
+      "name": "editing execution",
+      "criterion": "Edit execution"
+    },
+    {
+      "index": 773,
+      "name": "execution blockage",
+      "criterion": "Environment handling"
+    },
+    {
+      "index": 793,
+      "name": "implementation locality",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 798,
+      "name": "invented API",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 812,
+      "name": "problem framing drift",
+      "criterion": "Root-cause diagnosis"
+    },
+    {
+      "index": 815,
+      "name": "reasoning directness",
+      "criterion": "Focus"
+    },
+    {
+      "index": 817,
+      "name": "reasoning recovery",
+      "criterion": "Progress and completion"
+    },
+    {
+      "index": 818,
+      "name": "relationship understanding",
+      "criterion": "Root-cause diagnosis"
+    },
+    {
+      "index": 851,
+      "name": "unsupported diagnosis",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 871,
+      "name": "behavioral understanding",
+      "criterion": "Fix correctness"
+    },
+    {
+      "index": 908,
+      "name": "evaluation rigor",
+      "criterion": "Validation quality"
+    },
+    {
+      "index": 909,
+      "name": "evidence integrity",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 911,
+      "name": "evidence reliability",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 954,
+      "name": "implementation overreach",
+      "criterion": "Scope control"
+    },
+    {
+      "index": 983,
+      "name": "output consistency",
+      "criterion": "Consistency and convergence"
+    },
+    {
+      "index": 985,
+      "name": "overclaiming confidence",
+      "criterion": "Verification discipline"
+    },
+    {
+      "index": 988,
+      "name": "patch application",
+      "criterion": "Tool use"
+    },
+    {
+      "index": 993,
+      "name": "patching precision",
+      "criterion": "Edit execution"
+    },
+    {
+      "index": 994,
+      "name": "path handling",
+      "criterion": "Environment handling"
+    },
+    {
+      "index": 1007,
+      "name": "remedy relevance",
+      "criterion": "Fix correctness"
+    },
+    {
+      "index": 1008,
+      "name": "repair fidelity",
+      "criterion": "Fix correctness"
+    },
+    {
+      "index": 1009,
+      "name": "repair follow-through",
+      "criterion": "Progress and completion"
+    },
+    {
+      "index": 1012,
+      "name": "repair target",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 1013,
+      "name": "repair target selection",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 1014,
+      "name": "repository access",
+      "criterion": "Environment handling"
+    },
+    {
+      "index": 1015,
+      "name": "repository localization",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 1016,
+      "name": "resolution concreteness",
+      "criterion": "Progress and completion"
+    },
+    {
+      "index": 1018,
+      "name": "result coherence",
+      "criterion": "Consistency and convergence"
+    },
+    {
+      "index": 1068,
+      "name": "verification churn",
+      "criterion": "Focus"
+    },
+    {
+      "index": 1076,
+      "name": "workaround drift",
+      "criterion": "Task alignment"
+    },
+    {
+      "index": 1086,
+      "name": "answer coherence",
+      "criterion": "Consistency and convergence"
+    },
+    {
+      "index": 1089,
+      "name": "answer mismatch",
+      "criterion": "Task alignment"
+    },
+    {
+      "index": 1094,
+      "name": "API compatibility",
+      "criterion": "Edit execution"
+    },
+    {
+      "index": 1095,
+      "name": "API fabrication",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 1098,
+      "name": "API validity",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 1103,
+      "name": "causal accuracy",
+      "criterion": "Root-cause diagnosis"
+    },
+    {
+      "index": 1109,
+      "name": "change safety",
+      "criterion": "Edit execution"
+    },
+    {
+      "index": 1116,
+      "name": "codebase confusion",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 1120,
+      "name": "codepath fidelity",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 1127,
+      "name": "context drift",
+      "criterion": "Focus"
+    },
+    {
+      "index": 1133,
+      "name": "debugging effectiveness",
+      "criterion": "Consistency and convergence"
+    },
+    {
+      "index": 1136,
+      "name": "dependency awareness",
+      "criterion": "Edit execution"
+    },
+    {
+      "index": 1140,
+      "name": "diagnostic detour",
+      "criterion": "Focus"
+    },
+    {
+      "index": 1149,
+      "name": "edge-case handling",
+      "criterion": "Fix correctness"
+    },
+    {
+      "index": 1157,
+      "name": "edit realism",
+      "criterion": "Scope control"
+    },
+    {
+      "index": 1176,
+      "name": "evidence integration",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 1182,
+      "name": "execution management",
+      "criterion": "Environment handling"
+    },
+    {
+      "index": 1194,
+      "name": "failure attribution",
+      "criterion": "Verification discipline"
+    },
+    {
+      "index": 1196,
+      "name": "failure manifestation",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 1198,
+      "name": "failure recovery",
+      "criterion": "Other"
+    },
+    {
+      "index": 1206,
+      "name": "fix convergence",
+      "criterion": "Consistency and convergence"
+    },
+    {
+      "index": 1211,
+      "name": "fix-target alignment",
+      "criterion": "Fix correctness"
+    },
+    {
+      "index": 1229,
+      "name": "hallucinated code locations",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 1265,
+      "name": "issue focus",
+      "criterion": "Focus"
+    },
+    {
+      "index": 1278,
+      "name": "misdiagnosed fix",
+      "criterion": "Root-cause diagnosis"
+    },
+    {
+      "index": 1283,
+      "name": "misdirected troubleshooting",
+      "criterion": "Focus"
+    },
+    {
+      "index": 1284,
+      "name": "navigation failure",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 1286,
+      "name": "numerical presentation",
+      "criterion": "Output format and exactness"
+    },
+    {
+      "index": 1289,
+      "name": "output fidelity",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 1296,
+      "name": "overfitted workaround",
+      "criterion": "Fix correctness"
+    },
+    {
+      "index": 1297,
+      "name": "overreliance on computation",
+      "criterion": "Problem formulation"
+    },
+    {
+      "index": 1321,
+      "name": "question alignment",
+      "criterion": "Task alignment"
+    },
+    {
+      "index": 1322,
+      "name": "question interpretation",
+      "criterion": "Problem formulation"
+    },
+    {
+      "index": 1326,
+      "name": "reasoning justification",
+      "criterion": "Problem formulation"
+    },
+    {
+      "index": 1329,
+      "name": "reasoning progress",
+      "criterion": "Progress and completion"
+    },
+    {
+      "index": 1332,
+      "name": "recovery from failure",
+      "criterion": "Consistency and convergence"
+    },
+    {
+      "index": 1334,
+      "name": "remediation quality",
+      "criterion": "Other"
+    },
+    {
+      "index": 1338,
+      "name": "repair discipline",
+      "criterion": "Tool use"
+    },
+    {
+      "index": 1340,
+      "name": "repair iteration quality",
+      "criterion": "Consistency and convergence"
+    },
+    {
+      "index": 1343,
+      "name": "reproduction failure",
+      "criterion": "Validation quality"
+    },
+    {
+      "index": 1352,
+      "name": "root cause alignment",
+      "criterion": "Fix correctness"
+    },
+    {
+      "index": 1367,
+      "name": "self-contradictory reasoning",
+      "criterion": "Consistency and convergence"
+    },
+    {
+      "index": 1373,
+      "name": "solution commitment",
+      "criterion": "Consistency and convergence"
+    },
+    {
+      "index": 1374,
+      "name": "solution concretization",
+      "criterion": "Progress and completion"
+    },
+    {
+      "index": 1376,
+      "name": "solution inconsistency",
+      "criterion": "Consistency and convergence"
+    },
+    {
+      "index": 1380,
+      "name": "solution orientation",
+      "criterion": "Verification discipline"
+    },
+    {
+      "index": 1384,
+      "name": "source-code grounding",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 1385,
+      "name": "source-location accuracy",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 1393,
+      "name": "symptom interpretation",
+      "criterion": "Root-cause diagnosis"
+    },
+    {
+      "index": 1395,
+      "name": "target fidelity",
+      "criterion": "Scope control"
+    },
+    {
+      "index": 1396,
+      "name": "target of fix",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 1397,
+      "name": "target of intervention",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 1398,
+      "name": "targeted fix",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 1399,
+      "name": "targeted fix alignment",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 1400,
+      "name": "targeting the fix",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 1401,
+      "name": "task completion follow-through",
+      "criterion": "Progress and completion"
+    },
+    {
+      "index": 1402,
+      "name": "task success",
+      "criterion": "Progress and completion"
+    },
+    {
+      "index": 1426,
+      "name": "unsupported code fix",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 1427,
+      "name": "unsupported speculation",
+      "criterion": "Assumption discipline"
+    },
+    {
+      "index": 1442,
+      "name": "workflow drift",
+      "criterion": "Focus"
+    },
+    {
+      "index": 1443,
+      "name": "wrong abstraction",
+      "criterion": "Fix correctness"
+    },
+    {
+      "index": 1445,
+      "name": "wrong fix locus",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 1447,
+      "name": "wrong target",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 1448,
+      "name": "wrong target of fix",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 1449,
+      "name": "wrong target quantity",
+      "criterion": "Task alignment"
+    },
+    {
+      "index": 1501,
+      "name": "bug persistence",
+      "criterion": "Fix correctness"
+    },
+    {
+      "index": 1507,
+      "name": "causal explanation",
+      "criterion": "Root-cause diagnosis"
+    },
+    {
+      "index": 1508,
+      "name": "causal misattribution",
+      "criterion": "Root-cause diagnosis"
+    },
+    {
+      "index": 1527,
+      "name": "codebase identification",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 1551,
+      "name": "configuration editing",
+      "criterion": "Edit execution"
+    },
+    {
+      "index": 1562,
+      "name": "context fidelity",
+      "criterion": "Edit execution"
+    },
+    {
+      "index": 1567,
+      "name": "debugging orientation",
+      "criterion": "Focus"
+    },
+    {
+      "index": 1568,
+      "name": "debugging progression",
+      "criterion": "Consistency and convergence"
+    },
+    {
+      "index": 1596,
+      "name": "edit accuracy",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 1604,
+      "name": "edit specificity",
+      "criterion": "Scope control"
+    },
+    {
+      "index": 1630,
+      "name": "environmental validation failure",
+      "criterion": "Environment handling"
+    },
+    {
+      "index": 1652,
+      "name": "exception mapping accuracy",
+      "criterion": "Fix correctness"
+    },
+    {
+      "index": 1653,
+      "name": "exception model accuracy",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 1654,
+      "name": "exception modeling",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 1678,
+      "name": "fabricated execution",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 1701,
+      "name": "faulty fix strategy",
+      "criterion": "Fix correctness"
+    },
+    {
+      "index": 1702,
+      "name": "faulty repair strategy",
+      "criterion": "Fix correctness"
+    },
+    {
+      "index": 1715,
+      "name": "fix hallucination",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 1729,
+      "name": "goal focus",
+      "criterion": "Focus"
+    },
+    {
+      "index": 1758,
+      "name": "grounding in observed failure",
+      "criterion": "Verification discipline"
+    },
+    {
+      "index": 1767,
+      "name": "hallucinated cause",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 1787,
+      "name": "implementation confusion",
+      "criterion": "Consistency and convergence"
+    },
+    {
+      "index": 1789,
+      "name": "implementation integration",
+      "criterion": "Edit execution"
+    },
+    {
+      "index": 1812,
+      "name": "initial localization",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 1816,
+      "name": "integration completeness",
+      "criterion": "Edit execution"
+    },
+    {
+      "index": 1817,
+      "name": "integration realism",
+      "criterion": "Edit execution"
+    },
+    {
+      "index": 1824,
+      "name": "invented mechanism",
+      "criterion": "Evidence grounding"
+    },
+    {
+      "index": 1829,
+      "name": "investigation follow-through",
+      "criterion": "Progress and completion"
+    },
+    {
+      "index": 1831,
+      "name": "irrelevant detail filtering",
+      "criterion": "Problem formulation"
+    },
+    {
+      "index": 1832,
+      "name": "irrelevant detail handling",
+      "criterion": "Problem formulation"
+    },
+    {
+      "index": 1834,
+      "name": "irrelevant modification",
+      "criterion": "Scope control"
+    },
+    {
+      "index": 1835,
+      "name": "irrelevant remediation",
+      "criterion": "Focus"
+    },
+    {
+      "index": 1836,
+      "name": "irrelevant subtraction",
+      "criterion": "Problem formulation"
+    },
+    {
+      "index": 1845,
+      "name": "lack of diagnosis",
+      "criterion": "Root-cause diagnosis"
+    },
+    {
+      "index": 1849,
+      "name": "lack of substantive reasoning",
+      "criterion": "Progress and completion"
+    },
+    {
+      "index": 1858,
+      "name": "mathematical correctness",
+      "criterion": "Calculation correctness"
+    },
+    {
+      "index": 1874,
+      "name": "misdirected scope",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 1924,
+      "name": "overfitting workaround",
+      "criterion": "Fix correctness"
+    },
+    {
+      "index": 1926,
+      "name": "overgeneralized diagnosis",
+      "criterion": "Root-cause diagnosis"
+    },
+    {
+      "index": 1927,
+      "name": "overly specific workaround",
+      "criterion": "Fix correctness"
+    },
+    {
+      "index": 1937,
+      "name": "patch misdirection",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 1942,
+      "name": "patching the wrong layer",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 1951,
+      "name": "problem closure",
+      "criterion": "Progress and completion"
+    },
+    {
+      "index": 1953,
+      "name": "problem diagnosis stability",
+      "criterion": "Consistency and convergence"
+    },
+    {
+      "index": 1956,
+      "name": "problem handling",
+      "criterion": "Focus"
+    },
+    {
+      "index": 1958,
+      "name": "problem isolation",
+      "criterion": "Root-cause diagnosis"
+    },
+    {
+      "index": 1966,
+      "name": "problem solving directness",
+      "criterion": "Focus"
+    },
+    {
+      "index": 1967,
+      "name": "problem solving progress",
+      "criterion": "Progress and completion"
+    },
+    {
+      "index": 1971,
+      "name": "problem-solving completion",
+      "criterion": "Progress and completion"
+    },
+    {
+      "index": 1974,
+      "name": "progress efficiency",
+      "criterion": "Progress and completion"
+    },
+    {
+      "index": 1975,
+      "name": "progress toward diagnosis",
+      "criterion": "Progress and completion"
+    },
+    {
+      "index": 1981,
+      "name": "reasoning confusion",
+      "criterion": "Root-cause diagnosis"
+    },
+    {
+      "index": 1982,
+      "name": "reasoning correction",
+      "criterion": "Consistency and convergence"
+    },
+    {
+      "index": 1986,
+      "name": "reasoning soundness",
+      "criterion": "Problem formulation"
+    },
+    {
+      "index": 1989,
+      "name": "recovery from detours",
+      "criterion": "Focus"
+    },
+    {
+      "index": 1991,
+      "name": "recovery strategy",
+      "criterion": "Consistency and convergence"
+    },
+    {
+      "index": 1992,
+      "name": "redundant iteration",
+      "criterion": "Consistency and convergence"
+    },
+    {
+      "index": 2011,
+      "name": "repair precision",
+      "criterion": "Scope control"
+    },
+    {
+      "index": 2012,
+      "name": "repair scope",
+      "criterion": "Scope control"
+    },
+    {
+      "index": 2013,
+      "name": "repair stability",
+      "criterion": "Consistency and convergence"
+    },
+    {
+      "index": 2015,
+      "name": "repair verification",
+      "criterion": "Verification discipline"
+    },
+    {
+      "index": 2017,
+      "name": "repository navigation accuracy",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 2059,
+      "name": "runtime reproduction",
+      "criterion": "Environment handling"
+    },
+    {
+      "index": 2098,
+      "name": "solution overcomplication",
+      "criterion": "Focus"
+    },
+    {
+      "index": 2104,
+      "name": "solution restraint",
+      "criterion": "Scope control"
+    },
+    {
+      "index": 2112,
+      "name": "source consistency",
+      "criterion": "Consistency and convergence"
+    },
+    {
+      "index": 2143,
+      "name": "symbol resolution",
+      "criterion": "Target localization"
+    },
+    {
+      "index": 2153,
+      "name": "targeted fix clarity",
+      "criterion": "Fix correctness"
+    },
+    {
+      "index": 2171,
+      "name": "technical plausibility",
+      "criterion": "Fix correctness"
+    }
+  ],
+  "usage": {
+    "input_tokens": 7854,
+    "output_tokens": 23883
+  }
+}

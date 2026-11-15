@@ -1,0 +1,43 @@
+{
+  "requests": 2299,
+  "invalid_strict": 2299,
+  "invalid_tolerant_before": 130,
+  "why_before": {
+    "missing_criteria": 84,
+    "unknown_name": 45,
+    "duplicate_name": 1
+  },
+  "tries": [
+    {
+      "try": 1,
+      "still_invalid": 11,
+      "why": {
+        "missing_criteria": 6,
+        "unknown_name": 4,
+        "duplicate_name": 1
+      }
+    },
+    {
+      "try": 2,
+      "still_invalid": 1,
+      "why": {
+        "unknown_name": 1
+      }
+    },
+    {
+      "try": 3,
+      "still_invalid": 1,
+      "why": {
+        "unknown_name": 1
+      }
+    }
+  ],
+  "fit_report": {
+    "n_items": 2400,
+    "n_features": 29,
+    "coverage": 0.999985632183908,
+    "empty": 0,
+    "malformed": 0,
+    "incomplete": 1
+  }
+}

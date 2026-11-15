@@ -1,0 +1,621 @@
+{
+  "scores": {
+    "27": {
+      "Explicitly distinguishes two closely related but non-equivalent categories or abilities, often with wording like 'X is not the same as Y' or 'can do A but not B.'": {
+        "recall": 0.26,
+        "precision": 0.52,
+        "f1": 0.3466666666666667,
+        "correlation": 0.06425086500358237
+      },
+      "Uses a specific anecdote or hypothetical counterexample to show that two closely related traits/categories should not be treated as the same": {
+        "recall": 0.56,
+        "precision": 0.45161290322580644,
+        "f1": 0.5,
+        "correlation": -0.12419935699573033
+      },
+      "Uses a concrete everyday anecdote or simple hypothetical\u2014often about the commenter or someone close to them\u2014as the main support for the argument": {
+        "recall": 0.58,
+        "precision": 0.8055555555555556,
+        "f1": 0.6744186046511629,
+        "correlation": 0.46127814605529643
+      }
+    },
+    "41": {
+      "Discusses consumer commerce, with explicit references to companies/stores and market terms such as buying, full price, ads, labels, customers/consumers, revenue/profit, or product packaging.": {
+        "recall": 0.6486486486486487,
+        "precision": 0.9230769230769231,
+        "f1": 0.7619047619047619,
+        "correlation": 0.6648939849816266
+      },
+      "Discusses companies or stores in a consumer/economic context, such as buying products, prices, advertising, revenue, labeling, or customer tracking.": {
+        "recall": 0.7297297297297297,
+        "precision": 0.9310344827586207,
+        "f1": 0.8181818181818181,
+        "correlation": 0.6818909346258638
+      },
+      "Discusses consumer-market business details: shopping/buying products or a company\u2019s customer-facing practices such as pricing, advertising, labeling, revenue/profit, or tracking purchases.": {
+        "recall": 0.6756756756756757,
+        "precision": 0.9259259259259259,
+        "f1": 0.7812500000000001,
+        "correlation": 0.7173572854933878
+      }
+    },
+    "43": {
+      "Focuses on children/minors and parenting or child-welfare issues (such as custody, naming, vaccination, schooling, foster care, or child support).": {
+        "recall": 0.54,
+        "precision": 0.9310344827586207,
+        "f1": 0.6835443037974683,
+        "correlation": 0.755223249938288
+      },
+      "Uses child/parent-family vocabulary\u2014e.g., child/children/kid, parent/mom/dad, custody, adoption, or foster care.": {
+        "recall": 0.66,
+        "precision": 0.825,
+        "f1": 0.7333333333333334,
+        "correlation": 0.697924021680996
+      },
+      "Discussion of parenting/child-rearing: the reply centers on how children should be raised or supported by parents or the state (e.g., custody, adoption, foster care, child support, vaccination, or a child\u2019s surname).": {
+        "recall": 0.54,
+        "precision": 1.0,
+        "f1": 0.7012987012987013,
+        "correlation": 0.8276451214599386
+      }
+    },
+    "26": {
+      "The reply explicitly debates the status or value of academic fields/professions as 'science' or 'scientist'\u2014e.g., arguing whether someone or a discipline counts as science/scientist, or contrasting STEM with humanities/social sciences.": {
+        "recall": 0.3333333333333333,
+        "precision": 0.9411764705882353,
+        "f1": 0.49230769230769234,
+        "correlation": 0.6628795784160185
+      },
+      "Discusses academic disciplines in a science/STEM-versus-humanities context, explicitly naming fields like science/scientists, engineering, humanities, social sciences, physics, or computer science.": {
+        "recall": 0.6041666666666666,
+        "precision": 0.9354838709677419,
+        "f1": 0.7341772151898733,
+        "correlation": 0.6578979785634554
+      },
+      "Explicitly references academic disciplines or scholarly roles in the STEM/humanities sphere (e.g., science, engineering, mathematics, humanities, social science, scientist)": {
+        "recall": 0.7708333333333334,
+        "precision": 0.8604651162790697,
+        "f1": 0.8131868131868132,
+        "correlation": 0.6651301330357408
+      }
+    },
+    "17": {
+      "Explicitly reframes the OP\u2019s premise as blaming the wrong cause, using a 'not X / the real issue is Y' style correction": {
+        "recall": 0.56,
+        "precision": 0.5833333333333334,
+        "f1": 0.5714285714285714,
+        "correlation": 0.1900094048387094
+      },
+      "Point-by-point rebuttal that breaks the OP\u2019s broad proposal into specific subcases and argues each has practical implementation problems or harmful side effects.": {
+        "recall": 0.62,
+        "precision": 0.6888888888888889,
+        "f1": 0.6526315789473685,
+        "correlation": 0.3958061364184392
+      },
+      "mentions children or family/reproduction demographics (e.g. fetus/child, parents/family members, birth rates or population growth)": {
+        "recall": 0.64,
+        "precision": 0.7272727272727273,
+        "f1": 0.6808510638297872,
+        "correlation": 0.43571386546194757
+      }
+    },
+    "2": {
+      "Argues about practical safety rules for potentially lethal tools such as vehicles or firearms, emphasizing concrete procedures like speed limits, checking before opening car doors, or weapon training/use": {
+        "recall": 0.2,
+        "precision": 1.0,
+        "f1": 0.33333333333333337,
+        "correlation": 0.5536904944379735
+      },
+      "Discusses concrete public-safety situations involving firearms or road traffic, especially rules/responsibility for preventing injury": {
+        "recall": 0.52,
+        "precision": 1.0,
+        "f1": 0.6842105263157895,
+        "correlation": 0.7597948708186327
+      },
+      "Discusses concrete public-safety mechanics in a firearms or road-traffic debate (e.g., guns/self-defense, seatbelts, speed limits, or cyclist-driver interactions).": {
+        "recall": 0.58,
+        "precision": 1.0,
+        "f1": 0.7341772151898733,
+        "correlation": 0.7734955993526551
+      }
+    },
+    "62": {
+      "Explicitly frames the argument in terms of scientific/epistemic standards for truth\u2014mentioning things like evidence, hypotheses, experiments, burden of proof, repeatability, or expert/scientist consensus.": {
+        "recall": 0.58,
+        "precision": 0.8787878787878788,
+        "f1": 0.6987951807228915,
+        "correlation": 0.5964187917632403
+      },
+      "The reply shifts to a meta-level discussion of how a belief should be justified\u2014explicitly talking about evidence, proof, experiments/scientific method, expert consensus, or the limits of what humans can know.": {
+        "recall": 0.86,
+        "precision": 0.7818181818181819,
+        "f1": 0.819047619047619,
+        "correlation": 0.6208196054289196
+      },
+      "Frames the disagreement as whether an extraordinary or abstract claim is empirically supportable, explicitly discussing evidence/proof/testability and often invoking science or the scientific method.": {
+        "recall": 0.7,
+        "precision": 0.9210526315789473,
+        "f1": 0.7954545454545453,
+        "correlation": 0.6710919104552292
+      }
+    },
+    "36": {
+      "Uses concrete accident/crime/safety scenarios to argue about who is responsible or at fault for the consequences.": {
+        "recall": 0.54,
+        "precision": 0.75,
+        "f1": 0.627906976744186,
+        "correlation": 0.48470641368483536
+      },
+      "contains concrete example scenarios about harmful public conduct\u2014especially driving/road incidents or criminal-law cases\u2014to challenge the OP's rule": {
+        "recall": 0.5,
+        "precision": 0.8333333333333334,
+        "f1": 0.625,
+        "correlation": 0.5154585113819985
+      },
+      "Presents a concrete hypothetical/example scenario in order to argue about responsibility or blame (who is at fault, what intent counts, or who else is affected).": {
+        "recall": 0.8,
+        "precision": 0.6153846153846154,
+        "f1": 0.6956521739130435,
+        "correlation": 0.3386022092809308
+      }
+    },
+    "61": {
+      "Explicitly mentions marriage-related terms such as 'marriage', 'married', or 'marry'.": {
+        "recall": 0.325,
+        "precision": 0.9285714285714286,
+        "f1": 0.48148148148148157,
+        "correlation": 0.7522437477625252
+      },
+      "Contains multiple explicit marriage/wedding terms (e.g., marry/married/marriage, wedding, spouse, fianc\u00e9e, courthouse).": {
+        "recall": 0.35,
+        "precision": 1.0,
+        "f1": 0.5185185185185185,
+        "correlation": 0.7852613193937148
+      },
+      "Explicitly mentions marriage or weddings (e.g., 'marry,' 'married,' 'marriage,' or 'wedding')": {
+        "recall": 0.375,
+        "precision": 0.9375,
+        "f1": 0.5357142857142857,
+        "correlation": 0.7569931042100422
+      }
+    },
+    "52": {
+      "Mentions specific consumer computing/mobile technology products or platforms\u2014such as computer brands, operating systems, software versions, or device models (e.g., Mac/PC, Windows, Word 2010/2013, Android/iOS, Google Glass).": {
+        "recall": 0.38,
+        "precision": 0.9047619047619048,
+        "f1": 0.5352112676056339,
+        "correlation": 0.6863088965759648
+      },
+      "Discusses consumer computing technology, explicitly naming specific computer/mobile software or hardware platforms (e.g. Office/Word, Mac/PC, Windows/iOS/Android, Google Glass).": {
+        "recall": 0.38,
+        "precision": 1.0,
+        "f1": 0.5507246376811594,
+        "correlation": 0.7556094072170012
+      },
+      "The reply is primarily about consumer computing technology, naming specific devices/platforms or software (e.g., Mac/PC, smartphone, Android/iOS, Word, Google Glass) and discussing their features or comparisons.": {
+        "recall": 0.4,
+        "precision": 1.0,
+        "f1": 0.5714285714285715,
+        "correlation": 0.7680308637507289
+      }
+    },
+    "15": {
+      "Discusses abortion, explicitly framing it in terms of pro-choice/pro-life labels or whether abortion counts as murder/personhood.": {
+        "recall": 0.4,
+        "precision": 1.0,
+        "f1": 0.5714285714285715,
+        "correlation": 0.7740679435268536
+      },
+      "Discusses abortion, including pro-choice/pro-life positions or whether a fetus/pregnancy counts as a life/person.": {
+        "recall": 0.6285714285714286,
+        "precision": 1.0,
+        "f1": 0.7719298245614035,
+        "correlation": 0.8842939307486896
+      },
+      "Reply is specifically about abortion, using abortion-debate framing such as pro-choice/pro-life labels or arguments about fetal personhood/murder.": {
+        "recall": 0.5428571428571428,
+        "precision": 1.0,
+        "f1": 0.7037037037037037,
+        "correlation": 0.8516339133459468
+      }
+    },
+    "56": {
+      "Contains an explicit contrast between a thing in general and a narrower problematic version of it, arguing that only the bad/overused/miscontextualized form is the issue.": {
+        "recall": 0.78,
+        "precision": 0.5064935064935064,
+        "f1": 0.6141732283464567,
+        "correlation": -0.00978849150193968
+      },
+      "Reframes the issue by contrasting a broad category with a narrower context-dependent version\u2014arguing that the thing is not inherently the problem or value, but only in a specific use, subset, or social context.": {
+        "recall": 0.92,
+        "precision": 0.5609756097560976,
+        "f1": 0.6969696969696971,
+        "correlation": 0.2372679964890789
+      },
+      "Uses a contrastive reframing that says the thing itself is not inherently the issue or source of value, but that its effect depends on context, use, or what it represents (e.g. not CGI itself, not money itself, not cops in general).": {
+        "recall": 0.74,
+        "precision": 0.5285714285714286,
+        "f1": 0.6166666666666666,
+        "correlation": 0.12464204543774457
+      }
+    },
+    "29": {
+      "The reply argues at the level of implementation mechanics, describing concrete procedural/logistical details of how a policy or system would actually work in practice (e.g., specific institutions, steps, testing/counting/referral processes, or program phase-outs).": {
+        "recall": 0.5,
+        "precision": 0.8620689655172413,
+        "f1": 0.6329113924050632,
+        "correlation": 0.5197687967453763
+      },
+      "Explicitly proposes or points to a concrete alternative mechanism or existing system as the practical solution instead of the OP\u2019s proposal": {
+        "recall": 0.48,
+        "precision": 0.8571428571428571,
+        "f1": 0.6153846153846153,
+        "correlation": 0.3988670819278038
+      },
+      "Contains domain-specific policy/medical/scientific terminology plus concrete operational details about how a real-world system or intervention works.": {
+        "recall": 0.52,
+        "precision": 0.8387096774193549,
+        "f1": 0.6419753086419753,
+        "correlation": 0.450719677457761
+      }
+    },
+    "50": {
+      "The reply\u2019s main subject is a media work or outlet (such as a TV show, book series, comic, or news channel), and it discusses that media\u2019s appeal, purpose, or popularity.": {
+        "recall": 0.3541666666666667,
+        "precision": 0.8095238095238095,
+        "f1": 0.4927536231884058,
+        "correlation": 0.562823368723433
+      },
+      "Discusses a media work or outlet (TV show, book series, comic, or news channel) in terms of its audience/fandom or popularity, using cues like viewers/readers/fans, ratings, or why people watch/read it.": {
+        "recall": 0.25,
+        "precision": 0.9230769230769231,
+        "f1": 0.39344262295081966,
+        "correlation": 0.6548812051633363
+      },
+      "Explicitly discusses a media work or outlet (such as a TV show, book series, or news channel), including people watching or reading it.": {
+        "recall": 0.4375,
+        "precision": 0.7777777777777778,
+        "f1": 0.56,
+        "correlation": 0.573845482723181
+      }
+    },
+    "39": {
+      "Uses explicit movement labels like \\\"feminism\\\"/\\\"feminist\\\" or \\\"nationalism\\\"/\\\"patriotism\\\"/\\\"national pride\\\" as the main subject of the reply.": {
+        "recall": 0.375,
+        "precision": 1.0,
+        "f1": 0.5454545454545454,
+        "correlation": 0.7425650388168838
+      },
+      "Explicitly mentions the movement/ideology labels 'feminism'/'feminist' or 'nationalism'/'patriotism'": {
+        "recall": 0.34375,
+        "precision": 1.0,
+        "f1": 0.5116279069767442,
+        "correlation": 0.7553206160368255
+      },
+      "Uses the words \\\"feminism\\\"/\\\"feminist\\\" or \\\"nationalism\\\"/\\\"patriotism\\\" while arguing about what that ideology label means": {
+        "recall": 0.34375,
+        "precision": 1.0,
+        "f1": 0.5116279069767442,
+        "correlation": 0.7553206160368255
+      }
+    },
+    "44": {
+      "Uses an extended, concrete personal-life vignette\u2014usually first-person self-disclosure, or a vivid intimate hypothetical scene\u2014with specific details like age, job, family, dating, trauma, or therapy.": {
+        "recall": 0.4,
+        "precision": 0.9090909090909091,
+        "f1": 0.5555555555555556,
+        "correlation": 0.5626418728824264
+      },
+      "Uses a counseling-style, empathy-focused narrative: it directly addresses the OP in second person while describing subjective feelings or relationship consequences, often with personal self-disclosure.": {
+        "recall": 0.6,
+        "precision": 0.7894736842105263,
+        "f1": 0.6818181818181819,
+        "correlation": 0.4655394685410322
+      },
+      "Discusses a person\u2019s internal emotional or psychological struggles in detail, using introspective language about things like therapy, depression, dysphoria, trust issues, self-worth, loneliness, or fear": {
+        "recall": 0.44,
+        "precision": 0.9565217391304348,
+        "f1": 0.6027397260273973,
+        "correlation": 0.624730379055623
+      }
+    },
+    "9": {
+      "Uses a practical how-it-works explanation centered on concrete logistical or administrative details (time, labor, portioning, payment, or step-by-step process).": {
+        "recall": 0.425531914893617,
+        "precision": 0.7407407407407407,
+        "f1": 0.5405405405405406,
+        "correlation": 0.47334681400318174
+      },
+      "Gives a concrete, everyday logistics/process explanation centered on how resources or tasks are divided, shared, timed, delivered, or paid for": {
+        "recall": 0.48936170212765956,
+        "precision": 0.8214285714285714,
+        "f1": 0.6133333333333333,
+        "correlation": 0.5891163495932452
+      },
+      "The reply rebuts the view by walking through concrete real-world logistics or implementation details (e.g., labor, timing, serving size, delivery, legal procedure, workload).": {
+        "recall": 0.7446808510638298,
+        "precision": 0.5932203389830508,
+        "f1": 0.6603773584905661,
+        "correlation": 0.3450878389290297
+      }
+    },
+    "38": {
+      "Uses death or killing in a personal/non-criminal ethical context as the main example (e.g. suicide, abortion, organ donation, animal slaughter, or self-sacrifice).": {
+        "recall": 0.52,
+        "precision": 0.9629629629629629,
+        "f1": 0.6753246753246753,
+        "correlation": 0.6849979699161814
+      },
+      "The reply centers on death or killing as the core of the argument\u2014explicitly discussing beings dying/being killed (e.g., die, dead, death, kill, murder, corpse) and whether that death is morally acceptable.": {
+        "recall": 0.62,
+        "precision": 0.9117647058823529,
+        "f1": 0.7380952380952381,
+        "correlation": 0.676195349622709
+      },
+      "Contains explicit discussion of literal death or killing of people or animals (e.g., die/dead/killed/murder/corpse/life support).": {
+        "recall": 0.68,
+        "precision": 0.8947368421052632,
+        "f1": 0.7727272727272727,
+        "correlation": 0.668702918376304
+      }
+    },
+    "11": {
+      "The reply is about debate mechanics rather than the underlying topic, explicitly discussing how a discourse feature\u2014such as semantics/terminology, titles or labels, hypocrisy, name-calling/insults, or condescending wording\u2014affects an argument\u2019s validity, credibility, or persuasiveness.": {
+        "recall": 0.5,
+        "precision": 0.8064516129032258,
+        "f1": 0.6172839506172839,
+        "correlation": 0.5660126608143746
+      },
+      "The reply pushes back on a blanket rule about how people talk or argue, saying that a specific word/label/tone/debate tactic is not automatically invalid or bad and can be acceptable depending on context.": {
+        "recall": 0.7,
+        "precision": 0.6363636363636364,
+        "f1": 0.6666666666666666,
+        "correlation": 0.31712394028947416
+      },
+      "Focuses on argumentation mechanics\u2014discussing the validity, semantics, tone, hypocrisy, authority, or labeling within a debate rather than the underlying real-world topic": {
+        "recall": 0.66,
+        "precision": 0.559322033898305,
+        "f1": 0.6055045871559633,
+        "correlation": 0.19455348604393372
+      }
+    },
+    "13": {
+      "Uses explicit rights-based language, referring to a right/rights as an entitlement (e.g., 'human rights,' 'natural rights,' 'gun rights,' 'right to life,' or 'basic right').": {
+        "recall": 0.42857142857142855,
+        "precision": 0.8571428571428571,
+        "f1": 0.5714285714285714,
+        "correlation": 0.5812065672482025
+      },
+      "Explicitly discusses rights as entitlements, using the noun form 'right' or 'rights' in phrases like 'natural rights,' 'human rights,' 'right to life,' or 'right to self-defense/reproduce/parent/speak'": {
+        "recall": 0.5,
+        "precision": 0.9130434782608695,
+        "f1": 0.6461538461538461,
+        "correlation": 0.6427812209549527
+      },
+      "explicitly frames the argument in terms of someone having or not having a 'right'/'rights' (often 'natural' or 'human' rights)": {
+        "recall": 0.42857142857142855,
+        "precision": 0.8571428571428571,
+        "f1": 0.5714285714285714,
+        "correlation": 0.5513585467289626
+      }
+    },
+    "6": {
+      "Mentions software or video games, including gaming platforms (PC/consoles) or open-source code/projects.": {
+        "recall": 0.5365853658536586,
+        "precision": 0.9565217391304348,
+        "f1": 0.6875000000000001,
+        "correlation": 0.7640668578950495
+      },
+      "The reply explicitly discusses video games/gaming platforms or open-source software/programming projects.": {
+        "recall": 0.3902439024390244,
+        "precision": 1.0,
+        "f1": 0.5614035087719299,
+        "correlation": 0.714323051757187
+      },
+      "Explicitly discusses computing/gaming topics, such as video games/gaming platforms or software development/open-source software.": {
+        "recall": 0.5365853658536586,
+        "precision": 0.9565217391304348,
+        "f1": 0.6875000000000001,
+        "correlation": 0.7944641768477673
+      }
+    },
+    "18": {
+      "Frames the rebuttal around social-justice power imbalances\u2014e.g., consent, wage discrimination, women\u2019s bodily autonomy, prostitution/gender inequality, or anti-authoritarian loyalty.": {
+        "recall": 0.5777777777777777,
+        "precision": 0.8666666666666667,
+        "f1": 0.6933333333333332,
+        "correlation": 0.5925801017571674
+      },
+      "Argues from a gender-equality/women\u2019s-rights perspective, discussing topics like consent, abortion access, the wage gap, or prostitution": {
+        "recall": 0.4,
+        "precision": 0.9,
+        "f1": 0.5538461538461539,
+        "correlation": 0.5587439499926756
+      },
+      "Discusses feminist or women\u2019s-rights issues, especially gender inequality, bodily autonomy/consent, abortion, prostitution/sex work, topless protests, or the wage gap.": {
+        "recall": 0.6,
+        "precision": 0.84375,
+        "f1": 0.7012987012987012,
+        "correlation": 0.6089938971690744
+      }
+    },
+    "59": {
+      "The reply is about the mechanics of a formal/technical system\u2014e.g., calendar structure, password policy/security, or programming languages\u2014and explains how the system would work in practice.": {
+        "recall": 0.5925925925925926,
+        "precision": 0.9411764705882353,
+        "f1": 0.7272727272727272,
+        "correlation": 0.7231093696956805
+      },
+      "Discusses concrete rules and implementation constraints of a man-made formal system (such as calendar structure, password policy, or programming-language mechanics).": {
+        "recall": 0.5555555555555556,
+        "precision": 0.9375,
+        "f1": 0.6976744186046512,
+        "correlation": 0.728686028396482
+      },
+      "Discusses the design of an artificial rule-based symbolic system (such as a calendar, password scheme, or programming language), including concrete examples of how the rules would work.": {
+        "recall": 0.37037037037037035,
+        "precision": 1.0,
+        "f1": 0.5405405405405406,
+        "correlation": 0.681917933952903
+      }
+    },
+    "5": {
+      "Contains explicit discussion of taboo or stigmatized intimate/body-related topics, such as smoking/drug use, sex or sexual abuse, masturbation, pubic hair, farting, or STDs": {
+        "recall": 0.74,
+        "precision": 0.9736842105263158,
+        "f1": 0.8409090909090909,
+        "correlation": 0.7948188326591826
+      },
+      "Explicit discussion of private adult bodily/sexual matters or smoking/drug habits in a personal relationship or lifestyle-advice frame": {
+        "recall": 0.64,
+        "precision": 1.0,
+        "f1": 0.7804878048780487,
+        "correlation": 0.7311281315685378
+      },
+      "Discusses intimate private-body/adult-life matters in concrete terms\u2014e.g., sexual behavior or history, bodily functions/grooming, STDs, or personal smoking/substance habits.": {
+        "recall": 0.58,
+        "precision": 1.0,
+        "f1": 0.7341772151898733,
+        "correlation": 0.6956948460502737
+      }
+    },
+    "45": {
+      "references violent geopolitical events such as wars, coups, revolutions, invasions, or terrorist attacks": {
+        "recall": 0.46875,
+        "precision": 1.0,
+        "f1": 0.6382978723404256,
+        "correlation": 0.6739448483757002
+      },
+      "References violent political conflict or regime change\u2014e.g. wars, revolutions, coups, invasions, terrorism, or dictatorships.": {
+        "recall": 0.5,
+        "precision": 0.9411764705882353,
+        "f1": 0.6530612244897959,
+        "correlation": 0.7475110707665977
+      },
+      "Discusses national political systems or geopolitical conflict, explicitly referring to regimes/ideologies and violent state-level events such as communism, dictatorships, wars, coups, revolutions, or terrorist attacks.": {
+        "recall": 0.5,
+        "precision": 1.0,
+        "f1": 0.6666666666666666,
+        "correlation": 0.7657234666528809
+      }
+    },
+    "54": {
+      "Argues that a system uses a flawed proxy for quality\u2014e.g. votes, ratings, student reviews, ideology labels, or scientific credentials\u2014so it rewards/selects something other than actual competence or good outcomes.": {
+        "recall": 0.36,
+        "precision": 0.9473684210526315,
+        "f1": 0.5217391304347826,
+        "correlation": 0.4395557289760962
+      },
+      "Criticizes a selection or evaluation system by saying its incentives reward the wrong traits (e.g., popularity/rhetoric, hunger for power, entertainment value, or easy grading) instead of actual competence.": {
+        "recall": 0.32,
+        "precision": 0.8888888888888888,
+        "f1": 0.47058823529411764,
+        "correlation": 0.485776382260661
+      },
+      "Discussion of politics/governance: the reply explicitly mentions political systems or actors such as democracy/government, senators/presidents/candidates, dictators, parties, or ideological labels.": {
+        "recall": 0.66,
+        "precision": 0.825,
+        "f1": 0.7333333333333334,
+        "correlation": 0.5738641937670844
+      }
+    },
+    "51": {
+      "mentions crime-related acts or offenders explicitly, using terms like rape/rapist, crime/criminal, prison, or gangster": {
+        "recall": 0.5111111111111111,
+        "precision": 0.8214285714285714,
+        "f1": 0.6301369863013698,
+        "correlation": 0.5915186226582976
+      },
+      "Uses explicit crime/sexual-assault vocabulary, such as rape/rapist, prison, gangsters, criminal behavior, or police.": {
+        "recall": 0.4222222222222222,
+        "precision": 0.7916666666666666,
+        "f1": 0.5507246376811594,
+        "correlation": 0.5383093281338047
+      },
+      "Contains sexual-assault or criminal-subculture vocabulary, such as 'rape/rapist', 'prison/gangster', or 'black culture'.": {
+        "recall": 0.4222222222222222,
+        "precision": 0.8260869565217391,
+        "f1": 0.5588235294117647,
+        "correlation": 0.5847510328512062
+      }
+    },
+    "37": {
+      "Discusses non-human living things or ecology, with explicit mentions of animals/plants/species and concepts like ecosystems, biodiversity, or extinction.": {
+        "recall": 0.48,
+        "precision": 1.0,
+        "f1": 0.6486486486486487,
+        "correlation": 0.6406560101610976
+      },
+      "mentions nonhuman animals, plant life, or biological species/ecosystems as part of the argument": {
+        "recall": 0.68,
+        "precision": 0.9444444444444444,
+        "f1": 0.7906976744186047,
+        "correlation": 0.7025597797887093
+      },
+      "Discusses living populations in life-cycle terms\u2014people/animals/species being born, bred, killed, dying out, or needing replacement.": {
+        "recall": 0.6,
+        "precision": 0.967741935483871,
+        "f1": 0.7407407407407407,
+        "correlation": 0.7111284988451388
+      }
+    },
+    "8": {
+      "explicitly mentions voting or elections (e.g., vote, voters, ballot, election, candidates)": {
+        "recall": 0.8275862068965517,
+        "precision": 1.0,
+        "f1": 0.9056603773584906,
+        "correlation": 0.8551590128713625
+      },
+      "Explicitly discusses political voting or election mechanics, mentioning votes/voters/candidates/ballots/politicians.": {
+        "recall": 0.8275862068965517,
+        "precision": 1.0,
+        "f1": 0.9056603773584906,
+        "correlation": 0.8574179334408496
+      },
+      "Explicitly discusses casting votes in political elections (using terms like vote/voting, election, ballot, or candidate)": {
+        "recall": 0.7586206896551724,
+        "precision": 1.0,
+        "f1": 0.8627450980392156,
+        "correlation": 0.8718028809650011
+      }
+    }
+  },
+  "config": {
+    "sampling": "sample_top_zero",
+    "n_examples": 100,
+    "max_words_per_example": 512
+  },
+  "usage": {
+    "step": "fidelity",
+    "usd_real": 3.1886317500000088,
+    "usd_paper": 1.142677499999997,
+    "cap_usd": 4.5,
+    "estimate_usd": 3.0,
+    "blocked_calls": 0,
+    "by_model": [
+      {
+        "model": "gpt-5.4-mini-2026-03-17",
+        "transport": "batch",
+        "requests": 8226,
+        "input_tokens": 6503928,
+        "cached_tokens": 0,
+        "output_tokens": 327289,
+        "reasoning_tokens": 0,
+        "usd_real": 3.1753732500000087,
+        "usd_paper": 1.1402799999999969
+      },
+      {
+        "model": "gpt-5.4-mini-2026-03-17",
+        "transport": "sync",
+        "requests": 18,
+        "input_tokens": 13172,
+        "cached_tokens": 0,
+        "output_tokens": 751,
+        "reasoning_tokens": 0,
+        "usd_real": 0.0132585,
+        "usd_paper": 0.0023975000000000003
+      }
+    ]
+  }
+}

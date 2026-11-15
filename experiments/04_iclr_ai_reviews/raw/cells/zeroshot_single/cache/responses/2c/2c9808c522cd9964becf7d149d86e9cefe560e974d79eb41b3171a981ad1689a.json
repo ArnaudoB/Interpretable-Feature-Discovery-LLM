@@ -1,0 +1,1 @@
+{"request_hash": "2c9808c522cd9964becf7d149d86e9cefe560e974d79eb41b3171a981ad1689a", "custom_id": "zss:rv1960", "model": "gpt-5.4-mini-2026-03-17", "endpoint": "/v1/responses", "text": "{\"probability_ai\": 67}", "usage": {"input_tokens": 723, "output_tokens": 16}, "source": "batch", "batch_id": "batch_6af53047804c8190a6e3a2a84fa77bfa", "error": null}

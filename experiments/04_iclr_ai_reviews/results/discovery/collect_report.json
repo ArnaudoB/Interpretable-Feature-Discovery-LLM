@@ -1,0 +1,15 @@
+{
+  "n_specs": 6000,
+  "n_parsed": 6000,
+  "n_unparseable": 0,
+  "n_missing": 0,
+  "n_phrases": 55961,
+  "n_unique_phrase_norm": 21303,
+  "mean_dims": 9.326833333333333,
+  "usd_real": 11.473413749999999,
+  "usd_paper": 4.587649000000003,
+  "sources": {
+    "batch": 5940,
+    "realtime": 60
+  }
+}

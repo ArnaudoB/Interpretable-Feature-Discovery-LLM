@@ -1,0 +1,200 @@
+{
+  "protocol": "09_paired_lr.py pipeline, fit_select(..., random_state=0) for every arm (new and reference); contrasts vs refitted references only",
+  "sanity_gate": {
+    "passed": true,
+    "per_arm": {
+      "D + PW": {
+        "refit_n_correct": 501,
+        "published_n_correct": 501,
+        "refit_acc": 0.62625,
+        "published_acc": 0.62625,
+        "within_1_pair": true
+      },
+      "P + PW": {
+        "refit_n_correct": 490,
+        "published_n_correct": 490,
+        "refit_acc": 0.6125,
+        "published_acc": 0.6125,
+        "within_1_pair": true
+      },
+      "D + BT": {
+        "refit_n_correct": 492,
+        "published_n_correct": 491,
+        "refit_acc": 0.615,
+        "published_acc": 0.61375,
+        "within_1_pair": true
+      },
+      "P + BT": {
+        "refit_n_correct": 489,
+        "published_n_correct": 489,
+        "refit_acc": 0.61125,
+        "published_acc": 0.61125,
+        "within_1_pair": true
+      },
+      "#words": {
+        "refit_n_correct": 474,
+        "published_n_correct": 474,
+        "refit_acc": 0.5925,
+        "published_acc": 0.5925,
+        "within_1_pair": true,
+        "identical_to_shipped_predictions": true
+      }
+    },
+    "note": "every reference within one pair at random_state=0, so the 5-seed fallback was not triggered"
+  },
+  "fits": {
+    "D + PW": {
+      "dims": 29,
+      "nnz": 12,
+      "best_C": 0.1,
+      "acc": 0.62625,
+      "n_correct": 501
+    },
+    "P + PW": {
+      "dims": 16,
+      "nnz": 12,
+      "best_C": 0.31622776601683794,
+      "acc": 0.6125,
+      "n_correct": 490
+    },
+    "D + BT": {
+      "dims": 29,
+      "nnz": 14,
+      "best_C": 0.1,
+      "acc": 0.615,
+      "n_correct": 492
+    },
+    "P + BT": {
+      "dims": 16,
+      "nnz": 3,
+      "best_C": 0.03162277660168379,
+      "acc": 0.61125,
+      "n_correct": 489
+    },
+    "#words": {
+      "dims": 1,
+      "nnz": 1,
+      "best_C": 0.03162277660168379,
+      "acc": 0.5925,
+      "n_correct": 474
+    },
+    "P u D (PW)": {
+      "dims": 45,
+      "nnz": 45,
+      "best_C": 100.0,
+      "acc": 0.6025,
+      "n_correct": 482
+    },
+    "P u D (BT)": {
+      "dims": 45,
+      "nnz": 40,
+      "best_C": 1.0,
+      "acc": 0.59,
+      "n_correct": 472
+    },
+    "All interpretable (PW)": {
+      "dims": 88,
+      "nnz": 78,
+      "best_C": 1.0,
+      "acc": 0.605,
+      "n_correct": 484
+    }
+  },
+  "contrasts": [
+    {
+      "A": "P u D (PW)",
+      "B": "P + PW",
+      "acc_A": 0.6025,
+      "acc_B": 0.6125,
+      "diff_pp": -1.0,
+      "ci_lo_pp": -4.25,
+      "ci_hi_pp": 2.125,
+      "b": 81,
+      "c": 89,
+      "p_mcnemar": 0.5914845888899746,
+      "n": 800,
+      "p_holm": 0.6466556231512626
+    },
+    {
+      "A": "P u D (PW)",
+      "B": "D + PW",
+      "acc_A": 0.6025,
+      "acc_B": 0.62625,
+      "diff_pp": -2.375,
+      "ci_lo_pp": -5.25,
+      "ci_hi_pp": 0.375,
+      "b": 59,
+      "c": 78,
+      "p_mcnemar": 0.12377482507747664,
+      "n": 800,
+      "p_holm": 0.5145659249871601
+    },
+    {
+      "A": "P u D (BT)",
+      "B": "P + BT",
+      "acc_A": 0.59,
+      "acc_B": 0.61125,
+      "diff_pp": -2.125,
+      "ci_lo_pp": -5.75,
+      "ci_hi_pp": 1.5031250000000114,
+      "b": 102,
+      "c": 119,
+      "p_mcnemar": 0.28177589429577976,
+      "n": 800,
+      "p_holm": 0.6466556231512626
+    },
+    {
+      "A": "P u D (BT)",
+      "B": "D + BT",
+      "acc_A": 0.59,
+      "acc_B": 0.615,
+      "diff_pp": -2.5,
+      "ci_lo_pp": -5.375,
+      "ci_hi_pp": 0.375,
+      "b": 58,
+      "c": 78,
+      "p_mcnemar": 0.10291318499743202,
+      "n": 800,
+      "p_holm": 0.5145659249871601
+    },
+    {
+      "A": "All interpretable (PW)",
+      "B": "D + PW",
+      "acc_A": 0.605,
+      "acc_B": 0.62625,
+      "diff_pp": -2.125,
+      "ci_lo_pp": -5.375,
+      "ci_hi_pp": 0.8750000000000001,
+      "b": 75,
+      "c": 92,
+      "p_mcnemar": 0.2155518743837542,
+      "n": 800,
+      "p_holm": 0.6466556231512626
+    }
+  ],
+  "headroom_descriptive": {
+    "definition": "(acc - acc_#words) / (acc_ref - acc_#words); arm accuracies and acc_#words are the published ones",
+    "acc_#words": 0.5925,
+    "acc_ref": {
+      "Emb. (full)": 0.64875,
+      "All interpretable (PW, refit)": 0.605
+    },
+    "share": {
+      "D + PW": {
+        "Emb. (full)": 0.5999999999999989,
+        "All interpretable (PW, refit)": 2.7000000000000055
+      },
+      "Dr + PW": {
+        "Emb. (full)": 0.5111111111111099,
+        "All interpretable (PW, refit)": 2.3000000000000034
+      },
+      "P + PW": {
+        "Emb. (full)": 0.35555555555555574,
+        "All interpretable (PW, refit)": 1.6000000000000072
+      }
+    },
+    "context_quoted_not_recomputed": {
+      "Tan et al. 2016 root replies, full training set, different eligibility filter": 0.651
+    }
+  }
+}

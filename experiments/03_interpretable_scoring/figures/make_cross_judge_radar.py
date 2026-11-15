@@ -4,7 +4,7 @@ Produces Figure ``fig:cross_judge_radar`` (App. ``app:verdict-extension``). Axes
 by MEANING (GPT-5.4 high reasoning, step 7), one criterion per judge at most. The plotted
 quantity is the noise-corrected spread ``sigma_k * sqrt(rho_k)`` on each judge's
 RELIABLE criteria, with 95% delta-method intervals. A judge with no criterion in a cluster
-sits at the radial floor with an open marker.
+sits at the radial floor, marked with a cross.
 
 Usage
     python figures/make_cross_judge_radar.py
@@ -17,7 +17,16 @@ from __future__ import annotations
 
 import matplotlib.pyplot as plt
 
-from interp_common import COLORS, CORPORA, ORDER, OUT, draw_radar, radar_axes
+from interp_common import (
+    ABSENT_LABEL,
+    COLORS,
+    CORPORA,
+    ORDER,
+    OUT,
+    absent_legend_handle,
+    draw_radar,
+    radar_axes,
+)
 from paper_style import FULL_W, GREY, apply_style, save
 
 #: Polar axes are circular, so at FULL_W two panels are height-limited to ~2.9in
@@ -55,10 +64,8 @@ def main() -> int:
         )
 
     handles, labels = axs[0].get_legend_handles_labels()
-    from matplotlib.lines import Line2D
-
-    handles = handles + [Line2D([], [], color=GREY, lw=0, marker="o", mfc="none", ms=4)]
-    labels = labels + ["criterion absent for that judge"]
+    handles = handles + [absent_legend_handle(GREY)]
+    labels = labels + [ABSENT_LABEL]
     fig.legend(
         handles,
         labels,

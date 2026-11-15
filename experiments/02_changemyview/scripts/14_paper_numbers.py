@@ -391,8 +391,129 @@ def main() -> int:
         {"k16": {x: t_[x] for x in ("estimate", "lo", "hi")}},
     )
 
+    record_additional(L)
     L.write(R / "paper_numbers.json")
     return 0
+
+
+def _r(x, nd=2):
+    return round(float(x), nd)
+
+
+def _contrast(r: dict) -> dict:
+    """A paired contrast of steps 15/16/19/22, in points (as the paper prints it)."""
+    return {"diff_pp": _r(r["diff_pp"]), "ci_pp": [_r(r["ci_lo_pp"]), _r(r["ci_hi_pp"])],
+            "b": r["b"], "c": r["c"], "p": _r(r["p_mcnemar"], 3), "p_holm": _r(r["p_holm"], 3)}
+
+
+def record_additional(L: Ledger) -> None:
+    """App. app:reb-cmv and the HypotheSAEs / LLooM arms: outputs of steps 15-23."""
+    add = C.RESULTS / "additional"
+    pt = json.loads((add / "paired_tests.json").read_text())
+    L.record(
+        "additional.paired_tests",
+        "Sec. sec:cmv-debates; Table tab:rr-paired",
+        "paired comparisons of held-out accuracy (A - B, points): difference, paired bootstrap "
+        "95% CI, discordant pairs b/c, exact McNemar p, Holm p over the 16 contrasts",
+        {f"{r['A']} - {r['B']}": _contrast(r) for r in pt["contrasts"]},
+    )
+    L.record(
+        "additional.nonzero_coefficients",
+        "App. app:reb-cmv-filter",
+        "non-zero coefficients of the selected L1 models (of the feature count)",
+        {a: [v["nnz"], v["dims"]] for a, v in pt["selected_model_sparsity"].items()},
+    )
+    pf = json.loads((add / "pooled_fits.json").read_text())
+    L.record(
+        "additional.pooled_fits",
+        "App. app:reb-cmv-paired",
+        "held-out accuracy (%) of pooled feature sets refitted under the same protocol: P u D "
+        "under PW, and all interpretable signals (D, P, S under PW and #words)",
+        {c["A"]: _r(100 * c["acc_A"]) for c in pf["contrasts"] if c["B"] == "D + PW"},
+    )
+    fc = json.loads((add / "filter_controls.json").read_text())
+    mk = fc["Dropped13_vs_Dr_matched_size"]
+    L.record(
+        "additional.filter_controls",
+        "App. app:reb-cmv-filter",
+        "the 13 features the filter drops against random 13-subsets of D_r (accuracy %, 95% CI) "
+        "under PW and BT; Freq16 (16 most-cited features): overlap with D_r and paired contrasts",
+        {"dropped13": {m: [_r(100 * v["Dropped13_full_set"]["acc"]),
+                           _r(100 * v["Dropped13_full_set"]["ci_lo"], 1),
+                           _r(100 * v["Dropped13_full_set"]["ci_hi"], 1)] for m, v in mk.items()},
+         "Dr_matched_k13": {m: [_r(100 * v["Dr_matched_k13"]["acc"]),
+                                _r(100 * v["Dr_matched_k13"]["ci_lo"], 1),
+                                _r(100 * v["Dr_matched_k13"]["ci_hi"], 1)] for m, v in mk.items()},
+         "freq16_overlap": fc["Freq16_intersect_Dr"]["n"],
+         "Dr_minus_Freq16": {c["A"]: _contrast(c) for c in fc["contrasts_Dr_vs_Freq16"]}},
+    )
+    rel = json.loads((add / "reliability.json").read_text())
+    L.record(
+        "additional.reliability",
+        "Sec. sec:cmv-debates; Table tab:rr-reliability",
+        "median per-feature PW test-retest, BT split-half (Spearman-Brown) and PW-BT Spearman "
+        "over the 1,600 held-out replies, for D, D_r and D minus D_r; and the lowest values",
+        {"medians": {g: [_r(v["test_retest_PW"], 3), _r(v["test_retest_BT_spearman_brown"], 3),
+                         _r(v["cross_protocol_PW_vs_BT"], 3)] for g, v in rel["medians"].items()},
+         "minimum": [_r(rel["minimum"][k]["min"]) for k in
+                     ("test_retest_PW", "test_retest_BT_spearman_brown", "cross_protocol_PW_vs_BT")]},
+    )
+    la = json.loads((add / "length_adjusted.json").read_text())["per_method"]
+    L.record(
+        "additional.length_adjusted",
+        "Fig. fig:cmv-win-rates; App. app:reb-cmv-length",
+        "length adjustment per scoring: Spearman between effectiveness and the length-adjusted "
+        "coefficient, median coefficient ratio, features significant at BH q < 0.05 before and "
+        "after adjustment",
+        {m: {"spearman": _r(v["rank_corr_raw_effectiveness_vs_b_adj"]["spearman"]),
+             "median_ratio": _r(v["median_ratio_b_adj_over_b_unadj"]),
+             "n_significant": [v["n_bh05_unadjusted"], v["n_bh05_adjusted"]]}
+         for m, v in la.items()},
+    )
+
+    # ---- HypotheSAEs (H) and LLooM (L) -------------------------------------------------- #
+    pr = json.loads((C.RESULTS / "hypothesaes" / "predict.json").read_text())
+    L.record(
+        "baselines.accuracy",
+        "Table tab:cmv-predictive; Table tab:cmv-predictive-2",
+        "held-out accuracy (%) and 95% CI of the H and L arms, with their feature counts",
+        {a: {"acc": _r(100 * v["acc"], 3), "ci": [_r(100 * x, 3) for x in v["ci"]],
+             "dims": v["dims"]}
+         for a, v in pr["arms"].items() if a in C.BASELINE_ARMS},
+    )
+    L.record(
+        "baselines.contrasts",
+        "Table tab:rr-baselines-cmv",
+        "H and L against our feature sets (points): difference, 95% CI, McNemar p, Holm p over "
+        "the 11-contrast family",
+        {f"{r['A']} - {r['B']}": _contrast(r) for r in pr["contrasts"]},
+    )
+    mkb = json.loads((C.RESULTS / "hypothesaes" / "matched_k.json").read_text())
+    L.record(
+        "baselines.matched_k",
+        "Sec. sec:cmv-debates; Table tab:rr-baselines-cmv; Fig. fig:rr-matchedk",
+        "matched-k accuracy difference (points), mean over k with its 95% CI, and the k at "
+        "which the pointwise 95% band excludes zero",
+        {name: {"k": c["k"],
+                "mean_over_k": [_r(100 * c["mean_over_k"][x]) for x in ("estimate", "lo", "hi")],
+                "k_excluding_0": c["k_pointwise_excludes_0"]}
+         for name, c in mkb["contrasts"].items()},
+    )
+    red = mkb["redundancy"]["at_k"]["k16"]
+    hy = json.loads((C.RESULTS / "hypothesaes" / "hypotheses.json").read_text())["hypotheses"]
+    reading = pd.read_csv(C.EXPERIMENT / "annotations" / "hypothesaes_reading.csv", comment="#")
+    lc = json.loads((C.RESULTS / "lloom" / "concepts.json").read_text())
+    L.record(
+        "baselines.details",
+        "App. app:reb-cmv-baselines",
+        "noise-corrected participation ratio at k = 16 of H + PW and D + PW; median fidelity F1 "
+        "of the H hypotheses; authors' reading of the hypotheses (topic vs argument); LLooM "
+        "concepts kept",
+        {"pr_k16": {a: _r(red[f"{a} pr"][0], 1) for a in ("H + PW", "D + PW")},
+         "median_fidelity_f1": _r(np.median([h["f1"] for h in hy]), 2),
+         "reading": reading.reading.value_counts().to_dict(),
+         "lloom_kept": [c["name"] for c in lc["concepts"] if c["kept"]]},
+    )
 
 
 if __name__ == "__main__":

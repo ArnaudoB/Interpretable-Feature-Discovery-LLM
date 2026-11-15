@@ -1,6 +1,7 @@
 """Every experiment's ``results/paper_numbers.json`` must be well formed and match its snapshot.
 
-Each experiment's last step (01: 13_claim_ledger, 02: 14_paper_numbers, 03: 09_paper_numbers)
+Each experiment's last step (01: 13_claim_ledger, 02: 14_paper_numbers, 03: 09_paper_numbers,
+04: 16_paper_tables, 05: 07_paper_tables)
 recomputes the numbers quoted in the paper from the other steps' outputs and writes them in the
 ``core.ledger`` schema. ``tests/data/paper_numbers/<experiment>.json`` holds the values that
 correspond to the paper; after re-running an experiment, any change shows up here.
@@ -14,7 +15,13 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
-EXPERIMENTS = ("01_synthetic_cover_letters", "02_changemyview", "03_interpretable_scoring")
+EXPERIMENTS = (
+    "01_synthetic_cover_letters",
+    "02_changemyview",
+    "03_interpretable_scoring",
+    "04_iclr_ai_reviews",
+    "05_mast_traces",
+)
 SNAPSHOT = Path(__file__).resolve().parent / "data" / "paper_numbers"
 
 

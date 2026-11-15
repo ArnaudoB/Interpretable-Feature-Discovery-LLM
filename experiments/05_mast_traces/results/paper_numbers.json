@@ -1,0 +1,290 @@
+{
+  "experiment": "05_mast_traces",
+  "n": 21,
+  "numbers": [
+    {
+      "id": "data.retained",
+      "where": "Sec. sec:mast; App. app:mast-dataset",
+      "what": "failed executions kept: AG2, HyperAgent, total",
+      "value": {
+        "AG2": 33,
+        "HyperAgent": 216,
+        "total": 249
+      }
+    },
+    {
+      "id": "data.hyperagent_outcomes",
+      "where": "App. app:mast-dataset",
+      "what": "retained HyperAgent traces: patch produced but failed the tests, no patch",
+      "value": {
+        "patch_failed": 181,
+        "no_patch": 35
+      }
+    },
+    {
+      "id": "data.excluded",
+      "where": "App. app:mast-dataset",
+      "what": "excluded: AG2 traces with the correct answer, HyperAgent traces without a SWE-bench evaluation log",
+      "value": {
+        "AG2_correct": 5,
+        "HyperAgent_no_eval_log": 7
+      }
+    },
+    {
+      "id": "data.ag2_unsolvable_or_ambiguous",
+      "where": "App. app:mast-dataset",
+      "what": "retained AG2 traces whose problem was perturbed to be unsolvable or ambiguous (perturbation_type 'critical thinking')",
+      "value": 12
+    },
+    {
+      "id": "data.annotated",
+      "where": "Sec. sec:mast; App. app:mast-dataset",
+      "what": "annotated traces among the retained ones",
+      "value": {
+        "AG2": 26,
+        "HyperAgent": 28,
+        "total": 54
+      }
+    },
+    {
+      "id": "data.categories",
+      "where": "Sec. sec:mast; App. app:mast-dataset; Table tab:reb-mast-categories",
+      "what": "early-taxonomy categories flagged at least once, never flagged; total flags",
+      "value": {
+        "flagged": 16,
+        "never_flagged": 7,
+        "flags": 108
+      }
+    },
+    {
+      "id": "items.task_cut",
+      "where": "App. app:mast-dataset",
+      "what": "task statements cut after 600 words, HyperAgent and AG2",
+      "value": {
+        "max_words": 600,
+        "HyperAgent": 3,
+        "AG2": 0
+      }
+    },
+    {
+      "id": "items.message_cut",
+      "where": "App. app:mast-dataset",
+      "what": "messages longer than 4,000 characters cut to the first 2,400 and last 800: messages cut, of all HyperAgent messages, in how many of the HyperAgent traces",
+      "value": {
+        "max_chars": 4000,
+        "head": 2400,
+        "tail": 800,
+        "messages_cut": 1168,
+        "messages": 31259,
+        "traces": 157,
+        "of_traces": 216
+      }
+    },
+    {
+      "id": "items.token_cap",
+      "where": "App. app:mast-dataset",
+      "what": "traces past the 24,000-token cap (first and last 10,800 kept), of the HyperAgent traces; their median length before the cap and median share removed",
+      "value": {
+        "cap": 24000,
+        "keep_each_end": 10800,
+        "traces": 85,
+        "of_traces": 216,
+        "median_tokens_before": 46684.0,
+        "median_share_removed": 0.54
+      }
+    },
+    {
+      "id": "items.ag2",
+      "where": "App. app:mast-dataset",
+      "what": "AG2 items: maximum length in tokens; messages cut, traces capped, tasks cut",
+      "value": {
+        "max_tokens": 1411,
+        "messages_cut": 0,
+        "capped": 0,
+        "tasks_cut": 0
+      }
+    },
+    {
+      "id": "items.hyperagent_median_tokens",
+      "where": "App. app:mast-dataset",
+      "what": "median length of a HyperAgent item, tokens",
+      "value": 16782.5
+    },
+    {
+      "id": "items.leakage",
+      "where": "App. app:mast-dataset",
+      "what": "label terms in items not traced to the agents' own text; annotator-note fragments and file names or instance ids found in items",
+      "value": {
+        "terms_not_in_agent_text": 0,
+        "note_fragments": 0,
+        "file_name_markers": 0
+      }
+    },
+    {
+      "id": "design.comparisons",
+      "where": "Sec. sec:mast; App. app:mast-methods",
+      "what": "comparisons judged and parsed: 54 annotated traces, all 249 (degree 40)",
+      "value": {
+        "degree": 40,
+        "annotated": 1080,
+        "all": 4980
+      }
+    },
+    {
+      "id": "cost.annotated",
+      "where": "Sec. sec:mast; App. app:mast-methods",
+      "what": "USD, paper basis (Batch API): the 54-trace run, its comparisons, its taxonomy",
+      "value": {
+        "total": 2.78,
+        "comparisons": 2.59,
+        "taxonomy": 0.18
+      }
+    },
+    {
+      "id": "cost.all",
+      "where": "Sec. sec:mast; App. app:mast-methods",
+      "what": "USD, paper basis (Batch API): the 249-trace run, its comparisons, its taxonomy and placement calls",
+      "value": {
+        "total": 20.08,
+        "comparisons": 19.58,
+        "taxonomy_and_placement": 0.5
+      }
+    },
+    {
+      "id": "features.annotated",
+      "where": "App. app:mast-features; Table tab:reb-mast-features-annotated",
+      "what": "features on the 54 annotated traces: named features (most cited first), catch-all, single dimensions left unplaced, total",
+      "value": {
+        "min_cite": 2,
+        "named": [
+          "Quantitative Modeling",
+          "Diagnostic Accuracy",
+          "Reasoning Coherence",
+          "Localization and Targeting",
+          "Codebase Grounding",
+          "Verification Follow-Through",
+          "Fix Alignment",
+          "Verification Fidelity",
+          "Problem Interpretation",
+          "Evidence Grounding",
+          "Final Correctness",
+          "Convergence and Completion",
+          "Unsupported Assumptions",
+          "Calculation Accuracy",
+          "Answer Targeting",
+          "Unsupported Closure",
+          "Execution Focus",
+          "Scope Control",
+          "Edit Quality",
+          "Result Interpretation",
+          "Output Format and Exactness",
+          "Environment and Tool Hygiene",
+          "Sanity Checking",
+          "State Tracking"
+        ],
+        "n_named": 24,
+        "other": 1,
+        "single_dimensions": [
+          "plan coherence",
+          "relevance filtering",
+          "hallucinated evidence"
+        ],
+        "total": 28
+      }
+    },
+    {
+      "id": "features.all",
+      "where": "App. app:mast-features; Table tab:reb-mast-features-all",
+      "what": "features on all 249 traces: dimensions cited at least twice, left unplaced by the taxonomy call, placed by the second call (new groups), named features, catch-all",
+      "value": {
+        "dimensions": 2290,
+        "unplaced": 203,
+        "placed": 203,
+        "left_unplaced": 0,
+        "new_groups": 0,
+        "named": [
+          "Verification discipline",
+          "Root-cause diagnosis",
+          "Fix correctness",
+          "Consistency and convergence",
+          "Evidence grounding",
+          "Target localization",
+          "Progress and completion",
+          "Focus",
+          "Edit execution",
+          "Scope control",
+          "Environment handling",
+          "Validation quality",
+          "Task alignment",
+          "Assumption discipline",
+          "Problem formulation",
+          "Tool use",
+          "Calculation correctness",
+          "Output format and exactness"
+        ],
+        "n_named": 18,
+        "other": 1,
+        "single_dimensions": 0
+      }
+    },
+    {
+      "id": "match.categories",
+      "where": "Sec. sec:mast; Table tab:mast-match",
+      "what": "researcher categories: with a direct / partial / no counterpart; flags they carry",
+      "value": {
+        "categories": 16,
+        "direct": 5,
+        "partial": 7,
+        "none": 4,
+        "flags": 108,
+        "flags_matched": 94,
+        "flags_direct": 34,
+        "flags_missed": 14
+      }
+    },
+    {
+      "id": "match.final_modes",
+      "where": "Sec. sec:mast; App. app:mast-features; Table tab:mast-comparison",
+      "what": "final MAST modes: with a counterpart (direct / partial), missed; flags mapped to a mode, to the recovered modes, to the missed modes",
+      "value": {
+        "modes": 14,
+        "with_counterpart": 10,
+        "direct": 5,
+        "partial": 5,
+        "missed": 4,
+        "flags_to_a_mode": 83,
+        "flags_recovered": 69,
+        "flags_missed": 14
+      }
+    },
+    {
+      "id": "match.dropped_categories",
+      "where": "App. app:mast-features",
+      "what": "flags on early categories dropped from the final taxonomy: total; Grounding (Invented content + Proceed with incorrect assumptions); Problem understanding (Fail to detect ambiguities/contradictions)",
+      "value": {
+        "flags": 25,
+        "grounding": 16,
+        "invented_content": 9,
+        "proceed_with_incorrect_assumptions": 7,
+        "problem_understanding": 9
+      }
+    },
+    {
+      "id": "match.features_without_category",
+      "where": "Table tab:mast-match",
+      "what": "named features on the 54 traces linked to no researcher category (directly or through a final mode), the outcome feature excluded",
+      "value": [
+        "Quantitative Modeling",
+        "Diagnostic Accuracy",
+        "Localization and Targeting",
+        "Codebase Grounding",
+        "Fix Alignment",
+        "Calculation Accuracy",
+        "Edit Quality",
+        "Result Interpretation",
+        "Environment and Tool Hygiene",
+        "State Tracking"
+      ]
+    }
+  ]
+}

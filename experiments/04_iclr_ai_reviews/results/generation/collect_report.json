@@ -1,0 +1,10 @@
+{
+  "n_specs": 1500,
+  "n_ok": 1500,
+  "n_failed": 0,
+  "failed_by_reason": {},
+  "n_retried_ok": 0,
+  "failed": [],
+  "usd_real": 13.25630999999999,
+  "usd_paper": 4.680068874999999
+}

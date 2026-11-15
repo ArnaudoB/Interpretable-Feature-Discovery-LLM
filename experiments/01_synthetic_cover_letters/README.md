@@ -28,9 +28,13 @@ prompts_pointwise_canonical.py  the pointwise prompt of the ablation arms
 scripts/NN_*.py              the pipeline, one step per file (table below)
 scripts/_paths.py            puts the repo root (core) and this directory on sys.path
 figures/make_*.py            the figures; they write next to themselves in figures/
-results/                     every intermediate and final artifact (shipped)
+results/                     every intermediate and final artifact (shipped); additional
+                             analyses in results/additional/, baselines in results/{hypothesaes,lloom}/
+annotations/                 the authors' reading of the HypotheSAEs hypotheses (counted by step 13)
 reports/                     dataset verification written by step 00
-raw/                         LLM response cache, Batch-API files, embedding cache (shipped)
+raw/                         LLM response cache, Batch-API files, embedding cache (shipped);
+                             raw/{hypothesaes,lloom}/ hold the baselines' inputs, SAE checkpoints,
+                             scores and response caches
 cache, batch, .embed_cache   symlinks into raw/ under the names the scripts expect
 ```
 
@@ -95,7 +99,18 @@ served from `raw/embed_cache/` when the texts are unchanged.
 | 11 | `python scripts/11_beta_per_criterion.py --config config.yaml` | `results/beta_check/beta_per_criterion.json` | `app:beta-orthogonality` | no | s |
 | 11b | `python scripts/11b_beta_k_metrics.py --config config.yaml` | `results/beta_check/beta_k_metrics.json` | supporting check for `app:beta-orthogonality` | emb | s |
 | 12 | `python scripts/12_calibration.py --config config.yaml` | `results/calibration/{metrics.csv,per_criterion.csv,bins.json,summary.json}` | `sec:synthetic-calibration` | no | ~2 min |
-| 13 | `python scripts/13_claim_ledger.py --config config.yaml` | `results/paper_numbers.json` | numbers quoted in the text | no | s |
+| 14 | `python scripts/14_dial_stability.py` | `results/additional/dial_stability{,_per_replicate}.{csv,json}` | `tab:rr-dials`, 14.8 / 12.6 dials (`sec:synthetic`) | no | ~15 min |
+| 15 | `python scripts/15_paired_scoring.py` | `results/additional/paired_scoring.{json,tex}` | `tab:rr-scoring` | no | ~20 min |
+| 16 | `python scripts/16_frequency_filter.py` | `results/additional/frequency_filter.json` | `tab:rr-freq` | no | s |
+| 17 | `python scripts/17_budget_curve.py` | `results/additional/budget_curve.{csv,json}` | `tab:rr-budget` | no | ~1 h |
+| 18 | `python scripts/18_hypothesaes_discover.py {embed,train,interpret,fidelity,finalize}` | `raw/hypothesaes/`, `results/hypothesaes/hypotheses.json` | HypotheSAEs features (`app:reb-synth-baselines`) | batch, emb; `hsae` extra | h |
+| 19 | `python scripts/19_hypothesaes_score.py {act,native,llm}` | `raw/hypothesaes/scores_{act,native,llm}.parquet` | HypotheSAEs scores (`act`, `llm` replay offline) | batch | min |
+| 20 | `python scripts/20_hypothesaes_scorecard.py` | `results/hypothesaes/{scorecard.json,table1_rows.tex}` | `tab:main` (HypotheSAEs), `tab:rr-baselines-synth` | emb | s |
+| 21 | `python scripts/21_hypothesaes_sensitivity.py` | `results/hypothesaes/sensitivity.json` | SAE seeds, M, paragraphs (`app:reb-synth-baselines`) | no; `hsae` extra | s |
+| 22 | `python scripts/22_lloom_generate.py {gen,score} --run primary` (LLooM environment) | `raw/lloom/concepts_*.json`, `lnative_scores_primary.parquet` | LLooM concepts and own scores | batch | h |
+| 23 | `python scripts/23_lloom_scorecard.py {llm --run R, card}` | `raw/lloom/scores_llm_*.parquet`, `results/lloom/{scorecard.json,table1_rows.tex}` | `tab:main` (LLooM), `tab:rr-baselines-synth` | batch (`llm` replays offline), emb | s |
+| 24 | `python scripts/24_cache_inventory.py` | `results/additional/cache_inventory.json` | model ids of the cached responses (`app:reb-synth-extra`) | no | s |
+| 13 | `python scripts/13_claim_ledger.py --config config.yaml` | `results/paper_numbers.json` | numbers quoted in the text (runs last) | no | s |
 | fig | `python figures/make_recovery_heatmap_comparative.py` | `figures/recovery_heatmap_comparative.pdf` | `fig:recovery-heatmap-comparative` | emb | s |
 | fig | `python figures/make_recovery_heatmap_pointwise.py` | `figures/recovery_heatmap_m1.pdf` | `fig:recovery-heatmap-m1` | emb | s |
 | fig | `python figures/make_threshold_pair.py` | `figures/threshold_pair.pdf` | `fig:threshold_pair` | emb | s |
@@ -137,6 +152,16 @@ python scripts/10_paper_tables.py --config config.yaml
 python scripts/11_beta_per_criterion.py --config config.yaml
 python scripts/11b_beta_k_metrics.py --config config.yaml
 python scripts/12_calibration.py --config config.yaml
+python scripts/14_dial_stability.py
+python scripts/15_paired_scoring.py
+python scripts/16_frequency_filter.py
+python scripts/17_budget_curve.py
+python scripts/19_hypothesaes_score.py act
+python scripts/19_hypothesaes_score.py llm
+python scripts/20_hypothesaes_scorecard.py
+for r in primary noseed seed1 seed2; do python scripts/23_lloom_scorecard.py llm --run $r; done
+python scripts/23_lloom_scorecard.py card
+python scripts/24_cache_inventory.py
 python scripts/13_claim_ledger.py --config config.yaml
 python figures/make_recovery_heatmap_comparative.py
 python figures/make_recovery_heatmap_pointwise.py
@@ -144,6 +169,10 @@ python figures/make_threshold_pair.py
 python figures/make_paired_panels.py
 python figures/make_calibration_figures.py --config config.yaml
 ```
+
+Step 21 (the SAE-sensitivity analysis) needs the `hsae` extra of `pyproject.toml` and loads the
+shipped SAE checkpoints: `python scripts/21_hypothesaes_sensitivity.py` (or
+`./reproduce.sh baselines-sae` from the repository root).
 
 `make_paired_panels.py` reproduces the figure as included in the paper; `--stars ci` stars
 exactly the intervals that exclude zero (the `significant` flag in
@@ -182,6 +211,26 @@ about $12 at Batch-API prices; Batch steps take up to 24 h each. Every call is c
 in `cache/responses`, so re-running a step only bills calls that are not cached. The judge,
 taxonomy and rubric calls are sampled, so a fresh run reproduces the findings rather than the
 exact decimals; the shipped caches in `raw/` hold the responses behind every reported number.
+
+The HypotheSAEs and LLooM baselines are re-run with (≈ $11 and ≈ $4 at list prices):
+
+```bash
+python scripts/18_hypothesaes_discover.py embed
+python scripts/18_hypothesaes_discover.py train
+python scripts/18_hypothesaes_discover.py interpret
+python scripts/18_hypothesaes_discover.py fidelity
+python scripts/18_hypothesaes_discover.py finalize
+python scripts/19_hypothesaes_score.py act
+python scripts/19_hypothesaes_score.py native
+python scripts/19_hypothesaes_score.py llm
+.venv-lloom/bin/python scripts/22_lloom_generate.py gen --run primary     # LLooM environment,
+.venv-lloom/bin/python scripts/22_lloom_generate.py score --run primary   # environment/lloom-requirements.txt
+for r in noseed seed1 seed2; do .venv-lloom/bin/python scripts/22_lloom_generate.py gen --run $r; done
+for r in primary noseed seed1 seed2; do python scripts/23_lloom_scorecard.py llm --run $r; done
+```
+
+HypotheSAEs needs the `hsae` extra. LLooM's library cache (`raw/lloom/llm_cache.jsonl`) and the
+HypotheSAEs annotation cache (`raw/hypothesaes/annotation_cache/`) replay the recorded calls.
 
 ## Shipped inputs
 

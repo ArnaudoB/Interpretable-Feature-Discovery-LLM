@@ -1,0 +1,310 @@
+{
+  "2020": {
+    "year": 2020,
+    "venue": "ICLR.cc/2020/Conference",
+    "invitations": {
+      "Blind_Submission": "ICLR.cc/2020/Conference/-/Blind_Submission",
+      "Official_Review": "ICLR.cc/2020/Conference/-/Official_Review",
+      "Submission": "ICLR.cc/2020/Conference/-/Submission",
+      "Decision": "ICLR.cc/2020/Conference/-/Decision",
+      "Withdrawn_Submission": "ICLR.cc/2020/Conference/-/Withdrawn_Submission",
+      "Desk_Rejected_Submission": "ICLR.cc/2020/Conference/-/Desk_Rejected_Submission"
+    },
+    "all_invitations": [
+      "Blind_Submission",
+      "Comment",
+      "Decision",
+      "Desk_Rejected_Submission",
+      "Meta_Review",
+      "Official_Review",
+      "Recruit_Area_Chairs",
+      "Recruit_Reviewers",
+      "Registration",
+      "Submission",
+      "Super/Registration",
+      "Withdrawn_Submission"
+    ],
+    "submission_duedate_ms": null,
+    "review_duedate_ms": 1572706740000,
+    "review_form": {
+      "experience_assessment": {
+        "required": true,
+        "order": 4,
+        "description": "Please make a selection that represents your experience correctly",
+        "value-radio": [
+          "I have published in this field for several years.",
+          "I have published one or two papers in this area.",
+          "I have read many papers in this area.",
+          "I do not know much about this area."
+        ]
+      },
+      "rating": {
+        "value-dropdown": [
+          "1: Reject",
+          "3: Weak Reject",
+          "6: Weak Accept",
+          "8: Accept"
+        ],
+        "order": 3,
+        "required": true
+      },
+      "review_assessment:_checking_correctness_of_experiments": {
+        "required": true,
+        "order": 7,
+        "description": "If no experiments, please select N/A",
+        "value-radio": [
+          "I carefully checked the experiments.",
+          "I assessed the sensibility of the experiments.",
+          "I did not assess the experiments.",
+          "N/A"
+        ]
+      },
+      "review_assessment:_thoroughness_in_paper_reading": {
+        "required": true,
+        "order": 5,
+        "description": "If this is not applicable, please select N/A",
+        "value-radio": [
+          "I read the paper thoroughly.",
+          "I read the paper at least twice and used my best judgement in assessing the paper.",
+          "I made a quick assessment of this paper.",
+          "N/A"
+        ]
+      },
+      "title": {
+        "value-regex": "Official Blind Review #[0-9]+",
+        "order": 1,
+        "required": true,
+        "description": "Please replace NUM with your AnonReviewer number (it is the number following \"AnonReviewer\" in your signatures below)",
+        "default": "Official Blind Review #NUM"
+      },
+      "review": {
+        "value-regex": "[\\S\\s]{500,200000}",
+        "order": 2,
+        "description": "Provide your complete review here (500 - 200000 characters). For guidance in writing a good review, see this brief reviewer guide (https://iclr.cc/Conferences/2020/ReviewerGuide) with three key bullet points.",
+        "required": true
+      },
+      "review_assessment:_checking_correctness_of_derivations_and_theory": {
+        "required": true,
+        "order": 6,
+        "description": "If no derivations or theory, please select N/A",
+        "value-radio": [
+          "I carefully checked the derivations and theory.",
+          "I assessed the sensibility of the derivations and theory.",
+          "I did not assess the derivations or theory.",
+          "N/A"
+        ]
+      }
+    }
+  },
+  "2021": {
+    "year": 2021,
+    "venue": "ICLR.cc/2021/Conference",
+    "invitations": {
+      "Blind_Submission": "ICLR.cc/2021/Conference/-/Blind_Submission",
+      "Official_Review": "ICLR.cc/2021/Conference/-/Official_Review",
+      "Submission": "ICLR.cc/2021/Conference/-/Submission",
+      "Withdrawn_Submission": "ICLR.cc/2021/Conference/-/Withdrawn_Submission",
+      "Desk_Rejected_Submission": "ICLR.cc/2021/Conference/-/Desk_Rejected_Submission"
+    },
+    "all_invitations": [
+      "Blind_Submission",
+      "Camera_Ready_Revision",
+      "Comment",
+      "Desk_Rejected_Submission",
+      "Meta_Review",
+      "Official_Review",
+      "Post_Decision_Revision",
+      "Rebuttal_Revision",
+      "Recruit_Area_Chairs",
+      "Recruit_Reviewers",
+      "Review_Rating",
+      "Revision",
+      "Submission",
+      "Withdrawn_Submission"
+    ],
+    "submission_duedate_ms": null,
+    "review_duedate_ms": 1606752000000,
+    "review_form": {
+      "title": {
+        "order": 1,
+        "value-regex": ".{0,500}",
+        "description": "Brief summary of your review.",
+        "required": true
+      },
+      "review": {
+        "order": 2,
+        "value-regex": "[\\S\\s]{1,200000}",
+        "description": "Please provide an evaluation of the quality, clarity, originality and significance of this work, including a list of its pros and cons (max 200000 characters). Add formatting using Markdown and formulas using LaTeX. For more information see https://openreview.net/faq . ***Please remember to file the Code-of-Ethics report. Once you submitted the review, a link to the report will be visible in the bottom right corner of your review.***",
+        "required": true,
+        "markdown": true
+      },
+      "rating": {
+        "order": 3,
+        "value-dropdown": [
+          "10: Top 5% of accepted papers, seminal paper",
+          "9: Top 15% of accepted papers, strong accept",
+          "8: Top 50% of accepted papers, clear accept",
+          "7: Good paper, accept",
+          "6: Marginally above acceptance threshold",
+          "5: Marginally below acceptance threshold",
+          "4: Ok but not good enough - rejection",
+          "3: Clear rejection",
+          "2: Strong rejection",
+          "1: Trivial or wrong"
+        ],
+        "required": true
+      },
+      "confidence": {
+        "order": 4,
+        "value-radio": [
+          "5: The reviewer is absolutely certain that the evaluation is correct and very familiar with the relevant literature",
+          "4: The reviewer is confident but not absolutely certain that the evaluation is correct",
+          "3: The reviewer is fairly confident that the evaluation is correct",
+          "2: The reviewer is willing to defend the evaluation, but it is quite likely that the reviewer did not understand central parts of the paper",
+          "1: The reviewer's evaluation is an educated guess"
+        ],
+        "required": true
+      }
+    }
+  },
+  "2022": {
+    "year": 2022,
+    "venue": "ICLR.cc/2022/Conference",
+    "invitations": {
+      "Blind_Submission": "ICLR.cc/2022/Conference/-/Blind_Submission",
+      "Official_Review": "ICLR.cc/2022/Conference/-/Official_Review",
+      "Submission": "ICLR.cc/2022/Conference/-/Submission",
+      "Decision": "ICLR.cc/2022/Conference/-/Decision",
+      "Withdrawn_Submission": "ICLR.cc/2022/Conference/-/Withdrawn_Submission",
+      "Desk_Rejected_Submission": "ICLR.cc/2022/Conference/-/Desk_Rejected_Submission"
+    },
+    "all_invitations": [
+      "Area_Chair_Initial_Assessment",
+      "Blind_Submission",
+      "Camera_Ready_Revision",
+      "Comment",
+      "Decision",
+      "Desk_Rejected_Submission",
+      "Ethics_Review",
+      "Meta_Review",
+      "Official_Review",
+      "Rebuttal_Revision",
+      "Recruit_Area_Chairs",
+      "Recruit_Ethics_Reviewers",
+      "Recruit_Reviewer_Mentees",
+      "Recruit_Reviewer_Mentors",
+      "Recruit_Reviewers",
+      "Recruit_Senior_Area_Chairs",
+      "Reduced_Load",
+      "Reviewer_Initial_Assessment",
+      "Revision",
+      "Submission",
+      "Withdrawn_Submission"
+    ],
+    "submission_duedate_ms": null,
+    "review_duedate_ms": 1641416340000,
+    "review_form": {
+      "summary_of_the_paper": {
+        "order": 1,
+        "value-regex": "[\\S\\s]{1,200000}",
+        "description": "Provide a brief summary of the paper and its contributions.",
+        "required": true,
+        "markdown": true
+      },
+      "main_review": {
+        "order": 2,
+        "value-regex": "[\\S\\s]{1,200000}",
+        "description": "Please list both the strengths and weaknesses of the paper. When discussing weaknesses, please provide concrete, actionable feedback on the paper.",
+        "required": true,
+        "markdown": true
+      },
+      "summary_of_the_review": {
+        "order": 3,
+        "value-regex": "[\\S\\s]{1,200000}",
+        "description": "Please provide a short summary justifying your recommendation of the paper.",
+        "required": true,
+        "markdown": true
+      },
+      "correctness": {
+        "order": 4,
+        "value-radio": [
+          "1: The main claims of the paper are incorrect or not at all supported by theory or empirical results.",
+          "2: Several of the paper’s claims are incorrect or not well-supported.",
+          "3: Some of the paper’s claims have minor issues. A few statements are not well-supported, or require small changes to be made correct.",
+          "4: All of the claims and statements are well-supported and correct."
+        ],
+        "description": "When evaluating correctness, we urge reviewers to focus on the technical content of the paper instead of language. This is especially important to support researchers from diverse geographical backgrounds.",
+        "required": true
+      },
+      "technical_novelty_and_significance": {
+        "order": 5,
+        "value-radio": [
+          "1: The contributions are neither significant nor novel.",
+          "2: The contributions are only marginally significant or novel.",
+          "3: The contributions are significant and somewhat new. Aspects of the contributions exist in prior work.",
+          "4: The contributions are significant, and do not exist in prior works."
+        ],
+        "description": "For this question, contributions are technical in nature, including new models, techniques, or theoretical insights.",
+        "required": true
+      },
+      "empirical_novelty_and_significance": {
+        "order": 6,
+        "value-radio": [
+          "Not applicable",
+          "1: The contributions are neither significant nor novel.",
+          "2: The contributions are only marginally significant or novel.",
+          "3: The contributions are significant and somewhat new. Aspects of the contributions exist in prior work.",
+          "4: The contributions are significant, and do not exist in prior works."
+        ],
+        "description": "For this question, contributions include new insights supported by empirical results including those arising from new benchmarks or datasets.",
+        "required": true
+      },
+      "flag_for_ethics_review": {
+        "order": 7,
+        "values-checkbox": [
+          "NO.",
+          "Yes, Discrimination / bias / fairness concerns",
+          "Yes, Privacy, security and safety",
+          "Yes, Legal compliance (e.g., GDPR, copyright, terms of use)",
+          "Yes, Potentially harmful insights, methodologies and applications",
+          "Yes, Responsible research practice (e.g., human subjects, data release)",
+          "Yes, Research integrity issues (e.g., plagiarism, dual submission)",
+          "Yes, Unprofessional behaviors (e.g., unprofessional exchange between authors and reviewers)",
+          "Yes, Other reasons (please specify below)"
+        ],
+        "description": "Choose from one or more entries.",
+        "required": true
+      },
+      "details_of_ethics_concerns": {
+        "order": 8,
+        "value-regex": "[\\S\\s]{1,200000}",
+        "description": "Please provide details of your concerns.",
+        "required": false,
+        "markdown": true
+      },
+      "recommendation": {
+        "order": 9,
+        "value-radio": [
+          "1: strong reject",
+          "3: reject, not good enough",
+          "5: marginally below the acceptance threshold",
+          "6: marginally above the acceptance threshold",
+          "8: accept, good paper",
+          "10: strong accept, should be highlighted at the conference"
+        ],
+        "required": true
+      },
+      "confidence": {
+        "order": 10,
+        "value-radio": [
+          "1: You are unable to assess this paper and have alerted the ACs to seek an opinion from different reviewers.",
+          "2: You are willing to defend your assessment, but it is quite likely that you did not understand the central parts of the submission or that you are unfamiliar with some pieces of related work. Math/other details were not carefully checked.",
+          "3: You are fairly confident in your assessment. It is possible that you did not understand some parts of the submission or that you are unfamiliar with some pieces of related work. Math/other details were not carefully checked.",
+          "4: You are confident in your assessment, but not absolutely certain. It is unlikely, but not impossible, that you did not understand some parts of the submission or that you are unfamiliar with some pieces of related work.",
+          "5: You are absolutely certain about your assessment. You are very familiar with the related work and checked the math/other details carefully."
+        ],
+        "required": true
+      }
+    }
+  }
+}

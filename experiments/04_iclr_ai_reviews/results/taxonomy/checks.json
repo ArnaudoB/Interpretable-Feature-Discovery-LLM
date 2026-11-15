@@ -1,0 +1,77 @@
+{
+  "map": [
+    {
+      "chunk": 0,
+      "n_dims": 572,
+      "n_groups": 32,
+      "n_leftover": 0,
+      "n_duplicate": 0,
+      "n_out_of_range": 0,
+      "n_name_mismatch": 0
+    },
+    {
+      "chunk": 1,
+      "n_dims": 572,
+      "n_groups": 28,
+      "n_leftover": 0,
+      "n_duplicate": 0,
+      "n_out_of_range": 0,
+      "n_name_mismatch": 0
+    },
+    {
+      "chunk": 2,
+      "n_dims": 572,
+      "n_groups": 29,
+      "n_leftover": 1,
+      "n_duplicate": 0,
+      "n_out_of_range": 0,
+      "n_name_mismatch": 0
+    },
+    {
+      "chunk": 3,
+      "n_dims": 572,
+      "n_groups": 32,
+      "n_leftover": 0,
+      "n_duplicate": 0,
+      "n_out_of_range": 0,
+      "n_name_mismatch": 0
+    },
+    {
+      "chunk": 4,
+      "n_dims": 572,
+      "n_groups": 34,
+      "n_leftover": 0,
+      "n_duplicate": 0,
+      "n_out_of_range": 0,
+      "n_name_mismatch": 0
+    },
+    {
+      "chunk": 5,
+      "n_dims": 572,
+      "n_groups": 25,
+      "n_leftover": 0,
+      "n_duplicate": 0,
+      "n_out_of_range": 0,
+      "n_name_mismatch": 0
+    }
+  ],
+  "reduce": {
+    "n_local": 181,
+    "n_mergeable": 175,
+    "n_final": 31,
+    "n_unplaced_local": 0,
+    "n_duplicate": 0,
+    "n_out_of_range": 0,
+    "n_name_mismatch": 0,
+    "n_other_dims": 31
+  },
+  "mode": "chunked",
+  "n_dimensions": 3432,
+  "n_phrases": 55961,
+  "citation_coverage": 0.6371044120012151,
+  "n_criteria": 31,
+  "n_other_dims": 31,
+  "n_singletons": 0,
+  "usd_real": 3.9646950000000003,
+  "usd_paper": 1.3727499999999997
+}

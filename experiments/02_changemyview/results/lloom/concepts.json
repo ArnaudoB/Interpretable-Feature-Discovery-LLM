@@ -1,0 +1,167 @@
+{
+  "provenance": {
+    "library": "text_lloom",
+    "version": "0.8.2.1",
+    "source": "PyPI text_lloom==0.8.2.1 (GitHub HEAD 8252533, 2025-06-04)",
+    "openai_sdk": "1.109.1",
+    "distill_model": "gpt-5.4-mini-2026-03-17",
+    "score_model": "gpt-5.4-mini-2026-03-17",
+    "synth_model": "gpt-5.4-2026-03-05",
+    "cluster_model": "text-embedding-3-large",
+    "reasoning_effort": {
+      "gpt-5.4-mini-2026-03-17": "none",
+      "gpt-5.4-2026-03-05": "high"
+    },
+    "temperature_dropped": {
+      "gpt-5.4-2026-03-05": "Error code: 400 - Unsupported value: 'temperature' does not support 0 with this model. Only the default (1) value is supported."
+    }
+  },
+  "seed_term": "qualities of the challenger's reply that bear on whether the original poster's view gets changed (not the topic)",
+  "random_seed": 0,
+  "params": {
+    "filter_n_quotes": 22,
+    "summ_n_bullets": 16,
+    "synth_n_concepts": 6
+  },
+  "gen_error": "TypeError: Cannot use scipy.linalg.eigh for sparse A with k >= N. Use scipy.linalg.eigh(A.toarray()) or reduce k.",
+  "n_synth_completed": 1,
+  "llm_failures": 0,
+  "cache_hits": 600,
+  "n_synth": 2,
+  "documents": {
+    "source": "raw/cells/feature_discovery_root/results/graph/essays.parquet",
+    "n": 300,
+    "format": "[OP VIEW] title/body [CHALLENGE] reply (Prompt 12 block)"
+  },
+  "selection": {
+    "n_generated": 4,
+    "max_concepts": 29,
+    "n_selected": 4,
+    "random_fallback_fired": false,
+    "note": "<= K concepts: all kept, no select_auto"
+  },
+  "op_side_rule": "OP-side = refers to the OP / the post and never to the reply / the challenger.",
+  "n_kept": 4,
+  "concepts": [
+    {
+      "id": "e2e97fc0-3853-4f67-8e58-93e758b1155c",
+      "name": "Supportive Reinforcement",
+      "inclusion_prompt": "Determine whether the challenger mainly agrees with, elaborates on, or reinforces the OP's existing position rather than challenging it, so the OP's view would likely remain unchanged.",
+      "example_ids": [
+        "wa0013",
+        "wa0034"
+      ],
+      "selected": true,
+      "op_side": false,
+      "kept": true
+    },
+    {
+      "id": "57c2c0a3-bd5d-47fd-a236-92691791606b",
+      "name": "Dismissive Tone",
+      "inclusion_prompt": "Determine whether sarcasm, insults, contempt, or an aggressively dismissive tone is likely to make the OP defensive and reduce the reply's persuasive power.",
+      "example_ids": [
+        "wa0087",
+        "wa0131"
+      ],
+      "selected": true,
+      "op_side": false,
+      "kept": true
+    },
+    {
+      "id": "71c7e474-937d-4d76-a205-9cd9c39ccfc2",
+      "name": "Constructive Challenge",
+      "inclusion_prompt": "Determine whether the challenger meaningfully engages the OP's core claim through evidence, clear reasoning, clarification, or reframing in a way that could plausibly shift the OP's view.",
+      "example_ids": [
+        "wa0192",
+        "wa0135",
+        "wa0096",
+        "wa0072"
+      ],
+      "selected": true,
+      "op_side": false,
+      "kept": true
+    },
+    {
+      "id": "459c1ff4-d6ee-45a1-a6b6-ed3671936884",
+      "name": "Weak Engagement",
+      "inclusion_prompt": "Determine whether the challenger fails to squarely address the OP's main claim by either repeating prior points or drifting into abstract, procedural, or tangential discussion, making persuasion unlikely.",
+      "example_ids": [
+        "wa0297",
+        "wa0165",
+        "wa0187",
+        "wa0007"
+      ],
+      "selected": true,
+      "op_side": false,
+      "kept": true
+    }
+  ],
+  "retries": 0,
+  "failures": 0,
+  "cost": {
+    "step": "gen",
+    "usd_real": 2.3360309199999993,
+    "usd_paper": 0.8397465350000001,
+    "cap_usd": 4.5,
+    "estimate_usd": 3.0,
+    "blocked_calls": 0,
+    "by_model": [
+      {
+        "model": "gpt-5.4-mini-2026-03-17",
+        "transport": "sync",
+        "requests": 600,
+        "input_tokens": 433671,
+        "cached_tokens": 0,
+        "output_tokens": 176032,
+        "reasoning_tokens": 0,
+        "usd_real": 1.1173972499999991,
+        "usd_paper": 0.23024087499999996
+      },
+      {
+        "model": "text-embedding-3-large",
+        "transport": "sync",
+        "requests": 8,
+        "input_tokens": 63614,
+        "cached_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "usd_real": 0.008269819999999999,
+        "usd_paper": 0.0041349099999999995
+      },
+      {
+        "model": "gpt-5.4-2026-03-05",
+        "transport": "sync",
+        "requests": 3,
+        "input_tokens": 109072,
+        "cached_tokens": 0,
+        "output_tokens": 4086,
+        "reasoning_tokens": 3431,
+        "usd_real": 0.33396999999999993,
+        "usd_paper": 0.15677
+      },
+      {
+        "model": "gpt-5.4-mini-2026-03-17",
+        "transport": "batch",
+        "requests": 894,
+        "input_tokens": 581826,
+        "cached_tokens": 7936,
+        "output_tokens": 220130,
+        "reasoning_tokens": 0,
+        "usd_real": 0.7107988500000001,
+        "usd_paper": 0.29285825000000015
+      },
+      {
+        "model": "gpt-5.4-2026-03-05",
+        "transport": "batch",
+        "requests": 3,
+        "input_tokens": 108830,
+        "cached_tokens": 0,
+        "output_tokens": 3941,
+        "reasoning_tokens": 3306,
+        "usd_real": 0.165595,
+        "usd_paper": 0.1557425
+      }
+    ]
+  },
+  "n_batches": 3
+}

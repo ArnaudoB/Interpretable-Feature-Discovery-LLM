@@ -1,0 +1,126 @@
+{
+  "n_features": 30,
+  "source": "taxonomy minus Other and singletons (ungated)",
+  "criteria": [
+    {
+      "name": "Overall evaluative tone",
+      "definition": "The extent to which the review is enthusiastic versus skeptical and one-sided versus balanced in its praise and criticism."
+    },
+    {
+      "name": "Verdict explicitness and hedging",
+      "definition": "The extent to which the review states a clear bottom-line judgment and does so firmly rather than tentatively or hedged."
+    },
+    {
+      "name": "Review structure",
+      "definition": "The extent to which the review is explicitly organized into sections, pros/cons, bullets, or point-by-point signposted comments."
+    },
+    {
+      "name": "Paper summary and contribution synthesis",
+      "definition": "The extent to which the review reconstructs or summarizes the paper's goals, method, contributions, or results before evaluating them."
+    },
+    {
+      "name": "Question-driven clarification",
+      "definition": "The extent to which the review frames concerns as explicit questions or clarification requests to the authors."
+    },
+    {
+      "name": "Actionable revision guidance",
+      "definition": "The extent to which the review turns its assessment into concrete, improvement-oriented suggestions or requests that authors could act on."
+    },
+    {
+      "name": "Breadth of critique",
+      "definition": "The extent to which the review covers many distinct aspects of the paper rather than focusing narrowly on one or two issues."
+    },
+    {
+      "name": "Specificity and argumentative depth",
+      "definition": "The extent to which the review gives concrete, evidence-backed, elaborated reasoning rather than generic or undeveloped remarks."
+    },
+    {
+      "name": "Conciseness",
+      "definition": "The extent to which the review is brief or compressed in its assessment and supporting discussion."
+    },
+    {
+      "name": "Reviewer self-positioning",
+      "definition": "The extent to which the reviewer foregrounds their own expertise, uncertainty, or limits when making the evaluation."
+    },
+    {
+      "name": "Review focus",
+      "definition": "The primary evaluative lens the review foregrounds, such as theory, experiments, novelty, or other aspects of the paper."
+    },
+    {
+      "name": "Writing clarity and exposition",
+      "definition": "The extent to which the review comments on the manuscript's readability, explanatory clarity, and high-level organization."
+    },
+    {
+      "name": "Copyediting and presentation polish",
+      "definition": "The extent to which the review focuses on typos, grammar, notation, formatting, and other line-level editorial issues."
+    },
+    {
+      "name": "Significance and motivation",
+      "definition": "The extent to which the review frames the kind of contribution the paper makes and evaluates its importance, motivation, timeliness, or relevance."
+    },
+    {
+      "name": "Novelty and originality",
+      "definition": "The extent to which the review evaluates the contribution as genuinely new versus incremental or overlapping with prior work."
+    },
+    {
+      "name": "Related-work positioning",
+      "definition": "The extent to which the review situates the paper against prior literature and presses on missing citations, comparisons, or distinctions."
+    },
+    {
+      "name": "Theoretical rigor",
+      "definition": "The extent to which the review engages with formal assumptions, proofs, derivations, and mathematical correctness or scope."
+    },
+    {
+      "name": "Mechanistic explanation and design justification",
+      "definition": "The extent to which the review probes whether the method's assumptions and design choices are principled and whether there is a convincing explanation of why the method or results should work."
+    },
+    {
+      "name": "Technical detail and reproducibility",
+      "definition": "The extent to which the review probes low-level methodological or implementation detail needed to understand, verify, or reproduce the work."
+    },
+    {
+      "name": "Empirical evaluation adequacy",
+      "definition": "The extent to which the review judges whether the experiments as a whole are sufficiently strong, rigorous, and convincing to support the paper."
+    },
+    {
+      "name": "Baseline and benchmark comparisons",
+      "definition": "The extent to which the review centers on the strength, fairness, completeness, or appropriateness of comparisons to baselines and competing methods."
+    },
+    {
+      "name": "Ablation and causal attribution",
+      "definition": "The extent to which the review requests controlled follow-up experiments, ablations, or analyses to isolate which components or mechanisms drive the reported gains."
+    },
+    {
+      "name": "Robustness, generalization, and scope",
+      "definition": "The extent to which the review emphasizes stability across runs or settings and the boundaries of where the paper's claims or results apply."
+    },
+    {
+      "name": "Evaluation methodology and metrics",
+      "definition": "The extent to which the review scrutinizes evaluation metrics, measurement choices, reporting, and protocol validity."
+    },
+    {
+      "name": "Claim calibration",
+      "definition": "The extent to which the review checks that the paper's claims are precise, appropriately qualified, and proportionate to the evidence."
+    },
+    {
+      "name": "Theory–evidence alignment",
+      "definition": "The extent to which the review checks whether formal analysis actually connects to the implemented method, experiments, or practical claims."
+    },
+    {
+      "name": "Practicality and efficiency",
+      "definition": "The extent to which the review evaluates computational cost, scalability, deployment constraints, and real-world usefulness."
+    },
+    {
+      "name": "Venue fit",
+      "definition": "The extent to which the review explicitly judges whether the paper is appropriate for the target venue, track, or audience."
+    },
+    {
+      "name": "Rebuttal engagement",
+      "definition": "The extent to which the review incorporates, responds to, or leaves room to update its judgment based on the authors' rebuttal."
+    },
+    {
+      "name": "Broader implications and future directions",
+      "definition": "The extent to which the review discusses downstream implications, speculative extensions, alternatives, or future work beyond the current submission."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "n_ok": 1481,
+  "n_failed": 0,
+  "failed": [],
+  "n_retried_ok": 2,
+  "served_models": [
+    "gpt-5.4-mini-2026-03-17"
+  ],
+  "usd_real": 10.028206874999984,
+  "usd_paper": 3.52524575
+}

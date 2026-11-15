@@ -1,0 +1,320 @@
+{
+  "sanity_gate": {
+    "win_rates_csv_reproduced": true,
+    "length_reference": 0.593125,
+    "published_length_reference": 0.593125,
+    "length_reference_equal": true
+  },
+  "length_variable": "log(path_wc): reply word count of the panel's item table; the same variable as the #words arm (len(text.split())) and length_reference",
+  "model": "unpenalised logit, no intercept, y=1[sign=+1], x=sign*dz_k (+ sign*dlog words); Wald 95% CI; BH over 29 features; pairwise-complete",
+  "per_method": {
+    "PW": {
+      "n_features": 29,
+      "rank_corr_raw_effectiveness_vs_b_adj": {
+        "spearman": 0.8791426003929599,
+        "kendall": 0.7045783920597608
+      },
+      "rank_corr_b_unadj_vs_b_adj": {
+        "spearman": 0.94679802955665,
+        "kendall": 0.8078817733990147
+      },
+      "n_bh05_unadjusted": 21,
+      "n_bh05_adjusted": 8,
+      "n_bh05_win_rate_sign_test": 19,
+      "changed_significance_or_sign": [
+        {
+          "feature": "Alternative proposal and guidance",
+          "q_unadj": 0.001173213926750933,
+          "q_adj": 0.2579665878989502,
+          "b_unadj": 0.190406958615403,
+          "b_adj": 0.085642030776175
+        },
+        {
+          "feature": "Analogical reasoning",
+          "q_unadj": 0.00020609156970109816,
+          "q_adj": 0.32092398404463474,
+          "b_unadj": 0.2270559183455285,
+          "b_adj": 0.08055009811188138
+        },
+        {
+          "feature": "Challenger experiential grounding",
+          "q_unadj": 0.3835931830820059,
+          "q_adj": 0.6515274929853316,
+          "b_unadj": 0.05860993203646329,
+          "b_adj": -0.03439156708876893
+        },
+        {
+          "feature": "Consistency challenge",
+          "q_unadj": 0.1262125269375583,
+          "q_adj": 0.7532587371296873,
+          "b_unadj": 0.09446504910126072,
+          "b_adj": -0.0190066697412465
+        },
+        {
+          "feature": "Exchange empirical framing",
+          "q_unadj": 0.0003478801337227618,
+          "q_adj": 0.5379315773093123,
+          "b_unadj": 0.23930047673147958,
+          "b_adj": 0.05970114456262268
+        },
+        {
+          "feature": "Mechanistic explanation",
+          "q_unadj": 2.7663323285345325e-05,
+          "q_adj": 0.3275756865962033,
+          "b_unadj": 0.2620315502035961,
+          "b_adj": 0.08251956162330763
+        },
+        {
+          "feature": "Normative and rights appeal",
+          "q_unadj": 0.5768116387673556,
+          "q_adj": 0.23365967883245628,
+          "b_unadj": 0.041546861198785395,
+          "b_adj": -0.11346720774315901
+        },
+        {
+          "feature": "Practical consequences and feasibility",
+          "q_unadj": 1.9534855531187106e-05,
+          "q_adj": 0.2579665878989502,
+          "b_unadj": 0.3066661397243437,
+          "b_adj": 0.11123834504522347
+        },
+        {
+          "feature": "Structured rebuttal development",
+          "q_unadj": 2.060932341494875e-08,
+          "q_adj": 0.16906837256336923,
+          "b_unadj": 0.38863661925489834,
+          "b_adj": 0.15777609998701922
+        },
+        {
+          "feature": "Concessionary rebuttal",
+          "q_unadj": 0.041330408613126965,
+          "q_adj": 0.6427922874472479,
+          "b_unadj": 0.11596850285345647,
+          "b_adj": 0.03506741514235819
+        },
+        {
+          "feature": "Reframing and normalization",
+          "q_unadj": 0.0002584977076999969,
+          "q_adj": 0.2579665878989502,
+          "b_unadj": 0.23518825593378065,
+          "b_adj": 0.0944402001210354
+        },
+        {
+          "feature": "Targeted rebuttal",
+          "q_unadj": 0.00010247331720938137,
+          "q_adj": 0.6515274929853316,
+          "b_unadj": 0.2517713491086593,
+          "b_adj": 0.0394605997402445
+        },
+        {
+          "feature": "Meta-level epistemic challenge",
+          "q_unadj": 5.927079802003267e-06,
+          "q_adj": 0.09917637478744085,
+          "b_unadj": 0.2978626948543191,
+          "b_adj": 0.14704603912916012
+        },
+        {
+          "feature": "Legal and institutional framing",
+          "q_unadj": 0.38424263479611126,
+          "q_adj": 0.5646949754195805,
+          "b_unadj": 0.07236902432552822,
+          "b_adj": -0.059958177143096265
+        },
+        {
+          "feature": "Emotional appeal and empathy",
+          "q_unadj": 0.20380918041178206,
+          "q_adj": 0.7032550291036324,
+          "b_unadj": 0.08371801776140421,
+          "b_adj": -0.02848454356318867
+        },
+        {
+          "feature": "Structural explanation",
+          "q_unadj": 1.5627264321384087e-05,
+          "q_adj": 0.14262617787716367,
+          "b_unadj": 0.296988007899862,
+          "b_adj": 0.1352301159440678
+        },
+        {
+          "feature": "Rhetorical vividness",
+          "q_unadj": 0.00019376288493787856,
+          "q_adj": 0.2154240714748527,
+          "b_unadj": 0.22514961853221635,
+          "b_adj": 0.10116363328690912
+        },
+        {
+          "feature": "Psychological framing and diagnosis",
+          "q_unadj": 0.7127996541181297,
+          "q_adj": 0.10066237316654553,
+          "b_unadj": 0.02469377077842494,
+          "b_adj": -0.1408328843531647
+        },
+        {
+          "feature": "Audience tailoring",
+          "q_unadj": 0.026010319439345665,
+          "q_adj": 0.7494806984815102,
+          "b_unadj": 0.1345410582851558,
+          "b_adj": -0.022289836387282665
+        }
+      ],
+      "median_spearman_with_log_length": 0.37587887977047696,
+      "median_b_len": 0.6521907670853843,
+      "median_ratio_b_adj_over_b_unadj": 0.40597332358826765
+    },
+    "BT": {
+      "n_features": 29,
+      "rank_corr_raw_effectiveness_vs_b_adj": {
+        "spearman": 0.858797541464146,
+        "kendall": 0.6881272440380861
+      },
+      "rank_corr_b_unadj_vs_b_adj": {
+        "spearman": 0.9512315270935957,
+        "kendall": 0.8472906403940885
+      },
+      "n_bh05_unadjusted": 17,
+      "n_bh05_adjusted": 4,
+      "n_bh05_win_rate_sign_test": 10,
+      "changed_significance_or_sign": [
+        {
+          "feature": "Analogical reasoning",
+          "q_unadj": 0.014420628121524668,
+          "q_adj": 0.8221672868965432,
+          "b_unadj": 0.18112328625175442,
+          "b_adj": 0.037014447206533886
+        },
+        {
+          "feature": "Conceptual clarification",
+          "q_unadj": 0.02486239715536448,
+          "q_adj": 0.8221672868965432,
+          "b_unadj": 0.18041087306064318,
+          "b_adj": 0.031260418115938715
+        },
+        {
+          "feature": "Concrete illustration",
+          "q_unadj": 0.00017153066471919872,
+          "q_adj": 0.2646983679672058,
+          "b_unadj": 0.2956702761832576,
+          "b_adj": 0.1321127836456194
+        },
+        {
+          "feature": "Consistency challenge",
+          "q_unadj": 0.7482586027503976,
+          "q_adj": 0.7819821952481386,
+          "b_unadj": 0.026963561884542013,
+          "b_adj": -0.04252147053284394
+        },
+        {
+          "feature": "Counterexample use",
+          "q_unadj": 0.005269583006741783,
+          "q_adj": 0.5795655875727034,
+          "b_unadj": 0.18364151563264539,
+          "b_adj": 0.06292329432337472
+        },
+        {
+          "feature": "Exchange empirical framing",
+          "q_unadj": 0.07305054521805794,
+          "q_adj": 0.8061375094857848,
+          "b_unadj": 0.16764770527970327,
+          "b_adj": -0.05449227437049563
+        },
+        {
+          "feature": "Mechanistic explanation",
+          "q_unadj": 0.0008683123651721235,
+          "q_adj": 0.504243655816626,
+          "b_unadj": 0.2701197115770438,
+          "b_adj": 0.09373682365932734
+        },
+        {
+          "feature": "Normative and rights appeal",
+          "q_unadj": 0.7482586027503976,
+          "q_adj": 0.8221672868965432,
+          "b_unadj": 0.03644951225689279,
+          "b_adj": -0.026494487450533438
+        },
+        {
+          "feature": "Practical consequences and feasibility",
+          "q_unadj": 0.0008870642572990856,
+          "q_adj": 0.2646983679672058,
+          "b_unadj": 0.30155459084808606,
+          "b_adj": 0.16798512281722575
+        },
+        {
+          "feature": "Qualified rebuttal",
+          "q_unadj": 0.002810575779535164,
+          "q_adj": 0.39136859672752017,
+          "b_unadj": 0.19001751779385034,
+          "b_adj": 0.08613473176007479
+        },
+        {
+          "feature": "Concessionary rebuttal",
+          "q_unadj": 0.7482586027503976,
+          "q_adj": 0.7603666985446046,
+          "b_unadj": 0.027301748073615215,
+          "b_adj": -0.03987607780342126
+        },
+        {
+          "feature": "Reframing and normalization",
+          "q_unadj": 0.005269583006741783,
+          "q_adj": 0.6325022198851127,
+          "b_unadj": 0.2052194844781832,
+          "b_adj": 0.06334198545890207
+        },
+        {
+          "feature": "Targeted rebuttal",
+          "q_unadj": 0.007517782596893031,
+          "q_adj": 0.8221672868965432,
+          "b_unadj": 0.18778232519997445,
+          "b_adj": 0.02531748949746235
+        },
+        {
+          "feature": "Meta-level epistemic challenge",
+          "q_unadj": 0.028431438823923207,
+          "q_adj": 0.8221672868965432,
+          "b_unadj": 0.15893866274109159,
+          "b_adj": 0.01847254728583452
+        },
+        {
+          "feature": "Scope broadening",
+          "q_unadj": 0.0015760516333524013,
+          "q_adj": 0.5795655875727034,
+          "b_unadj": 0.25511038412289244,
+          "b_adj": 0.0779662722623585
+        },
+        {
+          "feature": "Historical framing and legacy",
+          "q_unadj": 0.005269583006741783,
+          "q_adj": 0.2646983679672058,
+          "b_unadj": 0.24775989187639424,
+          "b_adj": 0.14708654672546218
+        },
+        {
+          "feature": "Structural explanation",
+          "q_unadj": 0.014420628121524668,
+          "q_adj": 0.8221672868965432,
+          "b_unadj": 0.21334956620269818,
+          "b_adj": 0.02708652341123656
+        },
+        {
+          "feature": "Rhetorical vividness",
+          "q_unadj": 0.0911098212583761,
+          "q_adj": 0.9142881372436598,
+          "b_unadj": 0.12285216422827178,
+          "b_adj": -0.007553894849315131
+        },
+        {
+          "feature": "Audience tailoring",
+          "q_unadj": 0.3419936295741373,
+          "q_adj": 0.5357460760338632,
+          "b_unadj": 0.07954164402669543,
+          "b_adj": -0.08609025454208717
+        }
+      ],
+      "median_spearman_with_log_length": 0.29891046057263976,
+      "median_b_len": 0.6929559381472084,
+      "median_ratio_b_adj_over_b_unadj": 0.3086548317766383
+    }
+  },
+  "across_methods": {
+    "n_common_features": 29,
+    "spearman_b_adj_PW_vs_BT": 0.8423645320197042
+  }
+}

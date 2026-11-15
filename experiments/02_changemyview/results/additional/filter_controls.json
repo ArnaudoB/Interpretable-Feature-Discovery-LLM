@@ -1,0 +1,240 @@
+{
+  "sanity_gate": {
+    "passed": true,
+    "per_arm": {
+      "Dr + PW": {
+        "refit_n_correct": 497,
+        "published_n_correct": 497,
+        "within_1_pair": true
+      },
+      "Dr + BT": {
+        "refit_n_correct": 492,
+        "published_n_correct": 492,
+        "within_1_pair": true
+      }
+    }
+  },
+  "citation_counts_29": {
+    "Qualified rebuttal": 1045,
+    "Normative and rights appeal": 1009,
+    "Challenger experiential grounding": 902,
+    "Analogical reasoning": 873,
+    "Counterexample use": 787,
+    "Mechanistic explanation": 763,
+    "Practical consequences and feasibility": 686,
+    "Conceptual clarification": 679,
+    "Concessionary rebuttal": 674,
+    "Challenger evidentiary support": 661,
+    "Exchange empirical framing": 610,
+    "Abstract or technical framing": 608,
+    "Confrontational tone": 594,
+    "Concrete illustration": 531,
+    "Reframing and normalization": 521,
+    "Consistency challenge": 492,
+    "Historical framing and legacy": 379,
+    "Alternative proposal and guidance": 374,
+    "Legal and institutional framing": 359,
+    "Targeted rebuttal": 308,
+    "Meta-level epistemic challenge": 308,
+    "Structured rebuttal development": 280,
+    "Structural explanation": 217,
+    "Scope broadening": 191,
+    "Emotional appeal and empathy": 142,
+    "Rhetorical vividness": 138,
+    "Psychological framing and diagnosis": 130,
+    "Rhetorical questioning": 122,
+    "Audience tailoring": 65
+  },
+  "Freq16": [
+    "Qualified rebuttal",
+    "Normative and rights appeal",
+    "Challenger experiential grounding",
+    "Analogical reasoning",
+    "Counterexample use",
+    "Mechanistic explanation",
+    "Practical consequences and feasibility",
+    "Conceptual clarification",
+    "Concessionary rebuttal",
+    "Challenger evidentiary support",
+    "Exchange empirical framing",
+    "Abstract or technical framing",
+    "Confrontational tone",
+    "Concrete illustration",
+    "Reframing and normalization",
+    "Consistency challenge"
+  ],
+  "Dr": [
+    "Abstract or technical framing",
+    "Alternative proposal and guidance",
+    "Analogical reasoning",
+    "Challenger evidentiary support",
+    "Challenger experiential grounding",
+    "Conceptual clarification",
+    "Concrete illustration",
+    "Confrontational tone",
+    "Consistency challenge",
+    "Counterexample use",
+    "Exchange empirical framing",
+    "Mechanistic explanation",
+    "Normative and rights appeal",
+    "Practical consequences and feasibility",
+    "Qualified rebuttal",
+    "Structured rebuttal development"
+  ],
+  "Dropped13": [
+    "Concessionary rebuttal",
+    "Reframing and normalization",
+    "Targeted rebuttal",
+    "Meta-level epistemic challenge",
+    "Scope broadening",
+    "Historical framing and legacy",
+    "Legal and institutional framing",
+    "Emotional appeal and empathy",
+    "Structural explanation",
+    "Rhetorical vividness",
+    "Rhetorical questioning",
+    "Psychological framing and diagnosis",
+    "Audience tailoring"
+  ],
+  "Freq16_intersect_Dr": {
+    "n": 14,
+    "features": [
+      "Abstract or technical framing",
+      "Analogical reasoning",
+      "Challenger evidentiary support",
+      "Challenger experiential grounding",
+      "Conceptual clarification",
+      "Concrete illustration",
+      "Confrontational tone",
+      "Consistency challenge",
+      "Counterexample use",
+      "Exchange empirical framing",
+      "Mechanistic explanation",
+      "Normative and rights appeal",
+      "Practical consequences and feasibility",
+      "Qualified rebuttal"
+    ],
+    "Freq16_only": [
+      "Concessionary rebuttal",
+      "Reframing and normalization"
+    ],
+    "Dr_only": [
+      "Alternative proposal and guidance",
+      "Structured rebuttal development"
+    ],
+    "tie_at_rank_16": false
+  },
+  "fits": {
+    "Dr + PW": {
+      "dims": 16,
+      "nnz": 4,
+      "best_C": 0.03162277660168379,
+      "n_correct": 497,
+      "acc": 0.62125
+    },
+    "Freq16 + PW": {
+      "dims": 16,
+      "nnz": 4,
+      "best_C": 0.03162277660168379,
+      "n_correct": 497,
+      "acc": 0.62125
+    },
+    "Dropped13 + PW": {
+      "dims": 13,
+      "nnz": 13,
+      "best_C": 3.1622776601683795,
+      "n_correct": 464,
+      "acc": 0.58
+    },
+    "Dr + BT": {
+      "dims": 16,
+      "nnz": 4,
+      "best_C": 0.03162277660168379,
+      "n_correct": 492,
+      "acc": 0.615
+    },
+    "Freq16 + BT": {
+      "dims": 16,
+      "nnz": 9,
+      "best_C": 0.1,
+      "n_correct": 481,
+      "acc": 0.60125
+    },
+    "Dropped13 + BT": {
+      "dims": 13,
+      "nnz": 12,
+      "best_C": 1.0,
+      "n_correct": 448,
+      "acc": 0.56
+    }
+  },
+  "contrasts_Dr_vs_Freq16": [
+    {
+      "A": "Dr + PW",
+      "B": "Freq16 + PW",
+      "acc_A": 0.62125,
+      "acc_B": 0.62125,
+      "diff_pp": 0.0,
+      "ci_lo_pp": 0.0,
+      "ci_hi_pp": 0.0,
+      "b": 0,
+      "c": 0,
+      "p_mcnemar": 1.0,
+      "n": 800,
+      "p_holm": 1.0
+    },
+    {
+      "A": "Dr + BT",
+      "B": "Freq16 + BT",
+      "acc_A": 0.615,
+      "acc_B": 0.60125,
+      "diff_pp": 1.375,
+      "ci_lo_pp": -1.25,
+      "ci_hi_pp": 4.0,
+      "b": 63,
+      "c": 52,
+      "p_mcnemar": 0.3511253697554321,
+      "n": 800,
+      "p_holm": 0.7022507395108643
+    }
+  ],
+  "Dropped13_vs_Dr_matched_size": {
+    "PW": {
+      "Dropped13_full_set": {
+        "acc": 0.58,
+        "ci_lo": 0.54625,
+        "ci_hi": 0.615
+      },
+      "Dr_matched_k13": {
+        "acc": 0.620025,
+        "ci_lo": 0.5903000000000002,
+        "ci_hi": 0.6495275000000003,
+        "n_subsets": 50
+      },
+      "context_D_matched_k13": {
+        "acc": 0.6033,
+        "ci_lo": 0.5772981250000001,
+        "ci_hi": 0.6300512500000002
+      }
+    },
+    "BT": {
+      "Dropped13_full_set": {
+        "acc": 0.56,
+        "ci_lo": 0.525,
+        "ci_hi": 0.595
+      },
+      "Dr_matched_k13": {
+        "acc": 0.6065,
+        "ci_lo": 0.5777243750000003,
+        "ci_hi": 0.6351256250000001,
+        "n_subsets": 50
+      },
+      "context_D_matched_k13": {
+        "acc": 0.589575,
+        "ci_lo": 0.5647212500000002,
+        "ci_hi": 0.6146
+      }
+    }
+  },
+  "note": "Dropped13 vs Dr at matched size is descriptive: the matched-k value is a mean over 50 random 13-subsets of Dr with a joint pair+subset interval, so no paired test"
+}

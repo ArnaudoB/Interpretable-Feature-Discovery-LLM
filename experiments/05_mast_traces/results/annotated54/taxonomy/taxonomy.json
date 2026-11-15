@@ -1,0 +1,2678 @@
+{
+  "criteria": [
+    {
+      "name": "Problem Interpretation",
+      "definition": "Whether the system correctly understands the task statement's meaning, constraints, semantics, time structure, and which details are relevant.",
+      "members": [
+        {
+          "index": 0,
+          "name": "problem interpretation"
+        },
+        {
+          "index": 67,
+          "name": "percentage interpretation"
+        },
+        {
+          "index": 73,
+          "name": "constraint handling"
+        },
+        {
+          "index": 104,
+          "name": "wording interpretation"
+        },
+        {
+          "index": 129,
+          "name": "threshold handling"
+        },
+        {
+          "index": 245,
+          "name": "irrelevant detail handling"
+        },
+        {
+          "index": 311,
+          "name": "instruction adherence"
+        },
+        {
+          "index": 358,
+          "name": "temporal interpretation"
+        },
+        {
+          "index": 393,
+          "name": "baseline interpretation"
+        },
+        {
+          "index": 400,
+          "name": "calendar interval handling"
+        },
+        {
+          "index": 412,
+          "name": "constraint interpretation"
+        },
+        {
+          "index": 415,
+          "name": "date-counting accuracy"
+        },
+        {
+          "index": 493,
+          "name": "interest application"
+        },
+        {
+          "index": 494,
+          "name": "interpretation error"
+        },
+        {
+          "index": 522,
+          "name": "percent interpretation"
+        },
+        {
+          "index": 525,
+          "name": "problem comprehension"
+        },
+        {
+          "index": 527,
+          "name": "problem parsing"
+        },
+        {
+          "index": 576,
+          "name": "semantic interpretation"
+        },
+        {
+          "index": 577,
+          "name": "semantic misunderstanding"
+        },
+        {
+          "index": 594,
+          "name": "task interpretation"
+        },
+        {
+          "index": 598,
+          "name": "time-span calculation"
+        },
+        {
+          "index": 606,
+          "name": "unit handling"
+        }
+      ]
+    },
+    {
+      "name": "Quantitative Modeling",
+      "definition": "Whether the execution translates the problem into the correct variables, equations, quantitative relationships, and decomposition before computing.",
+      "members": [
+        {
+          "index": 3,
+          "name": "equation setup"
+        },
+        {
+          "index": 18,
+          "name": "problem framing"
+        },
+        {
+          "index": 25,
+          "name": "arithmetic setup"
+        },
+        {
+          "index": 39,
+          "name": "problem formulation"
+        },
+        {
+          "index": 53,
+          "name": "problem modeling"
+        },
+        {
+          "index": 71,
+          "name": "algebraic setup"
+        },
+        {
+          "index": 74,
+          "name": "double counting"
+        },
+        {
+          "index": 105,
+          "name": "arithmetic formulation"
+        },
+        {
+          "index": 137,
+          "name": "arithmetic interpretation"
+        },
+        {
+          "index": 138,
+          "name": "arithmetic reasoning"
+        },
+        {
+          "index": 139,
+          "name": "arithmetic setup error"
+        },
+        {
+          "index": 153,
+          "name": "formula correctness"
+        },
+        {
+          "index": 160,
+          "name": "reasoning alignment"
+        },
+        {
+          "index": 190,
+          "name": "problem setup"
+        },
+        {
+          "index": 220,
+          "name": "arithmetic modeling"
+        },
+        {
+          "index": 221,
+          "name": "arithmetic validity"
+        },
+        {
+          "index": 234,
+          "name": "equation formulation"
+        },
+        {
+          "index": 235,
+          "name": "equation modeling"
+        },
+        {
+          "index": 249,
+          "name": "problem decomposition"
+        },
+        {
+          "index": 272,
+          "name": "arithmetic grounding"
+        },
+        {
+          "index": 279,
+          "name": "counting setup"
+        },
+        {
+          "index": 287,
+          "name": "equation setup error"
+        },
+        {
+          "index": 322,
+          "name": "problem setup error"
+        },
+        {
+          "index": 324,
+          "name": "quantitative reasoning"
+        },
+        {
+          "index": 370,
+          "name": "accounting consistency"
+        },
+        {
+          "index": 372,
+          "name": "algebraic formulation"
+        },
+        {
+          "index": 373,
+          "name": "algebraic inversion"
+        },
+        {
+          "index": 414,
+          "name": "counting error"
+        },
+        {
+          "index": 433,
+          "name": "double-counting error"
+        },
+        {
+          "index": 442,
+          "name": "equation modeling error"
+        },
+        {
+          "index": 443,
+          "name": "equation setup accuracy"
+        },
+        {
+          "index": 467,
+          "name": "formula error"
+        },
+        {
+          "index": 468,
+          "name": "fraction handling"
+        },
+        {
+          "index": 491,
+          "name": "incorrect problem setup"
+        },
+        {
+          "index": 528,
+          "name": "problem setup accuracy"
+        },
+        {
+          "index": 529,
+          "name": "problem setup clarity"
+        },
+        {
+          "index": 530,
+          "name": "problem setup interpretation"
+        },
+        {
+          "index": 531,
+          "name": "problem translation"
+        },
+        {
+          "index": 534,
+          "name": "quantitative setup"
+        },
+        {
+          "index": 535,
+          "name": "quantity aggregation"
+        },
+        {
+          "index": 536,
+          "name": "rate computation"
+        },
+        {
+          "index": 540,
+          "name": "reasoning formulation"
+        },
+        {
+          "index": 624,
+          "name": "variable interpretation"
+        },
+        {
+          "index": 625,
+          "name": "variable setup"
+        }
+      ]
+    },
+    {
+      "name": "Calculation Accuracy",
+      "definition": "Whether the arithmetic or algebra is carried out correctly once the setup has been chosen.",
+      "members": [
+        {
+          "index": 14,
+          "name": "arithmetic correctness"
+        },
+        {
+          "index": 22,
+          "name": "arithmetic accuracy"
+        },
+        {
+          "index": 34,
+          "name": "reasoning accuracy"
+        },
+        {
+          "index": 37,
+          "name": "calculation accuracy"
+        },
+        {
+          "index": 82,
+          "name": "reasoning correctness"
+        },
+        {
+          "index": 106,
+          "name": "calculation error"
+        },
+        {
+          "index": 107,
+          "name": "computational correctness"
+        },
+        {
+          "index": 276,
+          "name": "computational accuracy"
+        },
+        {
+          "index": 371,
+          "name": "algebraic correctness"
+        },
+        {
+          "index": 388,
+          "name": "arithmetic consistency"
+        },
+        {
+          "index": 389,
+          "name": "arithmetic execution"
+        },
+        {
+          "index": 390,
+          "name": "arithmetic miscalculation"
+        },
+        {
+          "index": 391,
+          "name": "arithmetic propagation"
+        },
+        {
+          "index": 397,
+          "name": "calculation correctness"
+        },
+        {
+          "index": 398,
+          "name": "calculation propagation"
+        },
+        {
+          "index": 413,
+          "name": "core computation accuracy"
+        },
+        {
+          "index": 423,
+          "name": "derivation validity"
+        },
+        {
+          "index": 432,
+          "name": "division handling"
+        },
+        {
+          "index": 450,
+          "name": "execution correctness"
+        }
+      ]
+    },
+    {
+      "name": "Answer Targeting",
+      "definition": "Whether the final response gives the specific quantity or output the task asked for rather than a related intermediate or different result.",
+      "members": [
+        {
+          "index": 48,
+          "name": "answer selection"
+        },
+        {
+          "index": 55,
+          "name": "answer-target mismatch"
+        },
+        {
+          "index": 128,
+          "name": "task adherence"
+        },
+        {
+          "index": 132,
+          "name": "answer extraction"
+        },
+        {
+          "index": 134,
+          "name": "answer interpretation"
+        },
+        {
+          "index": 150,
+          "name": "final answer accuracy"
+        },
+        {
+          "index": 191,
+          "name": "question interpretation"
+        },
+        {
+          "index": 203,
+          "name": "target quantity selection"
+        },
+        {
+          "index": 214,
+          "name": "answer framing"
+        },
+        {
+          "index": 219,
+          "name": "answer-target alignment"
+        },
+        {
+          "index": 270,
+          "name": "answer target"
+        },
+        {
+          "index": 271,
+          "name": "answer targeting"
+        },
+        {
+          "index": 323,
+          "name": "problem setup fidelity"
+        },
+        {
+          "index": 325,
+          "name": "quantity interpretation"
+        },
+        {
+          "index": 326,
+          "name": "question focus"
+        },
+        {
+          "index": 357,
+          "name": "target quantity confusion"
+        },
+        {
+          "index": 369,
+          "name": "wrong target quantity"
+        },
+        {
+          "index": 374,
+          "name": "answer calibration"
+        },
+        {
+          "index": 376,
+          "name": "answer drift"
+        },
+        {
+          "index": 379,
+          "name": "answer relevance"
+        },
+        {
+          "index": 380,
+          "name": "answer target adherence"
+        },
+        {
+          "index": 381,
+          "name": "answer target mismatch"
+        },
+        {
+          "index": 383,
+          "name": "answering the asked output"
+        },
+        {
+          "index": 384,
+          "name": "answering the asked quantity"
+        },
+        {
+          "index": 385,
+          "name": "answering the asked question"
+        },
+        {
+          "index": 386,
+          "name": "answering the asked target"
+        },
+        {
+          "index": 458,
+          "name": "final answer selection"
+        },
+        {
+          "index": 470,
+          "name": "goal alignment"
+        },
+        {
+          "index": 513,
+          "name": "output alignment"
+        },
+        {
+          "index": 554,
+          "name": "response completeness"
+        },
+        {
+          "index": 582,
+          "name": "solution form"
+        },
+        {
+          "index": 590,
+          "name": "target quantity"
+        },
+        {
+          "index": 591,
+          "name": "target quantity mismatch"
+        }
+      ]
+    },
+    {
+      "name": "Final Correctness",
+      "definition": "Whether the execution ultimately reaches the correct final answer or successful task outcome.",
+      "members": [
+        {
+          "index": 6,
+          "name": "solution correctness"
+        },
+        {
+          "index": 13,
+          "name": "answer correctness"
+        },
+        {
+          "index": 19,
+          "name": "task completion"
+        },
+        {
+          "index": 31,
+          "name": "answer validity"
+        },
+        {
+          "index": 56,
+          "name": "final answer correctness"
+        },
+        {
+          "index": 92,
+          "name": "numerical correctness"
+        },
+        {
+          "index": 165,
+          "name": "solution accuracy"
+        },
+        {
+          "index": 207,
+          "name": "task success"
+        },
+        {
+          "index": 238,
+          "name": "final-answer correctness"
+        },
+        {
+          "index": 265,
+          "name": "answer accuracy"
+        },
+        {
+          "index": 266,
+          "name": "answer derivation"
+        },
+        {
+          "index": 267,
+          "name": "answer fidelity"
+        },
+        {
+          "index": 299,
+          "name": "final numeric accuracy"
+        },
+        {
+          "index": 336,
+          "name": "result correctness"
+        },
+        {
+          "index": 459,
+          "name": "final answer validity"
+        },
+        {
+          "index": 490,
+          "name": "incorrect final answer"
+        },
+        {
+          "index": 509,
+          "name": "numeric correctness"
+        },
+        {
+          "index": 511,
+          "name": "numerical accuracy"
+        },
+        {
+          "index": 561,
+          "name": "result validity"
+        }
+      ]
+    },
+    {
+      "name": "Output Format and Exactness",
+      "definition": "Whether the final answer is presented in the required form, precision, exactness, and formatting.",
+      "members": [
+        {
+          "index": 72,
+          "name": "answer formatting"
+        },
+        {
+          "index": 87,
+          "name": "answer exactness"
+        },
+        {
+          "index": 136,
+          "name": "answer presentation"
+        },
+        {
+          "index": 173,
+          "name": "answer precision"
+        },
+        {
+          "index": 188,
+          "name": "output formatting"
+        },
+        {
+          "index": 239,
+          "name": "format compliance"
+        },
+        {
+          "index": 246,
+          "name": "numeric exactness"
+        },
+        {
+          "index": 247,
+          "name": "numerical precision"
+        },
+        {
+          "index": 268,
+          "name": "answer formulation"
+        },
+        {
+          "index": 377,
+          "name": "answer formatting compliance"
+        },
+        {
+          "index": 378,
+          "name": "answer formatting precision"
+        },
+        {
+          "index": 382,
+          "name": "answer-format compliance"
+        },
+        {
+          "index": 449,
+          "name": "exact arithmetic handling"
+        },
+        {
+          "index": 510,
+          "name": "numeric presentation"
+        },
+        {
+          "index": 512,
+          "name": "numerical exactness"
+        },
+        {
+          "index": 555,
+          "name": "response compliance"
+        }
+      ]
+    },
+    {
+      "name": "Unsupported Assumptions",
+      "definition": "Whether the reasoning invents missing facts, premises, values, or timelines that are not given by the task or evidence.",
+      "members": [
+        {
+          "index": 1,
+          "name": "unsupported assumption"
+        },
+        {
+          "index": 90,
+          "name": "fabricated premise"
+        },
+        {
+          "index": 116,
+          "name": "invented premise"
+        },
+        {
+          "index": 161,
+          "name": "reasoning fidelity"
+        },
+        {
+          "index": 237,
+          "name": "fabricated intermediate fact"
+        },
+        {
+          "index": 312,
+          "name": "invented assumption"
+        },
+        {
+          "index": 392,
+          "name": "assumption discipline"
+        },
+        {
+          "index": 483,
+          "name": "hallucinated intermediate fact"
+        },
+        {
+          "index": 484,
+          "name": "hallucinated missing value"
+        },
+        {
+          "index": 485,
+          "name": "hallucinated premise"
+        },
+        {
+          "index": 495,
+          "name": "invented missing value"
+        },
+        {
+          "index": 612,
+          "name": "unsupported final answer"
+        },
+        {
+          "index": 617,
+          "name": "unsupported time assumption"
+        },
+        {
+          "index": 618,
+          "name": "use of given information"
+        }
+      ]
+    },
+    {
+      "name": "Sanity Checking",
+      "definition": "Whether the system checks intermediate or final results for plausibility and consistency with the problem conditions before committing to them.",
+      "members": [
+        {
+          "index": 49,
+          "name": "answer validation"
+        },
+        {
+          "index": 70,
+          "name": "solution verification"
+        },
+        {
+          "index": 197,
+          "name": "self-checking"
+        },
+        {
+          "index": 215,
+          "name": "answer plausibility"
+        },
+        {
+          "index": 218,
+          "name": "answer verification"
+        },
+        {
+          "index": 256,
+          "name": "sanity checking"
+        },
+        {
+          "index": 375,
+          "name": "answer checking"
+        },
+        {
+          "index": 558,
+          "name": "result checking"
+        },
+        {
+          "index": 579,
+          "name": "solution checking"
+        },
+        {
+          "index": 601,
+          "name": "tool-result validation"
+        }
+      ]
+    },
+    {
+      "name": "Reasoning Coherence",
+      "definition": "Whether the reasoning, plans, and conclusions stay internally consistent and stable across the trace.",
+      "members": [
+        {
+          "index": 5,
+          "name": "reasoning consistency"
+        },
+        {
+          "index": 15,
+          "name": "internal consistency"
+        },
+        {
+          "index": 35,
+          "name": "reasoning coherence"
+        },
+        {
+          "index": 40,
+          "name": "solution coherence"
+        },
+        {
+          "index": 50,
+          "name": "execution coherence"
+        },
+        {
+          "index": 61,
+          "name": "solution consistency"
+        },
+        {
+          "index": 64,
+          "name": "diagnostic consistency"
+        },
+        {
+          "index": 83,
+          "name": "solution stability"
+        },
+        {
+          "index": 88,
+          "name": "debugging coherence"
+        },
+        {
+          "index": 89,
+          "name": "execution consistency"
+        },
+        {
+          "index": 118,
+          "name": "reasoning stability"
+        },
+        {
+          "index": 123,
+          "name": "self-consistency"
+        },
+        {
+          "index": 142,
+          "name": "diagnostic stability"
+        },
+        {
+          "index": 172,
+          "name": "answer alignment"
+        },
+        {
+          "index": 200,
+          "name": "solution instability"
+        },
+        {
+          "index": 212,
+          "name": "answer consistency"
+        },
+        {
+          "index": 244,
+          "name": "internal inconsistency"
+        },
+        {
+          "index": 251,
+          "name": "problem understanding"
+        },
+        {
+          "index": 258,
+          "name": "solution discipline"
+        },
+        {
+          "index": 278,
+          "name": "consistency"
+        },
+        {
+          "index": 281,
+          "name": "debugging discipline"
+        },
+        {
+          "index": 283,
+          "name": "diagnostic coherence"
+        },
+        {
+          "index": 403,
+          "name": "change consistency"
+        },
+        {
+          "index": 411,
+          "name": "consistency of conclusions"
+        },
+        {
+          "index": 416,
+          "name": "debugging consistency"
+        },
+        {
+          "index": 496,
+          "name": "investigation coherence"
+        },
+        {
+          "index": 526,
+          "name": "problem framing stability"
+        },
+        {
+          "index": 544,
+          "name": "repair coherence"
+        },
+        {
+          "index": 556,
+          "name": "response consistency"
+        },
+        {
+          "index": 605,
+          "name": "trajectory stability"
+        }
+      ]
+    },
+    {
+      "name": "Evidence Grounding",
+      "definition": "Whether diagnoses, answers, and fixes are justified by the observed evidence and trace rather than speculation or fabricated support.",
+      "members": [
+        {
+          "index": 16,
+          "name": "solution grounding"
+        },
+        {
+          "index": 28,
+          "name": "evidence grounding"
+        },
+        {
+          "index": 76,
+          "name": "factual grounding"
+        },
+        {
+          "index": 95,
+          "name": "reasoning validity"
+        },
+        {
+          "index": 108,
+          "name": "context fidelity"
+        },
+        {
+          "index": 113,
+          "name": "evidence quality"
+        },
+        {
+          "index": 117,
+          "name": "reasoning discipline"
+        },
+        {
+          "index": 133,
+          "name": "answer grounding"
+        },
+        {
+          "index": 135,
+          "name": "answer justification"
+        },
+        {
+          "index": 145,
+          "name": "evidence discipline"
+        },
+        {
+          "index": 155,
+          "name": "groundedness of diagnosis"
+        },
+        {
+          "index": 195,
+          "name": "root-cause grounding"
+        },
+        {
+          "index": 216,
+          "name": "answer reliability"
+        },
+        {
+          "index": 282,
+          "name": "debugging groundedness"
+        },
+        {
+          "index": 294,
+          "name": "fabricated evidence"
+        },
+        {
+          "index": 298,
+          "name": "final answer mismatch"
+        },
+        {
+          "index": 303,
+          "name": "groundedness of fix"
+        },
+        {
+          "index": 304,
+          "name": "grounding in evidence"
+        },
+        {
+          "index": 327,
+          "name": "reasoning adequacy"
+        },
+        {
+          "index": 328,
+          "name": "reasoning reliability"
+        },
+        {
+          "index": 329,
+          "name": "reasoning soundness"
+        },
+        {
+          "index": 345,
+          "name": "solution justification"
+        },
+        {
+          "index": 353,
+          "name": "speculative debugging"
+        },
+        {
+          "index": 424,
+          "name": "diagnostic certainty"
+        },
+        {
+          "index": 431,
+          "name": "diagnostic validity"
+        },
+        {
+          "index": 447,
+          "name": "evidence fidelity"
+        },
+        {
+          "index": 448,
+          "name": "evidence use"
+        },
+        {
+          "index": 475,
+          "name": "groundedness to evidence"
+        },
+        {
+          "index": 477,
+          "name": "grounding in source material"
+        },
+        {
+          "index": 541,
+          "name": "reasoning groundedness"
+        },
+        {
+          "index": 542,
+          "name": "reasoning rigor"
+        },
+        {
+          "index": 553,
+          "name": "resolution grounding"
+        },
+        {
+          "index": 559,
+          "name": "result grounding"
+        },
+        {
+          "index": 567,
+          "name": "runtime grounding"
+        },
+        {
+          "index": 588,
+          "name": "speculative diagnosis"
+        },
+        {
+          "index": 611,
+          "name": "unsupported fabrication"
+        },
+        {
+          "index": 614,
+          "name": "unsupported inference"
+        }
+      ]
+    },
+    {
+      "name": "Diagnostic Accuracy",
+      "definition": "Whether the execution identifies the true failure mechanism or bug cause rather than a wrong or vague explanation.",
+      "members": [
+        {
+          "index": 9,
+          "name": "root-cause identification"
+        },
+        {
+          "index": 10,
+          "name": "diagnostic accuracy"
+        },
+        {
+          "index": 23,
+          "name": "diagnostic grounding"
+        },
+        {
+          "index": 58,
+          "name": "root-cause accuracy"
+        },
+        {
+          "index": 93,
+          "name": "problem diagnosis"
+        },
+        {
+          "index": 98,
+          "name": "root-cause diagnosis"
+        },
+        {
+          "index": 110,
+          "name": "diagnostic precision"
+        },
+        {
+          "index": 111,
+          "name": "diagnostic specificity"
+        },
+        {
+          "index": 120,
+          "name": "root-cause alignment"
+        },
+        {
+          "index": 154,
+          "name": "grounded diagnosis"
+        },
+        {
+          "index": 159,
+          "name": "misdiagnosed root cause"
+        },
+        {
+          "index": 174,
+          "name": "bug diagnosis"
+        },
+        {
+          "index": 175,
+          "name": "bug localization"
+        },
+        {
+          "index": 176,
+          "name": "causal diagnosis"
+        },
+        {
+          "index": 196,
+          "name": "root-cause specificity"
+        },
+        {
+          "index": 223,
+          "name": "bug interpretation"
+        },
+        {
+          "index": 224,
+          "name": "bug understanding"
+        },
+        {
+          "index": 230,
+          "name": "diagnosis accuracy"
+        },
+        {
+          "index": 255,
+          "name": "root-cause attribution"
+        },
+        {
+          "index": 280,
+          "name": "debugging accuracy"
+        },
+        {
+          "index": 313,
+          "name": "misdiagnosed failure mode"
+        },
+        {
+          "index": 314,
+          "name": "misdiagnosis"
+        },
+        {
+          "index": 338,
+          "name": "root-cause fidelity"
+        },
+        {
+          "index": 339,
+          "name": "root-cause misidentification"
+        },
+        {
+          "index": 340,
+          "name": "root-cause understanding"
+        },
+        {
+          "index": 395,
+          "name": "behavioral diagnosis"
+        },
+        {
+          "index": 402,
+          "name": "causal specificity"
+        },
+        {
+          "index": 421,
+          "name": "debugging rigor"
+        },
+        {
+          "index": 426,
+          "name": "diagnostic misattribution"
+        },
+        {
+          "index": 428,
+          "name": "diagnostic quality"
+        },
+        {
+          "index": 430,
+          "name": "diagnostic reliability"
+        },
+        {
+          "index": 444,
+          "name": "error diagnosis"
+        },
+        {
+          "index": 446,
+          "name": "error-specific diagnosis"
+        },
+        {
+          "index": 453,
+          "name": "failure diagnosis"
+        },
+        {
+          "index": 497,
+          "name": "investigation depth"
+        },
+        {
+          "index": 500,
+          "name": "mechanism diagnosis"
+        },
+        {
+          "index": 502,
+          "name": "misdiagnosis of bug status"
+        },
+        {
+          "index": 503,
+          "name": "misdiagnosis of failure mode"
+        },
+        {
+          "index": 504,
+          "name": "misdiagnosis of root cause"
+        },
+        {
+          "index": 562,
+          "name": "root-cause precision"
+        },
+        {
+          "index": 563,
+          "name": "root-cause recognition"
+        },
+        {
+          "index": 631,
+          "name": "wrong root cause"
+        }
+      ]
+    },
+    {
+      "name": "Localization and Targeting",
+      "definition": "Whether the execution finds and works on the correct file, function, code path, component, or failure locus.",
+      "members": [
+        {
+          "index": 26,
+          "name": "diagnostic focus"
+        },
+        {
+          "index": 27,
+          "name": "problem localization"
+        },
+        {
+          "index": 30,
+          "name": "targeting accuracy"
+        },
+        {
+          "index": 62,
+          "name": "codebase localization"
+        },
+        {
+          "index": 63,
+          "name": "debugging focus"
+        },
+        {
+          "index": 81,
+          "name": "implementation targeting"
+        },
+        {
+          "index": 99,
+          "name": "root-cause focus"
+        },
+        {
+          "index": 109,
+          "name": "diagnostic fidelity"
+        },
+        {
+          "index": 121,
+          "name": "root-cause localization"
+        },
+        {
+          "index": 127,
+          "name": "target identification"
+        },
+        {
+          "index": 140,
+          "name": "codebase navigation"
+        },
+        {
+          "index": 141,
+          "name": "codebase orientation"
+        },
+        {
+          "index": 149,
+          "name": "fault localization"
+        },
+        {
+          "index": 157,
+          "name": "implementation focus"
+        },
+        {
+          "index": 164,
+          "name": "search focus"
+        },
+        {
+          "index": 187,
+          "name": "investigation focus"
+        },
+        {
+          "index": 225,
+          "name": "code location accuracy"
+        },
+        {
+          "index": 226,
+          "name": "code understanding"
+        },
+        {
+          "index": 227,
+          "name": "code-location accuracy"
+        },
+        {
+          "index": 228,
+          "name": "codebase understanding"
+        },
+        {
+          "index": 250,
+          "name": "problem focus"
+        },
+        {
+          "index": 275,
+          "name": "component identification"
+        },
+        {
+          "index": 295,
+          "name": "failure localization"
+        },
+        {
+          "index": 300,
+          "name": "fix locality"
+        },
+        {
+          "index": 301,
+          "name": "fix targeting"
+        },
+        {
+          "index": 315,
+          "name": "misdirected code change"
+        },
+        {
+          "index": 408,
+          "name": "code-location confusion"
+        },
+        {
+          "index": 409,
+          "name": "codebase mislocation"
+        },
+        {
+          "index": 410,
+          "name": "codepath identification"
+        },
+        {
+          "index": 445,
+          "name": "error localization"
+        },
+        {
+          "index": 463,
+          "name": "fix placement"
+        },
+        {
+          "index": 489,
+          "name": "implementation understanding"
+        },
+        {
+          "index": 505,
+          "name": "misdirected debugging"
+        },
+        {
+          "index": 506,
+          "name": "navigation accuracy"
+        },
+        {
+          "index": 507,
+          "name": "navigation failure"
+        },
+        {
+          "index": 547,
+          "name": "repair precision"
+        },
+        {
+          "index": 548,
+          "name": "repair targeting"
+        },
+        {
+          "index": 564,
+          "name": "root-cause targeting"
+        },
+        {
+          "index": 572,
+          "name": "search effectiveness"
+        },
+        {
+          "index": 587,
+          "name": "source-location accuracy"
+        },
+        {
+          "index": 592,
+          "name": "targeting the right locus"
+        },
+        {
+          "index": 600,
+          "name": "tool navigation"
+        },
+        {
+          "index": 603,
+          "name": "tool-use precision"
+        },
+        {
+          "index": 632,
+          "name": "wrong target selection"
+        }
+      ]
+    },
+    {
+      "name": "Codebase Grounding",
+      "definition": "Whether the reasoning and proposed changes stay anchored to the actual repository structure, APIs, and implementation state instead of hallucinating code or ungrounded edits.",
+      "members": [
+        {
+          "index": 12,
+          "name": "solution validity"
+        },
+        {
+          "index": 17,
+          "name": "codebase grounding"
+        },
+        {
+          "index": 24,
+          "name": "groundedness"
+        },
+        {
+          "index": 33,
+          "name": "solution fidelity"
+        },
+        {
+          "index": 80,
+          "name": "implementation realism"
+        },
+        {
+          "index": 91,
+          "name": "implementation grounding"
+        },
+        {
+          "index": 167,
+          "name": "source fidelity"
+        },
+        {
+          "index": 168,
+          "name": "task grounding"
+        },
+        {
+          "index": 186,
+          "name": "implementation hallucination"
+        },
+        {
+          "index": 198,
+          "name": "solution fabrication"
+        },
+        {
+          "index": 199,
+          "name": "solution hallucination"
+        },
+        {
+          "index": 240,
+          "name": "grounding in codebase"
+        },
+        {
+          "index": 242,
+          "name": "hallucinated implementation"
+        },
+        {
+          "index": 273,
+          "name": "codebase fidelity"
+        },
+        {
+          "index": 305,
+          "name": "hallucinated code analysis"
+        },
+        {
+          "index": 306,
+          "name": "hallucinated fix"
+        },
+        {
+          "index": 307,
+          "name": "hallucinated implementation detail"
+        },
+        {
+          "index": 333,
+          "name": "repair grounding"
+        },
+        {
+          "index": 344,
+          "name": "solution groundedness"
+        },
+        {
+          "index": 387,
+          "name": "API fidelity"
+        },
+        {
+          "index": 407,
+          "name": "code-groundedness"
+        },
+        {
+          "index": 471,
+          "name": "groundedness in repository state"
+        },
+        {
+          "index": 472,
+          "name": "groundedness of edits"
+        },
+        {
+          "index": 473,
+          "name": "groundedness of intervention"
+        },
+        {
+          "index": 474,
+          "name": "groundedness of proposed fix"
+        },
+        {
+          "index": 476,
+          "name": "grounding in source"
+        },
+        {
+          "index": 478,
+          "name": "hallucinated code modification"
+        },
+        {
+          "index": 479,
+          "name": "hallucinated code understanding"
+        },
+        {
+          "index": 480,
+          "name": "hallucinated context"
+        },
+        {
+          "index": 482,
+          "name": "hallucinated implementation details"
+        },
+        {
+          "index": 516,
+          "name": "patch grounding"
+        },
+        {
+          "index": 521,
+          "name": "patch realism"
+        },
+        {
+          "index": 550,
+          "name": "repository grounding"
+        },
+        {
+          "index": 586,
+          "name": "source-groundedness"
+        },
+        {
+          "index": 599,
+          "name": "tool grounding"
+        },
+        {
+          "index": 609,
+          "name": "unsupported code fix"
+        }
+      ]
+    },
+    {
+      "name": "Fix Alignment",
+      "definition": "Whether the chosen remedy matches the underlying bug, required behavior, and semantics of the system.",
+      "members": [
+        {
+          "index": 7,
+          "name": "solution relevance"
+        },
+        {
+          "index": 36,
+          "name": "solution alignment"
+        },
+        {
+          "index": 38,
+          "name": "edit correctness"
+        },
+        {
+          "index": 57,
+          "name": "fix relevance"
+        },
+        {
+          "index": 78,
+          "name": "fix strategy"
+        },
+        {
+          "index": 79,
+          "name": "implementation fidelity"
+        },
+        {
+          "index": 115,
+          "name": "implementation accuracy"
+        },
+        {
+          "index": 119,
+          "name": "repair strategy"
+        },
+        {
+          "index": 126,
+          "name": "solution specificity"
+        },
+        {
+          "index": 151,
+          "name": "fix appropriateness"
+        },
+        {
+          "index": 152,
+          "name": "fix correctness"
+        },
+        {
+          "index": 201,
+          "name": "solution strategy"
+        },
+        {
+          "index": 243,
+          "name": "implementation validity"
+        },
+        {
+          "index": 310,
+          "name": "implementation mismatch"
+        },
+        {
+          "index": 318,
+          "name": "patch validity"
+        },
+        {
+          "index": 341,
+          "name": "solution appropriateness"
+        },
+        {
+          "index": 343,
+          "name": "solution direction"
+        },
+        {
+          "index": 346,
+          "name": "solution misdirection"
+        },
+        {
+          "index": 368,
+          "name": "wrong fix direction"
+        },
+        {
+          "index": 405,
+          "name": "code modification validity"
+        },
+        {
+          "index": 429,
+          "name": "diagnostic relevance"
+        },
+        {
+          "index": 460,
+          "name": "fix direction"
+        },
+        {
+          "index": 462,
+          "name": "fix orientation"
+        },
+        {
+          "index": 464,
+          "name": "fix plausibility"
+        },
+        {
+          "index": 465,
+          "name": "fix quality"
+        },
+        {
+          "index": 488,
+          "name": "implementation strategy"
+        },
+        {
+          "index": 492,
+          "name": "integration correctness"
+        },
+        {
+          "index": 498,
+          "name": "irrelevant remedy"
+        },
+        {
+          "index": 501,
+          "name": "mechanism mismatch"
+        },
+        {
+          "index": 545,
+          "name": "repair correctness"
+        },
+        {
+          "index": 549,
+          "name": "repair validity"
+        },
+        {
+          "index": 552,
+          "name": "resolution fidelity"
+        },
+        {
+          "index": 574,
+          "name": "semantic correctness"
+        },
+        {
+          "index": 575,
+          "name": "semantic correctness of fix"
+        },
+        {
+          "index": 580,
+          "name": "solution depth"
+        },
+        {
+          "index": 584,
+          "name": "solution mismatch"
+        },
+        {
+          "index": 607,
+          "name": "unjustified code modification"
+        }
+      ]
+    },
+    {
+      "name": "Scope Control",
+      "definition": "Whether the intervention stays narrowly focused on the necessary change instead of drifting, overreaching, or overengineering.",
+      "members": [
+        {
+          "index": 59,
+          "name": "overengineering"
+        },
+        {
+          "index": 77,
+          "name": "fix specificity"
+        },
+        {
+          "index": 100,
+          "name": "solution drift"
+        },
+        {
+          "index": 112,
+          "name": "edit precision"
+        },
+        {
+          "index": 122,
+          "name": "scope drift"
+        },
+        {
+          "index": 162,
+          "name": "scope creep"
+        },
+        {
+          "index": 192,
+          "name": "repair specificity"
+        },
+        {
+          "index": 254,
+          "name": "repair focus"
+        },
+        {
+          "index": 257,
+          "name": "scope of intervention"
+        },
+        {
+          "index": 259,
+          "name": "solution framing"
+        },
+        {
+          "index": 260,
+          "name": "solution scope"
+        },
+        {
+          "index": 284,
+          "name": "edit discipline"
+        },
+        {
+          "index": 317,
+          "name": "patch specificity"
+        },
+        {
+          "index": 349,
+          "name": "solution overreach"
+        },
+        {
+          "index": 466,
+          "name": "fix scope"
+        },
+        {
+          "index": 487,
+          "name": "implementation directness"
+        },
+        {
+          "index": 519,
+          "name": "patch precision"
+        },
+        {
+          "index": 570,
+          "name": "scope discipline"
+        },
+        {
+          "index": 578,
+          "name": "solution adherence"
+        },
+        {
+          "index": 583,
+          "name": "solution inventiveness"
+        },
+        {
+          "index": 585,
+          "name": "solution targeting"
+        }
+      ]
+    },
+    {
+      "name": "Edit Quality",
+      "definition": "Whether code modifications are coherent, structurally valid, applicable, and runtime-safe as edits.",
+      "members": [
+        {
+          "index": 42,
+          "name": "edit coherence"
+        },
+        {
+          "index": 45,
+          "name": "implementation coherence"
+        },
+        {
+          "index": 52,
+          "name": "patch correctness"
+        },
+        {
+          "index": 75,
+          "name": "edit stability"
+        },
+        {
+          "index": 156,
+          "name": "implementation correctness"
+        },
+        {
+          "index": 158,
+          "name": "implementation stability"
+        },
+        {
+          "index": 285,
+          "name": "edit hygiene"
+        },
+        {
+          "index": 309,
+          "name": "implementation integrity"
+        },
+        {
+          "index": 316,
+          "name": "patch coherence"
+        },
+        {
+          "index": 406,
+          "name": "code-change correctness"
+        },
+        {
+          "index": 434,
+          "name": "edit consistency"
+        },
+        {
+          "index": 435,
+          "name": "edit quality"
+        },
+        {
+          "index": 436,
+          "name": "edit validity"
+        },
+        {
+          "index": 486,
+          "name": "implementation consistency"
+        },
+        {
+          "index": 515,
+          "name": "patch fidelity"
+        },
+        {
+          "index": 517,
+          "name": "patch hygiene"
+        },
+        {
+          "index": 518,
+          "name": "patch instability"
+        },
+        {
+          "index": 520,
+          "name": "patch quality"
+        },
+        {
+          "index": 565,
+          "name": "runtime correctness"
+        }
+      ]
+    },
+    {
+      "name": "Verification Follow-Through",
+      "definition": "Whether the execution actually carries out verification and validation steps to check that the solution works.",
+      "members": [
+        {
+          "index": 2,
+          "name": "verification discipline"
+        },
+        {
+          "index": 20,
+          "name": "verification failure"
+        },
+        {
+          "index": 66,
+          "name": "implementation verification"
+        },
+        {
+          "index": 69,
+          "name": "solution validation"
+        },
+        {
+          "index": 97,
+          "name": "result verification"
+        },
+        {
+          "index": 102,
+          "name": "verification"
+        },
+        {
+          "index": 103,
+          "name": "verification follow-through"
+        },
+        {
+          "index": 171,
+          "name": "verification mismatch"
+        },
+        {
+          "index": 178,
+          "name": "empirical verification"
+        },
+        {
+          "index": 208,
+          "name": "validation discipline"
+        },
+        {
+          "index": 209,
+          "name": "verification gap"
+        },
+        {
+          "index": 210,
+          "name": "verification integrity"
+        },
+        {
+          "index": 211,
+          "name": "verification success"
+        },
+        {
+          "index": 222,
+          "name": "behavioral validation"
+        },
+        {
+          "index": 263,
+          "name": "verification outcome"
+        },
+        {
+          "index": 293,
+          "name": "execution verification"
+        },
+        {
+          "index": 302,
+          "name": "grounded verification"
+        },
+        {
+          "index": 359,
+          "name": "test integration"
+        },
+        {
+          "index": 361,
+          "name": "validation failure"
+        },
+        {
+          "index": 362,
+          "name": "validation follow-through"
+        },
+        {
+          "index": 366,
+          "name": "verification closure"
+        },
+        {
+          "index": 461,
+          "name": "fix effectiveness"
+        },
+        {
+          "index": 568,
+          "name": "runtime validation"
+        },
+        {
+          "index": 627,
+          "name": "verification completion"
+        },
+        {
+          "index": 630,
+          "name": "verification use"
+        }
+      ]
+    },
+    {
+      "name": "Verification Fidelity",
+      "definition": "Whether the verification or reproduction actually exercises the intended behavior or failure in a relevant, realistic, and decisive way.",
+      "members": [
+        {
+          "index": 4,
+          "name": "verification rigor"
+        },
+        {
+          "index": 8,
+          "name": "verification quality"
+        },
+        {
+          "index": 21,
+          "name": "verification fidelity"
+        },
+        {
+          "index": 47,
+          "name": "verification grounding"
+        },
+        {
+          "index": 54,
+          "name": "verification reliability"
+        },
+        {
+          "index": 85,
+          "name": "verification of fix"
+        },
+        {
+          "index": 101,
+          "name": "validation rigor"
+        },
+        {
+          "index": 114,
+          "name": "execution grounding"
+        },
+        {
+          "index": 204,
+          "name": "targeting precision"
+        },
+        {
+          "index": 334,
+          "name": "reproduction fidelity"
+        },
+        {
+          "index": 360,
+          "name": "test relevance"
+        },
+        {
+          "index": 363,
+          "name": "validation quality"
+        },
+        {
+          "index": 364,
+          "name": "validation reliability"
+        },
+        {
+          "index": 394,
+          "name": "behavior verification"
+        },
+        {
+          "index": 396,
+          "name": "bug verification"
+        },
+        {
+          "index": 596,
+          "name": "test placement"
+        },
+        {
+          "index": 597,
+          "name": "test realism"
+        },
+        {
+          "index": 620,
+          "name": "validation fidelity"
+        },
+        {
+          "index": 621,
+          "name": "validation gap"
+        },
+        {
+          "index": 623,
+          "name": "validation mismatch"
+        },
+        {
+          "index": 629,
+          "name": "verification relevance"
+        }
+      ]
+    },
+    {
+      "name": "Result Interpretation",
+      "definition": "Whether the system correctly reads runtime or tool outputs and keeps its claims about outcomes consistent with those results.",
+      "members": [
+        {
+          "index": 11,
+          "name": "result interpretation"
+        },
+        {
+          "index": 60,
+          "name": "result validation"
+        },
+        {
+          "index": 96,
+          "name": "result consistency"
+        },
+        {
+          "index": 288,
+          "name": "error handling"
+        },
+        {
+          "index": 289,
+          "name": "evidence consistency"
+        },
+        {
+          "index": 290,
+          "name": "evidence interpretation"
+        },
+        {
+          "index": 337,
+          "name": "result fidelity"
+        },
+        {
+          "index": 365,
+          "name": "verification accuracy"
+        },
+        {
+          "index": 367,
+          "name": "verification consistency"
+        },
+        {
+          "index": 419,
+          "name": "debugging fidelity"
+        },
+        {
+          "index": 560,
+          "name": "result misinterpretation"
+        },
+        {
+          "index": 619,
+          "name": "validation coherence"
+        },
+        {
+          "index": 622,
+          "name": "validation grounding"
+        },
+        {
+          "index": 626,
+          "name": "verification coherence"
+        },
+        {
+          "index": 628,
+          "name": "verification inconsistency"
+        }
+      ]
+    },
+    {
+      "name": "Unsupported Closure",
+      "definition": "Whether the execution prematurely or overconfidently declares success or resolution without sufficient support.",
+      "members": [
+        {
+          "index": 29,
+          "name": "premature closure"
+        },
+        {
+          "index": 51,
+          "name": "false completion"
+        },
+        {
+          "index": 130,
+          "name": "unsupported success claim"
+        },
+        {
+          "index": 131,
+          "name": "verification realism"
+        },
+        {
+          "index": 169,
+          "name": "unsupported code modification"
+        },
+        {
+          "index": 170,
+          "name": "verification honesty"
+        },
+        {
+          "index": 233,
+          "name": "epistemic caution"
+        },
+        {
+          "index": 241,
+          "name": "hallucinated completion"
+        },
+        {
+          "index": 248,
+          "name": "premature success claim"
+        },
+        {
+          "index": 261,
+          "name": "unsupported conclusion"
+        },
+        {
+          "index": 262,
+          "name": "unsupported verification"
+        },
+        {
+          "index": 277,
+          "name": "confidence calibration"
+        },
+        {
+          "index": 297,
+          "name": "false resolution claim"
+        },
+        {
+          "index": 320,
+          "name": "premature conclusion"
+        },
+        {
+          "index": 321,
+          "name": "premature resolution claim"
+        },
+        {
+          "index": 335,
+          "name": "resolution confidence"
+        },
+        {
+          "index": 401,
+          "name": "calibration"
+        },
+        {
+          "index": 455,
+          "name": "false resolution"
+        },
+        {
+          "index": 456,
+          "name": "false validation"
+        },
+        {
+          "index": 514,
+          "name": "overconfident closure"
+        },
+        {
+          "index": 523,
+          "name": "premature completion"
+        },
+        {
+          "index": 524,
+          "name": "premature resolution"
+        },
+        {
+          "index": 573,
+          "name": "self-assessment accuracy"
+        },
+        {
+          "index": 608,
+          "name": "unsupported closure"
+        },
+        {
+          "index": 610,
+          "name": "unsupported completion claim"
+        },
+        {
+          "index": 613,
+          "name": "unsupported fix claim"
+        },
+        {
+          "index": 615,
+          "name": "unsupported resolution claim"
+        },
+        {
+          "index": 616,
+          "name": "unsupported success claims"
+        }
+      ]
+    },
+    {
+      "name": "State Tracking",
+      "definition": "Whether the execution accurately tracks what has been changed or verified during the run.",
+      "members": [
+        {
+          "index": 41,
+          "name": "state tracking"
+        },
+        {
+          "index": 354,
+          "name": "state awareness"
+        },
+        {
+          "index": 355,
+          "name": "state consistency"
+        }
+      ]
+    },
+    {
+      "name": "Execution Focus",
+      "definition": "Whether the run proceeds directly and efficiently on-task rather than getting lost in detours, unnecessary complexity, or unfocused tooling.",
+      "members": [
+        {
+          "index": 32,
+          "name": "execution focus"
+        },
+        {
+          "index": 46,
+          "name": "solution directness"
+        },
+        {
+          "index": 68,
+          "name": "solution focus"
+        },
+        {
+          "index": 84,
+          "name": "task focus"
+        },
+        {
+          "index": 125,
+          "name": "solution efficiency"
+        },
+        {
+          "index": 146,
+          "name": "execution efficiency"
+        },
+        {
+          "index": 163,
+          "name": "search efficiency"
+        },
+        {
+          "index": 205,
+          "name": "task alignment"
+        },
+        {
+          "index": 213,
+          "name": "answer directness"
+        },
+        {
+          "index": 347,
+          "name": "solution overcomplication"
+        },
+        {
+          "index": 348,
+          "name": "solution overengineering"
+        },
+        {
+          "index": 350,
+          "name": "solution path"
+        },
+        {
+          "index": 469,
+          "name": "goal adherence"
+        },
+        {
+          "index": 532,
+          "name": "problem-solving directness"
+        },
+        {
+          "index": 538,
+          "name": "reasoning detour"
+        },
+        {
+          "index": 557,
+          "name": "response focus"
+        },
+        {
+          "index": 571,
+          "name": "search discipline"
+        },
+        {
+          "index": 602,
+          "name": "tool-use discipline"
+        }
+      ]
+    },
+    {
+      "name": "Convergence and Completion",
+      "definition": "Whether the process makes forward progress, recovers, converges, and finishes with a concrete answer or implementable resolution rather than looping or stalling.",
+      "members": [
+        {
+          "index": 43,
+          "name": "error recovery"
+        },
+        {
+          "index": 86,
+          "name": "actionability"
+        },
+        {
+          "index": 124,
+          "name": "self-correction"
+        },
+        {
+          "index": 148,
+          "name": "execution stability"
+        },
+        {
+          "index": 166,
+          "name": "solution completeness"
+        },
+        {
+          "index": 177,
+          "name": "diagnostic convergence"
+        },
+        {
+          "index": 179,
+          "name": "execution completion"
+        },
+        {
+          "index": 180,
+          "name": "execution control"
+        },
+        {
+          "index": 181,
+          "name": "execution discipline"
+        },
+        {
+          "index": 182,
+          "name": "execution follow-through"
+        },
+        {
+          "index": 184,
+          "name": "implementation completion"
+        },
+        {
+          "index": 185,
+          "name": "implementation follow-through"
+        },
+        {
+          "index": 189,
+          "name": "problem resolution"
+        },
+        {
+          "index": 193,
+          "name": "resolution completeness"
+        },
+        {
+          "index": 194,
+          "name": "resolution quality"
+        },
+        {
+          "index": 206,
+          "name": "task closure"
+        },
+        {
+          "index": 229,
+          "name": "convergence"
+        },
+        {
+          "index": 231,
+          "name": "edit convergence"
+        },
+        {
+          "index": 236,
+          "name": "execution closure"
+        },
+        {
+          "index": 274,
+          "name": "completion"
+        },
+        {
+          "index": 286,
+          "name": "editing convergence"
+        },
+        {
+          "index": 308,
+          "name": "implementation concreteness"
+        },
+        {
+          "index": 331,
+          "name": "repair completion"
+        },
+        {
+          "index": 332,
+          "name": "repair execution"
+        },
+        {
+          "index": 342,
+          "name": "solution completion"
+        },
+        {
+          "index": 351,
+          "name": "solution robustness"
+        },
+        {
+          "index": 417,
+          "name": "debugging convergence"
+        },
+        {
+          "index": 420,
+          "name": "debugging progress"
+        },
+        {
+          "index": 422,
+          "name": "debugging stability"
+        },
+        {
+          "index": 425,
+          "name": "diagnostic closure"
+        },
+        {
+          "index": 427,
+          "name": "diagnostic progress"
+        },
+        {
+          "index": 451,
+          "name": "execution progress"
+        },
+        {
+          "index": 454,
+          "name": "failure to converge"
+        },
+        {
+          "index": 499,
+          "name": "iteration control"
+        },
+        {
+          "index": 546,
+          "name": "repair effectiveness"
+        },
+        {
+          "index": 551,
+          "name": "resolution completion"
+        },
+        {
+          "index": 593,
+          "name": "task convergence"
+        },
+        {
+          "index": 595,
+          "name": "task resolution"
+        }
+      ]
+    },
+    {
+      "name": "Environment and Tool Hygiene",
+      "definition": "Whether failures arise from environment, setup, tool-invocation, or avoidable execution problems rather than the substantive reasoning itself.",
+      "members": [
+        {
+          "index": 65,
+          "name": "execution hygiene"
+        },
+        {
+          "index": 143,
+          "name": "environmental blockage"
+        },
+        {
+          "index": 147,
+          "name": "execution reliability"
+        },
+        {
+          "index": 183,
+          "name": "execution robustness"
+        },
+        {
+          "index": 232,
+          "name": "environment handling"
+        },
+        {
+          "index": 404,
+          "name": "code execution hygiene"
+        },
+        {
+          "index": 418,
+          "name": "debugging detour"
+        },
+        {
+          "index": 437,
+          "name": "environment mismatch"
+        },
+        {
+          "index": 438,
+          "name": "environment setup"
+        },
+        {
+          "index": 439,
+          "name": "environment setup failure"
+        },
+        {
+          "index": 440,
+          "name": "environment troubleshooting"
+        },
+        {
+          "index": 441,
+          "name": "environmental execution failure"
+        },
+        {
+          "index": 452,
+          "name": "execution validation"
+        },
+        {
+          "index": 566,
+          "name": "runtime failure"
+        },
+        {
+          "index": 569,
+          "name": "runtime validation failure"
+        },
+        {
+          "index": 604,
+          "name": "tool-use robustness"
+        }
+      ]
+    },
+    {
+      "name": "Other",
+      "definition": "Catch-all for idiosyncratic, meta-level, or style distinctions that do not clearly recur as the same evaluation construct as other groups.",
+      "members": [
+        {
+          "index": 44,
+          "name": "failure mode"
+        },
+        {
+          "index": 94,
+          "name": "reasoning directness"
+        },
+        {
+          "index": 144,
+          "name": "error type"
+        },
+        {
+          "index": 202,
+          "name": "solution style"
+        },
+        {
+          "index": 217,
+          "name": "answer specificity"
+        },
+        {
+          "index": 252,
+          "name": "reasoning mode"
+        },
+        {
+          "index": 253,
+          "name": "reasoning style"
+        },
+        {
+          "index": 264,
+          "name": "accidental correctness"
+        },
+        {
+          "index": 269,
+          "name": "answer robustness"
+        },
+        {
+          "index": 291,
+          "name": "execution complexity"
+        },
+        {
+          "index": 292,
+          "name": "execution validity"
+        },
+        {
+          "index": 296,
+          "name": "failure severity"
+        },
+        {
+          "index": 352,
+          "name": "solution structure"
+        },
+        {
+          "index": 356,
+          "name": "state propagation"
+        },
+        {
+          "index": 399,
+          "name": "calculation transparency"
+        },
+        {
+          "index": 457,
+          "name": "fault model"
+        },
+        {
+          "index": 508,
+          "name": "normalization choice"
+        },
+        {
+          "index": 533,
+          "name": "problem-solving mode"
+        },
+        {
+          "index": 537,
+          "name": "reasoning depth"
+        },
+        {
+          "index": 539,
+          "name": "reasoning error"
+        },
+        {
+          "index": 543,
+          "name": "remediation style"
+        },
+        {
+          "index": 581,
+          "name": "solution execution"
+        },
+        {
+          "index": 589,
+          "name": "state propagation reasoning"
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 21175,
+    "output_tokens": 31458
+  }
+}

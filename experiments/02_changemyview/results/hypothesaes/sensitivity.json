@@ -1,0 +1,140 @@
+{
+  "runs": {
+    "M32_K4_seed0": {
+      "acc": 0.53625,
+      "ci": [
+        0.50125,
+        0.57
+      ],
+      "n_correct": 429,
+      "nnz": 23,
+      "n_selected": 29,
+      "alive_train": 32,
+      "neurons": 32
+    },
+    "M64_K4_seed0": {
+      "acc": 0.53625,
+      "ci": [
+        0.50125,
+        0.57
+      ],
+      "n_correct": 429,
+      "nnz": 29,
+      "n_selected": 29,
+      "alive_train": 64,
+      "neurons": 64
+    },
+    "M128_K8_seed0": {
+      "acc": 0.5325,
+      "ci": [
+        0.4975,
+        0.5675
+      ],
+      "n_correct": 426,
+      "nnz": 29,
+      "n_selected": 29,
+      "alive_train": 128,
+      "neurons": 128
+    },
+    "multi_M64K4+M32K4_seed0": {
+      "acc": 0.525,
+      "ci": [
+        0.49125,
+        0.56
+      ],
+      "n_correct": 420,
+      "nnz": 28,
+      "n_selected": 29,
+      "alive_train": 96,
+      "neurons": 96
+    },
+    "M64_K4_seed1": {
+      "acc": 0.53625,
+      "ci": [
+        0.50375,
+        0.57
+      ],
+      "n_correct": 429,
+      "nnz": 29,
+      "n_selected": 29,
+      "alive_train": 64,
+      "neurons": 64
+    },
+    "M64_K4_seed2": {
+      "acc": 0.57125,
+      "ci": [
+        0.53621875,
+        0.60625
+      ],
+      "n_correct": 457,
+      "nnz": 29,
+      "n_selected": 29,
+      "alive_train": 64,
+      "neurons": 64
+    },
+    "M64_K4_seed3": {
+      "acc": 0.54,
+      "ci": [
+        0.50496875,
+        0.575
+      ],
+      "n_correct": 432,
+      "nnz": 29,
+      "n_selected": 29,
+      "alive_train": 64,
+      "neurons": 64
+    },
+    "M64_K4_seed4": {
+      "acc": 0.53375,
+      "ci": [
+        0.5,
+        0.5675
+      ],
+      "n_correct": 427,
+      "nnz": 29,
+      "n_selected": 29,
+      "alive_train": 64,
+      "neurons": 64
+    }
+  },
+  "summary": {
+    "configs": {
+      "mean": 0.5325,
+      "min": 0.525,
+      "max": 0.53625
+    },
+    "primary_seeds": {
+      "mean": 0.5435,
+      "min": 0.53375,
+      "max": 0.57125
+    }
+  },
+  "families": {
+    "configs": [
+      "M32_K4_seed0",
+      "M64_K4_seed0",
+      "M128_K8_seed0",
+      "multi_M64K4+M32K4_seed0"
+    ],
+    "primary_seeds": [
+      "M64_K4_seed0",
+      "M64_K4_seed1",
+      "M64_K4_seed2",
+      "M64_K4_seed3",
+      "M64_K4_seed4"
+    ]
+  },
+  "note": "H-act only (reference arm); primary configuration (64, 4), seed 0, unchanged",
+  "provenance": {
+    "library": "hypothesaes",
+    "version": "2.0.1",
+    "source": "PyPI wheel hypothesaes==2.0.1 (upstream commit 706d897, v2.0.1)",
+    "torch": "2.12.0+cpu",
+    "interpreter": "gpt-5.4-2026-03-05",
+    "interpreter_reasoning_effort": "high",
+    "annotator": "gpt-5.4-mini-2026-03-17",
+    "annotator_reasoning_effort": "none",
+    "embedding_model": "text-embedding-3-large",
+    "temperature": null
+  }
+}

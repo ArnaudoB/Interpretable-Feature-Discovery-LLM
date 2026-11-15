@@ -1,0 +1,66 @@
+{
+  "n_features": 15,
+  "source": "D with kappa<=10.0 and rho>0.75",
+  "criteria": [
+    {
+      "name": "Overall evaluative tone",
+      "definition": "The extent to which the review is enthusiastic versus skeptical and one-sided versus balanced in its praise and criticism."
+    },
+    {
+      "name": "Review structure",
+      "definition": "The extent to which the review is explicitly organized into sections, pros/cons, bullets, or point-by-point signposted comments."
+    },
+    {
+      "name": "Actionable revision guidance",
+      "definition": "The extent to which the review turns its assessment into concrete, improvement-oriented suggestions or requests that authors could act on."
+    },
+    {
+      "name": "Specificity and argumentative depth",
+      "definition": "The extent to which the review gives concrete, evidence-backed, elaborated reasoning rather than generic or undeveloped remarks."
+    },
+    {
+      "name": "Writing clarity and exposition",
+      "definition": "The extent to which the review comments on the manuscript's readability, explanatory clarity, and high-level organization."
+    },
+    {
+      "name": "Novelty and originality",
+      "definition": "The extent to which the review evaluates the contribution as genuinely new versus incremental or overlapping with prior work."
+    },
+    {
+      "name": "Related-work positioning",
+      "definition": "The extent to which the review situates the paper against prior literature and presses on missing citations, comparisons, or distinctions."
+    },
+    {
+      "name": "Theoretical rigor",
+      "definition": "The extent to which the review engages with formal assumptions, proofs, derivations, and mathematical correctness or scope."
+    },
+    {
+      "name": "Mechanistic explanation and design justification",
+      "definition": "The extent to which the review probes whether the method's assumptions and design choices are principled and whether there is a convincing explanation of why the method or results should work."
+    },
+    {
+      "name": "Technical detail and reproducibility",
+      "definition": "The extent to which the review probes low-level methodological or implementation detail needed to understand, verify, or reproduce the work."
+    },
+    {
+      "name": "Empirical evaluation adequacy",
+      "definition": "The extent to which the review judges whether the experiments as a whole are sufficiently strong, rigorous, and convincing to support the paper."
+    },
+    {
+      "name": "Baseline and benchmark comparisons",
+      "definition": "The extent to which the review centers on the strength, fairness, completeness, or appropriateness of comparisons to baselines and competing methods."
+    },
+    {
+      "name": "Ablation and causal attribution",
+      "definition": "The extent to which the review requests controlled follow-up experiments, ablations, or analyses to isolate which components or mechanisms drive the reported gains."
+    },
+    {
+      "name": "Robustness, generalization, and scope",
+      "definition": "The extent to which the review emphasizes stability across runs or settings and the boundaries of where the paper's claims or results apply."
+    },
+    {
+      "name": "Claim calibration",
+      "definition": "The extent to which the review checks that the paper's claims are precise, appropriately qualified, and proportionate to the evidence."
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "provenance": {
+    "library": "text_lloom",
+    "version": "0.8.2.1",
+    "source": "PyPI text_lloom==0.8.2.1 (GitHub HEAD 8252533, 2025-06-04)",
+    "openai_sdk": "1.109.1",
+    "distill_model": "gpt-5.4-mini-2026-03-17",
+    "score_model": "gpt-5.4-mini-2026-03-17",
+    "synth_model": "gpt-5.4-2026-03-05",
+    "cluster_model": "text-embedding-3-large",
+    "reasoning_effort": {
+      "gpt-5.4-mini-2026-03-17": "none",
+      "gpt-5.4-2026-03-05": "high"
+    },
+    "temperature_dropped": {
+      "gpt-5.4-2026-03-05": "Error code: 400 - Unsupported value: 'temperature' does not support 0 with this model. Only the default (1) value is supported."
+    }
+  },
+  "seed_term": "how the review is written and how it evaluates the paper (not the paper's topic)",
+  "random_seed": 0,
+  "params": {
+    "filter_n_quotes": 14,
+    "summ_n_bullets": 10,
+    "synth_n_concepts": 6
+  },
+  "gen_error": null,
+  "n_synth_completed": 2,
+  "selection": {
+    "n_generated": 9,
+    "max_concepts": 30,
+    "n_selected": 9,
+    "random_fallback_fired": false,
+    "note": "<= K concepts: all kept, no select_auto"
+  },
+  "n_kept": 9,
+  "concepts": [
+    {
+      "id": "785e67b3-618c-45d7-8525-cf697533ba5a",
+      "name": "Constructive Revision Guidance",
+      "inclusion_prompt": "Given a review text, determine whether the reviewer offers actionable suggestions for improving the paper, such as specific revision steps or requests for added ablations, controls, baselines, or analyses.",
+      "example_ids": [
+        "rv0280",
+        "rv0601"
+      ],
+      "selected": true
+    },
+    {
+      "id": "0a634537-73ad-414f-96ff-ba6a26b1770e",
+      "name": "Evidence Calibration",
+      "inclusion_prompt": "Given a review, determine whether it evaluates the paper by demanding stronger empirical validation or by arguing that the claims should be narrowed to match the available evidence.",
+      "example_ids": [
+        "rv2939",
+        "rv0924"
+      ],
+      "selected": true
+    },
+    {
+      "id": "f430592d-b520-4ad5-bcae-9d2e7e1f86ae",
+      "name": "Novelty Positioning",
+      "inclusion_prompt": "Given a review, determine whether it judges the paper mainly by questioning its originality, incremental contribution, or distinction from prior work or venue expectations.",
+      "example_ids": [
+        "rv2814"
+      ],
+      "selected": true
+    },
+    {
+      "id": "209eca29-f37f-4a39-8117-e5b886f65fa1",
+      "name": "Clarity and Foundations",
+      "inclusion_prompt": "Given a review, determine whether a major part of its evaluation focuses on presentation clarity, organization, notation and definitions, or on scrutiny of theoretical assumptions, proofs, and derivations.",
+      "example_ids": [
+        "rv1564",
+        "rv2715"
+      ],
+      "selected": true
+    },
+    {
+      "id": "49da1d13-4eb5-478f-a05b-ca8b1657ba44",
+      "name": "Hedged Evaluation Language",
+      "inclusion_prompt": "Given a review text, determine whether the reviewer uses cautious, hedged, or qualified language to soften evaluative claims and signal uncertainty.",
+      "example_ids": [
+        "rv1810"
+      ],
+      "selected": true
+    },
+    {
+      "id": "d64ae470-edcf-4e6b-95b5-f48aaceeebc5",
+      "name": "Recommendation Framing",
+      "inclusion_prompt": "Given a review text, determine whether the review presents a concise overall recommendation either near the beginning or in a nuanced closing that frames the critique or summarizes unresolved concerns.",
+      "example_ids": [
+        "rv0365",
+        "rv1629"
+      ],
+      "selected": true
+    },
+    {
+      "id": "f0292355-91e9-4c26-9381-c6aa56e94ce7",
+      "name": "Grounded Justification",
+      "inclusion_prompt": "Given a review text, determine whether the reviewer backs evaluations with concrete references, results, examples, or explicit reasoning rather than unsupported assertions.",
+      "example_ids": [
+        "rv1799",
+        "rv1682"
+      ],
+      "selected": true
+    },
+    {
+      "id": "93a06f5b-48e7-4590-b8ea-328a04fa9abe",
+      "name": "Stance Progression",
+      "inclusion_prompt": "Given a review text, determine whether the reviewer clearly signals an overall stance through a balanced move from praise to substantive criticism or through an explicitly critical tone.",
+      "example_ids": [
+        "rv0477",
+        "rv0833",
+        "rv1507"
+      ],
+      "selected": true
+    },
+    {
+      "id": "c3c588ae-6bb2-4873-bd1d-07861040478a",
+      "name": "Evaluation Structure",
+      "inclusion_prompt": "Given a review text, determine whether it follows an explicit evaluative structure, such as a summary, separated strengths and weaknesses, numbered concerns, or a clearly signposted overall verdict.",
+      "example_ids": [
+        "rv1064",
+        "rv0159",
+        "rv0646"
+      ],
+      "selected": true
+    }
+  ],
+  "retries": 0,
+  "failures": 0,
+  "cost": {
+    "step": "L_gen",
+    "usd_real": 0.6337324649999995,
+    "usd_paper": 0.34342079500000006,
+    "cap_usd": 4.5,
+    "estimate_usd": 3.0,
+    "blocked_calls": 0,
+    "by_model": [
+      {
+        "model": "gpt-5.4-mini-2026-03-17",
+        "transport": "batch",
+        "requests": 599,
+        "input_tokens": 325923,
+        "cached_tokens": 0,
+        "output_tokens": 135162,
+        "reasoning_tokens": 0,
+        "usd_real": 0.4263356249999995,
+        "usd_paper": 0.17590237500000006
+      },
+      {
+        "model": "text-embedding-3-large",
+        "transport": "sync",
+        "requests": 3,
+        "input_tokens": 19168,
+        "cached_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "usd_real": 0.00249184,
+        "usd_paper": 0.00124592
+      },
+      {
+        "model": "gpt-5.4-2026-03-05",
+        "transport": "batch",
+        "requests": 10,
+        "input_tokens": 71206,
+        "cached_tokens": 0,
+        "output_tokens": 15453,
+        "reasoning_tokens": 12782,
+        "usd_real": 0.20490499999999998,
+        "usd_paper": 0.1662725
+      }
+    ]
+  }
+}

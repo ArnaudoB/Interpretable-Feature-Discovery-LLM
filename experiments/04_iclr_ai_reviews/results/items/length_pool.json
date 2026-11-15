@@ -1,0 +1,32 @@
+{
+  "2020": {
+    "n": 7625,
+    "median": 351.0,
+    "p10": 173.0,
+    "p90": 726.0,
+    "n_clean": 6517,
+    "median_clean": 333.0,
+    "review_month": "October",
+    "review_month_year": 2019
+  },
+  "2021": {
+    "n": 11444,
+    "median": 411.0,
+    "p10": 219.0,
+    "p90": 808.0,
+    "n_clean": 8815,
+    "median_clean": 378.0,
+    "review_month": "October",
+    "review_month_year": 2020
+  },
+  "2022": {
+    "n": 13121,
+    "median": 440.0,
+    "p10": 236.0,
+    "p90": 854.0,
+    "n_clean": 11340,
+    "median_clean": 421.0,
+    "review_month": "October",
+    "review_month_year": 2021
+  }
+}

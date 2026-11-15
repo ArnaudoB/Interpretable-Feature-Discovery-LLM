@@ -1,0 +1,13 @@
+{
+  "n_reviews": 150,
+  "n_features": 30,
+  "median_agreement": 0.8062158255668639,
+  "median_gpt_test_retest": 0.7924573591954102,
+  "agreement_over_ceiling": 1.0173617750050588,
+  "flagged": [
+    "Overall evaluative tone",
+    "Verdict explicitness and hedging",
+    "Review focus"
+  ],
+  "stop": false
+}

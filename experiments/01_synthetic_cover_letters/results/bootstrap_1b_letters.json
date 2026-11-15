@@ -1,5 +1,6 @@
 {
   "B": 50,
+  "arm": "1b",
   "frozen_rubric": true,
   "reps_averaged": 20,
   "resampling_unit": "letter (shared with Ours 08d and 1a -> paired)",

@@ -1,0 +1,194 @@
+{
+  "interpretations": {
+    "27": [
+      "Explicitly distinguishes two closely related but non-equivalent categories or abilities, often with wording like 'X is not the same as Y' or 'can do A but not B.'",
+      "Uses a specific anecdote or hypothetical counterexample to show that two closely related traits/categories should not be treated as the same",
+      "Uses a concrete everyday anecdote or simple hypothetical\u2014often about the commenter or someone close to them\u2014as the main support for the argument"
+    ],
+    "41": [
+      "Discusses consumer commerce, with explicit references to companies/stores and market terms such as buying, full price, ads, labels, customers/consumers, revenue/profit, or product packaging.",
+      "Discusses companies or stores in a consumer/economic context, such as buying products, prices, advertising, revenue, labeling, or customer tracking.",
+      "Discusses consumer-market business details: shopping/buying products or a company\u2019s customer-facing practices such as pricing, advertising, labeling, revenue/profit, or tracking purchases."
+    ],
+    "43": [
+      "Focuses on children/minors and parenting or child-welfare issues (such as custody, naming, vaccination, schooling, foster care, or child support).",
+      "Uses child/parent-family vocabulary\u2014e.g., child/children/kid, parent/mom/dad, custody, adoption, or foster care.",
+      "Discussion of parenting/child-rearing: the reply centers on how children should be raised or supported by parents or the state (e.g., custody, adoption, foster care, child support, vaccination, or a child\u2019s surname)."
+    ],
+    "26": [
+      "The reply explicitly debates the status or value of academic fields/professions as 'science' or 'scientist'\u2014e.g., arguing whether someone or a discipline counts as science/scientist, or contrasting STEM with humanities/social sciences.",
+      "Discusses academic disciplines in a science/STEM-versus-humanities context, explicitly naming fields like science/scientists, engineering, humanities, social sciences, physics, or computer science.",
+      "Explicitly references academic disciplines or scholarly roles in the STEM/humanities sphere (e.g., science, engineering, mathematics, humanities, social science, scientist)"
+    ],
+    "17": [
+      "Explicitly reframes the OP\u2019s premise as blaming the wrong cause, using a 'not X / the real issue is Y' style correction",
+      "Point-by-point rebuttal that breaks the OP\u2019s broad proposal into specific subcases and argues each has practical implementation problems or harmful side effects.",
+      "mentions children or family/reproduction demographics (e.g. fetus/child, parents/family members, birth rates or population growth)"
+    ],
+    "2": [
+      "Argues about practical safety rules for potentially lethal tools such as vehicles or firearms, emphasizing concrete procedures like speed limits, checking before opening car doors, or weapon training/use",
+      "Discusses concrete public-safety situations involving firearms or road traffic, especially rules/responsibility for preventing injury",
+      "Discusses concrete public-safety mechanics in a firearms or road-traffic debate (e.g., guns/self-defense, seatbelts, speed limits, or cyclist-driver interactions)."
+    ],
+    "62": [
+      "Explicitly frames the argument in terms of scientific/epistemic standards for truth\u2014mentioning things like evidence, hypotheses, experiments, burden of proof, repeatability, or expert/scientist consensus.",
+      "The reply shifts to a meta-level discussion of how a belief should be justified\u2014explicitly talking about evidence, proof, experiments/scientific method, expert consensus, or the limits of what humans can know.",
+      "Frames the disagreement as whether an extraordinary or abstract claim is empirically supportable, explicitly discussing evidence/proof/testability and often invoking science or the scientific method."
+    ],
+    "36": [
+      "Uses concrete accident/crime/safety scenarios to argue about who is responsible or at fault for the consequences.",
+      "contains concrete example scenarios about harmful public conduct\u2014especially driving/road incidents or criminal-law cases\u2014to challenge the OP's rule",
+      "Presents a concrete hypothetical/example scenario in order to argue about responsibility or blame (who is at fault, what intent counts, or who else is affected)."
+    ],
+    "61": [
+      "Explicitly mentions marriage-related terms such as 'marriage', 'married', or 'marry'.",
+      "Contains multiple explicit marriage/wedding terms (e.g., marry/married/marriage, wedding, spouse, fianc\u00e9e, courthouse).",
+      "Explicitly mentions marriage or weddings (e.g., 'marry,' 'married,' 'marriage,' or 'wedding')"
+    ],
+    "52": [
+      "Mentions specific consumer computing/mobile technology products or platforms\u2014such as computer brands, operating systems, software versions, or device models (e.g., Mac/PC, Windows, Word 2010/2013, Android/iOS, Google Glass).",
+      "Discusses consumer computing technology, explicitly naming specific computer/mobile software or hardware platforms (e.g. Office/Word, Mac/PC, Windows/iOS/Android, Google Glass).",
+      "The reply is primarily about consumer computing technology, naming specific devices/platforms or software (e.g., Mac/PC, smartphone, Android/iOS, Word, Google Glass) and discussing their features or comparisons."
+    ],
+    "15": [
+      "Discusses abortion, explicitly framing it in terms of pro-choice/pro-life labels or whether abortion counts as murder/personhood.",
+      "Discusses abortion, including pro-choice/pro-life positions or whether a fetus/pregnancy counts as a life/person.",
+      "Reply is specifically about abortion, using abortion-debate framing such as pro-choice/pro-life labels or arguments about fetal personhood/murder."
+    ],
+    "56": [
+      "Contains an explicit contrast between a thing in general and a narrower problematic version of it, arguing that only the bad/overused/miscontextualized form is the issue.",
+      "Reframes the issue by contrasting a broad category with a narrower context-dependent version\u2014arguing that the thing is not inherently the problem or value, but only in a specific use, subset, or social context.",
+      "Uses a contrastive reframing that says the thing itself is not inherently the issue or source of value, but that its effect depends on context, use, or what it represents (e.g. not CGI itself, not money itself, not cops in general)."
+    ],
+    "29": [
+      "The reply argues at the level of implementation mechanics, describing concrete procedural/logistical details of how a policy or system would actually work in practice (e.g., specific institutions, steps, testing/counting/referral processes, or program phase-outs).",
+      "Explicitly proposes or points to a concrete alternative mechanism or existing system as the practical solution instead of the OP\u2019s proposal",
+      "Contains domain-specific policy/medical/scientific terminology plus concrete operational details about how a real-world system or intervention works."
+    ],
+    "50": [
+      "The reply\u2019s main subject is a media work or outlet (such as a TV show, book series, comic, or news channel), and it discusses that media\u2019s appeal, purpose, or popularity.",
+      "Discusses a media work or outlet (TV show, book series, comic, or news channel) in terms of its audience/fandom or popularity, using cues like viewers/readers/fans, ratings, or why people watch/read it.",
+      "Explicitly discusses a media work or outlet (such as a TV show, book series, or news channel), including people watching or reading it."
+    ],
+    "39": [
+      "Uses explicit movement labels like \\\"feminism\\\"/\\\"feminist\\\" or \\\"nationalism\\\"/\\\"patriotism\\\"/\\\"national pride\\\" as the main subject of the reply.",
+      "Explicitly mentions the movement/ideology labels 'feminism'/'feminist' or 'nationalism'/'patriotism'",
+      "Uses the words \\\"feminism\\\"/\\\"feminist\\\" or \\\"nationalism\\\"/\\\"patriotism\\\" while arguing about what that ideology label means"
+    ],
+    "44": [
+      "Uses an extended, concrete personal-life vignette\u2014usually first-person self-disclosure, or a vivid intimate hypothetical scene\u2014with specific details like age, job, family, dating, trauma, or therapy.",
+      "Uses a counseling-style, empathy-focused narrative: it directly addresses the OP in second person while describing subjective feelings or relationship consequences, often with personal self-disclosure.",
+      "Discusses a person\u2019s internal emotional or psychological struggles in detail, using introspective language about things like therapy, depression, dysphoria, trust issues, self-worth, loneliness, or fear"
+    ],
+    "9": [
+      "Uses a practical how-it-works explanation centered on concrete logistical or administrative details (time, labor, portioning, payment, or step-by-step process).",
+      "Gives a concrete, everyday logistics/process explanation centered on how resources or tasks are divided, shared, timed, delivered, or paid for",
+      "The reply rebuts the view by walking through concrete real-world logistics or implementation details (e.g., labor, timing, serving size, delivery, legal procedure, workload)."
+    ],
+    "38": [
+      "Uses death or killing in a personal/non-criminal ethical context as the main example (e.g. suicide, abortion, organ donation, animal slaughter, or self-sacrifice).",
+      "The reply centers on death or killing as the core of the argument\u2014explicitly discussing beings dying/being killed (e.g., die, dead, death, kill, murder, corpse) and whether that death is morally acceptable.",
+      "Contains explicit discussion of literal death or killing of people or animals (e.g., die/dead/killed/murder/corpse/life support)."
+    ],
+    "11": [
+      "The reply is about debate mechanics rather than the underlying topic, explicitly discussing how a discourse feature\u2014such as semantics/terminology, titles or labels, hypocrisy, name-calling/insults, or condescending wording\u2014affects an argument\u2019s validity, credibility, or persuasiveness.",
+      "The reply pushes back on a blanket rule about how people talk or argue, saying that a specific word/label/tone/debate tactic is not automatically invalid or bad and can be acceptable depending on context.",
+      "Focuses on argumentation mechanics\u2014discussing the validity, semantics, tone, hypocrisy, authority, or labeling within a debate rather than the underlying real-world topic"
+    ],
+    "13": [
+      "Uses explicit rights-based language, referring to a right/rights as an entitlement (e.g., 'human rights,' 'natural rights,' 'gun rights,' 'right to life,' or 'basic right').",
+      "Explicitly discusses rights as entitlements, using the noun form 'right' or 'rights' in phrases like 'natural rights,' 'human rights,' 'right to life,' or 'right to self-defense/reproduce/parent/speak'",
+      "explicitly frames the argument in terms of someone having or not having a 'right'/'rights' (often 'natural' or 'human' rights)"
+    ],
+    "6": [
+      "Mentions software or video games, including gaming platforms (PC/consoles) or open-source code/projects.",
+      "The reply explicitly discusses video games/gaming platforms or open-source software/programming projects.",
+      "Explicitly discusses computing/gaming topics, such as video games/gaming platforms or software development/open-source software."
+    ],
+    "18": [
+      "Frames the rebuttal around social-justice power imbalances\u2014e.g., consent, wage discrimination, women\u2019s bodily autonomy, prostitution/gender inequality, or anti-authoritarian loyalty.",
+      "Argues from a gender-equality/women\u2019s-rights perspective, discussing topics like consent, abortion access, the wage gap, or prostitution",
+      "Discusses feminist or women\u2019s-rights issues, especially gender inequality, bodily autonomy/consent, abortion, prostitution/sex work, topless protests, or the wage gap."
+    ],
+    "59": [
+      "The reply is about the mechanics of a formal/technical system\u2014e.g., calendar structure, password policy/security, or programming languages\u2014and explains how the system would work in practice.",
+      "Discusses concrete rules and implementation constraints of a man-made formal system (such as calendar structure, password policy, or programming-language mechanics).",
+      "Discusses the design of an artificial rule-based symbolic system (such as a calendar, password scheme, or programming language), including concrete examples of how the rules would work."
+    ],
+    "5": [
+      "Contains explicit discussion of taboo or stigmatized intimate/body-related topics, such as smoking/drug use, sex or sexual abuse, masturbation, pubic hair, farting, or STDs",
+      "Explicit discussion of private adult bodily/sexual matters or smoking/drug habits in a personal relationship or lifestyle-advice frame",
+      "Discusses intimate private-body/adult-life matters in concrete terms\u2014e.g., sexual behavior or history, bodily functions/grooming, STDs, or personal smoking/substance habits."
+    ],
+    "45": [
+      "references violent geopolitical events such as wars, coups, revolutions, invasions, or terrorist attacks",
+      "References violent political conflict or regime change\u2014e.g. wars, revolutions, coups, invasions, terrorism, or dictatorships.",
+      "Discusses national political systems or geopolitical conflict, explicitly referring to regimes/ideologies and violent state-level events such as communism, dictatorships, wars, coups, revolutions, or terrorist attacks."
+    ],
+    "54": [
+      "Argues that a system uses a flawed proxy for quality\u2014e.g. votes, ratings, student reviews, ideology labels, or scientific credentials\u2014so it rewards/selects something other than actual competence or good outcomes.",
+      "Criticizes a selection or evaluation system by saying its incentives reward the wrong traits (e.g., popularity/rhetoric, hunger for power, entertainment value, or easy grading) instead of actual competence.",
+      "Discussion of politics/governance: the reply explicitly mentions political systems or actors such as democracy/government, senators/presidents/candidates, dictators, parties, or ideological labels."
+    ],
+    "51": [
+      "mentions crime-related acts or offenders explicitly, using terms like rape/rapist, crime/criminal, prison, or gangster",
+      "Uses explicit crime/sexual-assault vocabulary, such as rape/rapist, prison, gangsters, criminal behavior, or police.",
+      "Contains sexual-assault or criminal-subculture vocabulary, such as 'rape/rapist', 'prison/gangster', or 'black culture'."
+    ],
+    "37": [
+      "Discusses non-human living things or ecology, with explicit mentions of animals/plants/species and concepts like ecosystems, biodiversity, or extinction.",
+      "mentions nonhuman animals, plant life, or biological species/ecosystems as part of the argument",
+      "Discusses living populations in life-cycle terms\u2014people/animals/species being born, bred, killed, dying out, or needing replacement."
+    ],
+    "8": [
+      "explicitly mentions voting or elections (e.g., vote, voters, ballot, election, candidates)",
+      "Explicitly discusses political voting or election mechanics, mentioning votes/voters/candidates/ballots/politicians.",
+      "Explicitly discusses casting votes in political elections (using terms like vote/voting, election, ballot, or candidate)"
+    ]
+  },
+  "config": {
+    "sampling": "sample_percentile_bins",
+    "high_percentile": [
+      80,
+      100
+    ],
+    "low_percentile": null,
+    "n_examples": 20,
+    "n_candidates": 3,
+    "max_words_per_example": 512,
+    "random_seed": 0,
+    "task_specific_instructions": "All texts are replies on the forum r/ChangeMyView, where a commenter argues against the original poster's stated view. Features should describe a specific, observable characteristic of the reply."
+  },
+  "usage": {
+    "step": "interpret",
+    "usd_real": 3.8246512499999996,
+    "usd_paper": 2.6039512499999997,
+    "cap_usd": 9.899999999999999,
+    "estimate_usd": 6.6,
+    "blocked_calls": 0,
+    "by_model": [
+      {
+        "model": "gpt-5.4-2026-03-05",
+        "transport": "sync",
+        "requests": 10,
+        "input_tokens": 50146,
+        "cached_tokens": 3840,
+        "output_tokens": 29749,
+        "reasoning_tokens": 29349,
+        "usd_real": 0.56296,
+        "usd_paper": 0.2114275
+      },
+      {
+        "model": "gpt-5.4-2026-03-05",
+        "transport": "batch",
+        "requests": 87,
+        "input_tokens": 484183,
+        "cached_tokens": 21760,
+        "output_tokens": 357459,
+        "reasoning_tokens": 353899,
+        "usd_real": 3.2616912499999997,
+        "usd_paper": 2.3925237499999996
+      }
+    ]
+  }
+}

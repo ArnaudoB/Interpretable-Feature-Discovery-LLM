@@ -1,0 +1,31 @@
+# The 14 final MAST failure modes vs. the features discovered on the 54 annotated traces (Table
+# tab:mast-comparison), assessed by the authors.
+# group: the MAST category of the mode; "Discovered by our method, with no MAST failure mode" for the groups
+# of features without a mode; "Omitted from the table" for a feature that records the outcome rather than
+# a reason for failure.
+# early_categories: the researchers' early-taxonomy categories flagged on these traces that correspond to
+# the mode (or, for a group without a mode, that were dropped from the final taxonomy), separated by "; ";
+# a mode's flags are the sum of their flags (step 07).
+# features: features of results/annotated54/taxonomy, separated by "; " (empty: none).
+# match: direct (same failure) | partial (the feature is broader, or does not attribute the failure to a
+# specific agent) | none; empty for the groups without a mode.
+group,code,mode,early_categories,features,match
+System design issues,1.1,Disobey Task Specification,Poor adherence to specified constraints,Problem Interpretation; Answer Targeting; Output Format and Exactness,direct
+System design issues,1.2,Disobey Role Specification,Blurring role(s),,none
+System design issues,1.3,Step Repetition,Step repetition,Convergence and Completion; Execution Focus,partial
+System design issues,1.4,Loss of Conversation History,,State Tracking,partial
+System design issues,1.5,Unaware of Termination Conditions,,Convergence and Completion,partial
+Inter-agent misalignment,2.1,Conversation Reset,Trajectory restart,Convergence and Completion,partial
+Inter-agent misalignment,2.2,Fail to Ask for Clarification,Fail to elicit clarification,,none
+Inter-agent misalignment,2.3,Task Derailment,Derailing from task objectives,Execution Focus; Scope Control,direct
+Inter-agent misalignment,2.4,Information Withholding,Withholding relevant information,,none
+Inter-agent misalignment,2.5,Ignored Other Agent's Input,Ignoring good suggestions from other agent,,none
+Inter-agent misalignment,2.6,Action-Reasoning Mismatch,Misalignment between internal thoughts and response message,Reasoning Coherence,partial
+Task verification,3.1,Premature Termination,Claiming that a task is done while it is not true; Discontinued reasoning,Unsupported Closure,direct
+Task verification,3.2,Weak Verification,Evaluator agent fails to be critical,Verification Fidelity,direct
+Task verification,3.3,No or Incorrect Verification,No attempt to verify outcome,Verification Follow-Through; Sanity Checking,direct
+"Discovered by our method, with no MAST failure mode",,Grounding,Invented content; Proceed with incorrect assumptions,Unsupported Assumptions; Evidence Grounding; Codebase Grounding,
+"Discovered by our method, with no MAST failure mode",,Problem understanding,Fail to detect ambiguities/contradictions,Problem Interpretation,
+"Discovered by our method, with no MAST failure mode",,Problem solving,,Quantitative Modeling; Calculation Accuracy; Diagnostic Accuracy; Localization and Targeting; Fix Alignment; Edit Quality,
+"Discovered by our method, with no MAST failure mode",,Tools and environment,,Environment and Tool Hygiene; Result Interpretation,
+Omitted from the table,,Outcome rather than a reason for failure,,Final Correctness,

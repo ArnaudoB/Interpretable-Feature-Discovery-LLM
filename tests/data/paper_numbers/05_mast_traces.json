@@ -1,0 +1,181 @@
+{
+ "data.retained": {
+  "AG2": 33,
+  "HyperAgent": 216,
+  "total": 249
+ },
+ "data.hyperagent_outcomes": {
+  "patch_failed": 181,
+  "no_patch": 35
+ },
+ "data.excluded": {
+  "AG2_correct": 5,
+  "HyperAgent_no_eval_log": 7
+ },
+ "data.ag2_unsolvable_or_ambiguous": 12,
+ "data.annotated": {
+  "AG2": 26,
+  "HyperAgent": 28,
+  "total": 54
+ },
+ "data.categories": {
+  "flagged": 16,
+  "never_flagged": 7,
+  "flags": 108
+ },
+ "items.task_cut": {
+  "max_words": 600,
+  "HyperAgent": 3,
+  "AG2": 0
+ },
+ "items.message_cut": {
+  "max_chars": 4000,
+  "head": 2400,
+  "tail": 800,
+  "messages_cut": 1168,
+  "messages": 31259,
+  "traces": 157,
+  "of_traces": 216
+ },
+ "items.token_cap": {
+  "cap": 24000,
+  "keep_each_end": 10800,
+  "traces": 85,
+  "of_traces": 216,
+  "median_tokens_before": 46684.0,
+  "median_share_removed": 0.54
+ },
+ "items.ag2": {
+  "max_tokens": 1411,
+  "messages_cut": 0,
+  "capped": 0,
+  "tasks_cut": 0
+ },
+ "items.hyperagent_median_tokens": 16782.5,
+ "items.leakage": {
+  "terms_not_in_agent_text": 0,
+  "note_fragments": 0,
+  "file_name_markers": 0
+ },
+ "design.comparisons": {
+  "degree": 40,
+  "annotated": 1080,
+  "all": 4980
+ },
+ "cost.annotated": {
+  "total": 2.78,
+  "comparisons": 2.59,
+  "taxonomy": 0.18
+ },
+ "cost.all": {
+  "total": 20.08,
+  "comparisons": 19.58,
+  "taxonomy_and_placement": 0.5
+ },
+ "features.annotated": {
+  "min_cite": 2,
+  "named": [
+   "Quantitative Modeling",
+   "Diagnostic Accuracy",
+   "Reasoning Coherence",
+   "Localization and Targeting",
+   "Codebase Grounding",
+   "Verification Follow-Through",
+   "Fix Alignment",
+   "Verification Fidelity",
+   "Problem Interpretation",
+   "Evidence Grounding",
+   "Final Correctness",
+   "Convergence and Completion",
+   "Unsupported Assumptions",
+   "Calculation Accuracy",
+   "Answer Targeting",
+   "Unsupported Closure",
+   "Execution Focus",
+   "Scope Control",
+   "Edit Quality",
+   "Result Interpretation",
+   "Output Format and Exactness",
+   "Environment and Tool Hygiene",
+   "Sanity Checking",
+   "State Tracking"
+  ],
+  "n_named": 24,
+  "other": 1,
+  "single_dimensions": [
+   "plan coherence",
+   "relevance filtering",
+   "hallucinated evidence"
+  ],
+  "total": 28
+ },
+ "features.all": {
+  "dimensions": 2290,
+  "unplaced": 203,
+  "placed": 203,
+  "left_unplaced": 0,
+  "new_groups": 0,
+  "named": [
+   "Verification discipline",
+   "Root-cause diagnosis",
+   "Fix correctness",
+   "Consistency and convergence",
+   "Evidence grounding",
+   "Target localization",
+   "Progress and completion",
+   "Focus",
+   "Edit execution",
+   "Scope control",
+   "Environment handling",
+   "Validation quality",
+   "Task alignment",
+   "Assumption discipline",
+   "Problem formulation",
+   "Tool use",
+   "Calculation correctness",
+   "Output format and exactness"
+  ],
+  "n_named": 18,
+  "other": 1,
+  "single_dimensions": 0
+ },
+ "match.categories": {
+  "categories": 16,
+  "direct": 5,
+  "partial": 7,
+  "none": 4,
+  "flags": 108,
+  "flags_matched": 94,
+  "flags_direct": 34,
+  "flags_missed": 14
+ },
+ "match.final_modes": {
+  "modes": 14,
+  "with_counterpart": 10,
+  "direct": 5,
+  "partial": 5,
+  "missed": 4,
+  "flags_to_a_mode": 83,
+  "flags_recovered": 69,
+  "flags_missed": 14
+ },
+ "match.dropped_categories": {
+  "flags": 25,
+  "grounding": 16,
+  "invented_content": 9,
+  "proceed_with_incorrect_assumptions": 7,
+  "problem_understanding": 9
+ },
+ "match.features_without_category": [
+  "Quantitative Modeling",
+  "Diagnostic Accuracy",
+  "Localization and Targeting",
+  "Codebase Grounding",
+  "Fix Alignment",
+  "Calculation Accuracy",
+  "Edit Quality",
+  "Result Interpretation",
+  "Environment and Tool Hygiene",
+  "State Tracking"
+ ]
+}

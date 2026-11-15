@@ -1,0 +1,156 @@
+{
+  "n_features": 30,
+  "source": "HypotheSAEs hypotheses; name = hypothesis, definition = the same sentence",
+  "criteria": [
+    {
+      "name": "The review is written as concrete author-facing feedback, giving a checklist of specific requested revisions/clarifications (e.g., more baselines, extra experimental details, notation or wording fixes) rather than only a high-level overall assessment.",
+      "definition": "The review is written as concrete author-facing feedback, giving a checklist of specific requested revisions/clarifications (e.g., more baselines, extra experimental details, notation or wording fixes) rather than only a high-level overall assessment.",
+      "neuron": 23
+    },
+    {
+      "name": "The review is split into multiple explicit labeled sections that separate a paper summary from the critique and a closing verdict (e.g., headers like 'Summary of the paper'/'Main review'/'Summary of the review' or 'Pros'/'Cons'/'Overall').",
+      "definition": "The review is split into multiple explicit labeled sections that separate a paper summary from the critique and a closing verdict (e.g., headers like 'Summary of the paper'/'Main review'/'Summary of the review' or 'Pros'/'Cons'/'Overall').",
+      "neuron": 7
+    },
+    {
+      "name": "the review repeatedly criticizes the paper for leaving key methodological details underexplained, asking for clarification of specific technical details such as equations, algorithm updates, notation, or the role of individual components",
+      "definition": "the review repeatedly criticizes the paper for leaving key methodological details underexplained, asking for clarification of specific technical details such as equations, algorithm updates, notation, or the role of individual components",
+      "neuron": 55
+    },
+    {
+      "name": "The review is primarily about a reinforcement-learning or tree-search paper and repeatedly uses RL-specific jargon/acronyms such as policy, Q/value function, MDP, regret, offline RL, or MCTS/UCT.",
+      "definition": "The review is primarily about a reinforcement-learning or tree-search paper and repeatedly uses RL-specific jargon/acronyms such as policy, Q/value function, MDP, regret, offline RL, or MCTS/UCT.",
+      "neuron": 52
+    },
+    {
+      "name": "The review centers on multiple concrete clarification requests about experimental or implementation details (e.g., preprocessing, data splits, hyperparameters, fusion/missing-modality settings), often presented as a list of specific questions/comments.",
+      "definition": "The review centers on multiple concrete clarification requests about experimental or implementation details (e.g., preprocessing, data splits, hyperparameters, fusion/missing-modality settings), often presented as a list of specific questions/comments.",
+      "neuron": 53
+    },
+    {
+      "name": "After summarizing the paper, the review gives an overall positive or accept-leaning assessment and frames its criticisms mainly as concrete requests for extra experiments/ablations or clearer justification of design choices.",
+      "definition": "After summarizing the paper, the review gives an overall positive or accept-leaning assessment and frames its criticisms mainly as concrete requests for extra experiments/ablations or clearer justification of design choices.",
+      "neuron": 60
+    },
+    {
+      "name": "The review contains multiple concrete, paper-specific technical nitpicks or questions tied to exact details such as a named loss term, theorem assumption, algorithm step, or specific table/figure result.",
+      "definition": "The review contains multiple concrete, paper-specific technical nitpicks or questions tied to exact details such as a named loss term, theorem assumption, algorithm step, or specific table/figure result.",
+      "neuron": 34
+    },
+    {
+      "name": "formatted as a structured review with explicit top-level headers such as 'Summary of the paper:' followed by 'Main review:' (often also 'Summary of the review:')",
+      "definition": "formatted as a structured review with explicit top-level headers such as 'Summary of the paper:' followed by 'Main review:' (often also 'Summary of the review:')",
+      "neuron": 12
+    },
+    {
+      "name": "A detailed, constructive weak-accept style review: it begins with a technical summary of the paper, then gives paper-specific requests for more clarification/ablations/analysis while still describing the work as interesting, solid, or promising.",
+      "definition": "A detailed, constructive weak-accept style review: it begins with a technical summary of the paper, then gives paper-specific requests for more clarification/ablations/analysis while still describing the work as interesting, solid, or promising.",
+      "neuron": 17
+    },
+    {
+      "name": "the review explicitly says the paper is unclear or confusing to understand, using phrases like 'it is not clear', 'I’m confused', 'difficult to understand', or 'hard to follow'",
+      "definition": "the review explicitly says the paper is unclear or confusing to understand, using phrases like 'it is not clear', 'I’m confused', 'difficult to understand', or 'hard to follow'",
+      "neuron": 32
+    },
+    {
+      "name": "The review is about a paper whose main contribution is improving computational or model efficiency/compactness—e.g., quantization or binarization, reduced width/parameter count, or faster/lower-memory transforms/algorithms.",
+      "definition": "The review is about a paper whose main contribution is improving computational or model efficiency/compactness—e.g., quantization or binarization, reduced width/parameter count, or faster/lower-memory transforms/algorithms.",
+      "neuron": 26
+    },
+    {
+      "name": "the review is of a graph-focused paper and repeatedly mentions graph-specific terms such as graph neural networks (GNNs), graph attention, graph classification, or graph distribution shift",
+      "definition": "the review is of a graph-focused paper and repeatedly mentions graph-specific terms such as graph neural networks (GNNs), graph attention, graph classification, or graph distribution shift",
+      "neuron": 50
+    },
+    {
+      "name": "The review is about a paper whose primary focus is neural-network structural organization at the connectivity/parameter level—such as pruning or masking weights/neurons, extracting sparse subnetworks, counting effective paths, or analyzing width/parameter tradeoffs—rather than a task-specific application.",
+      "definition": "The review is about a paper whose primary focus is neural-network structural organization at the connectivity/parameter level—such as pruning or masking weights/neurons, extracting sparse subnetworks, counting effective paths, or analyzing width/parameter tradeoffs—rather than a task-specific application.",
+      "neuron": 4
+    },
+    {
+      "name": "The review is of a paper whose main method concerns learned representations—specifically embedding vectors/matrices or contrastive-loss formulations (e.g., InfoNCE, negative samples).",
+      "definition": "The review is of a paper whose main method concerns learned representations—specifically embedding vectors/matrices or contrastive-loss formulations (e.g., InfoNCE, negative samples).",
+      "neuron": 0
+    },
+    {
+      "name": "The review is primarily about a paper’s convergence theory for an optimization or reinforcement-learning algorithm, discussing theorem assumptions/rates/proof details rather than model architecture.",
+      "definition": "The review is primarily about a paper’s convergence theory for an optimization or reinforcement-learning algorithm, discussing theorem assumptions/rates/proof details rather than model architecture.",
+      "neuron": 9
+    },
+    {
+      "name": "The review discusses a paper whose main focus is analyzing training/optimization dynamics or generalization behavior of learning algorithms—using concepts like gradients, Hessians, step sizes, convergence, bias-variance, or double descent—rather than proposing a new task-specific architecture.",
+      "definition": "The review discusses a paper whose main focus is analyzing training/optimization dynamics or generalization behavior of learning algorithms—using concepts like gradients, Hessians, step sizes, convergence, bias-variance, or double descent—rather than proposing a new task-specific architecture.",
+      "neuron": 45
+    },
+    {
+      "name": "The review is about a method built around an explicitly defined dependence/relationship criterion—such as mutual information/correlation, a fairness or kernel similarity measure, or multiplex relations between objects—as the paper's core modeling idea.",
+      "definition": "The review is about a method built around an explicitly defined dependence/relationship criterion—such as mutual information/correlation, a fairness or kernel similarity measure, or multiplex relations between objects—as the paper's core modeling idea.",
+      "neuron": 13
+    },
+    {
+      "name": "the review is about transfer to new tasks or domains—explicitly discussing adaptation/generalization to unseen tasks, few-shot episodes, meta-learning tasks, or source-to-target domain adaptation",
+      "definition": "the review is about transfer to new tasks or domains—explicitly discussing adaptation/generalization to unseen tasks, few-shot episodes, meta-learning tasks, or source-to-target domain adaptation",
+      "neuron": 43
+    },
+    {
+      "name": "The review is about a gradient-based optimization/training method paper, discussing how the algorithm modifies updates or gradient handling (e.g., clipping, variance reduction, compression, Langevin-style dynamics, or gradient alignment).",
+      "definition": "The review is about a gradient-based optimization/training method paper, discussing how the algorithm modifies updates or gradient handling (e.g., clipping, variance reduction, compression, Langevin-style dynamics, or gradient alignment).",
+      "neuron": 41
+    },
+    {
+      "name": "The review discusses a mathematically structured neural architecture or layer and focuses on its formal structural properties (e.g., invariance/equivariance, expressivity/universality, or recurrence-based parameterization).",
+      "definition": "The review discusses a mathematically structured neural architecture or layer and focuses on its formal structural properties (e.g., invariance/equivariance, expressivity/universality, or recurrence-based parameterization).",
+      "neuron": 6
+    },
+    {
+      "name": "the review explicitly uses fairness/federated-learning terminology, e.g. mentions sensitive attributes or demographic parity, or mentions federated clients/non-iid data",
+      "definition": "the review explicitly uses fairness/federated-learning terminology, e.g. mentions sensitive attributes or demographic parity, or mentions federated clients/non-iid data",
+      "neuron": 16
+    },
+    {
+      "name": "Begins with a standalone 'Review:' line and then uses free-form multi-paragraph prose, without labeled sections like 'Summary of the paper' or references to specific figure/table/section/theorem numbers",
+      "definition": "Begins with a standalone 'Review:' line and then uses free-form multi-paragraph prose, without labeled sections like 'Summary of the paper' or references to specific figure/table/section/theorem numbers",
+      "neuron": 35
+    },
+    {
+      "name": "the review raises concrete technical clarification/rigor concerns about the paper's mathematical or algorithmic details (e.g., equations, proofs, assumptions, or undefined variables)",
+      "definition": "the review raises concrete technical clarification/rigor concerns about the paper's mathematical or algorithmic details (e.g., equations, proofs, assumptions, or undefined variables)",
+      "neuron": 47
+    },
+    {
+      "name": "The review explicitly balances praise for strong/promising empirical or qualitative results with criticism that the paper’s technical novelty is limited/incremental and that stronger evaluation or ablations are needed.",
+      "definition": "The review explicitly balances praise for strong/promising empirical or qualitative results with criticism that the paper’s technical novelty is limited/incremental and that stronger evaluation or ablations are needed.",
+      "neuron": 40
+    },
+    {
+      "name": "The review discusses a theoretical neural-network paper, focusing on formal properties such as network width/depth, memorization capacity, or the existence of spurious/local minima rather than benchmark results.",
+      "definition": "The review discusses a theoretical neural-network paper, focusing on formal properties such as network width/depth, memorization capacity, or the existence of spurious/local minima rather than benchmark results.",
+      "neuron": 8
+    },
+    {
+      "name": "The review discusses a paper whose main topic is model robustness/reliability—e.g., OOD detection, adversarial or poisoning robustness/certification, bias/sensitivity analysis, verification, or bug detection.",
+      "definition": "The review discusses a paper whose main topic is model robustness/reliability—e.g., OOD detection, adversarial or poisoning robustness/certification, bias/sensitivity analysis, verification, or bug detection.",
+      "neuron": 27
+    },
+    {
+      "name": "The review is about a time-evolving or sequential system and explicitly uses temporal-dynamics language such as trajectories, past/future windows, tracking across frames, recurrent evolution, or continuous-time control.",
+      "definition": "The review is about a time-evolving or sequential system and explicitly uses temporal-dynamics language such as trajectories, past/future windows, tracking across frames, recurrent evolution, or continuous-time control.",
+      "neuron": 59
+    },
+    {
+      "name": "the review is about a reinforcement/imitation-learning paper in a sequential environment or Markov game, discussing RL-specific objects such as policies, value functions, rewards, or trajectories",
+      "definition": "the review is about a reinforcement/imitation-learning paper in a sequential environment or Markov game, discussing RL-specific objects such as policies, value functions, rewards, or trajectories",
+      "neuron": 20
+    },
+    {
+      "name": "The review uses a ‘promising idea, but not ready yet’ structure: it first calls the paper/idea interesting or solid, then explicitly argues that the current version needs substantial clarification or stronger experiments/evaluation before acceptance.",
+      "definition": "The review uses a ‘promising idea, but not ready yet’ structure: it first calls the paper/idea interesting or solid, then explicitly argues that the current version needs substantial clarification or stronger experiments/evaluation before acceptance.",
+      "neuron": 42
+    },
+    {
+      "name": "the review is about a graph neural network / graph representation learning paper, explicitly discussing graph-specific concepts such as GNNs/GCNs, node neighborhoods, adjacency matrices, message passing, or graph structure learning",
+      "definition": "the review is about a graph neural network / graph representation learning paper, explicitly discussing graph-specific concepts such as GNNs/GCNs, node neighborhoods, adjacency matrices, message passing, or graph structure learning",
+      "neuron": 39
+    }
+  ]
+}

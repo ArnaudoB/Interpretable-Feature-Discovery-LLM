@@ -1,0 +1,240 @@
+{
+  "provenance": {
+    "library": "text_lloom",
+    "version": "0.8.2.1",
+    "source": "PyPI text_lloom==0.8.2.1 (GitHub HEAD 8252533, 2025-06-04)",
+    "openai_sdk": "1.109.1",
+    "distill_model": "gpt-5.4-mini-2026-03-17",
+    "score_model": "gpt-5.4-mini-2026-03-17",
+    "synth_model": "gpt-5.4-2026-03-05",
+    "cluster_model": "text-embedding-3-large",
+    "reasoning_effort": {
+      "gpt-5.4-mini-2026-03-17": "none",
+      "gpt-5.4-2026-03-05": "high"
+    },
+    "temperature_dropped": {
+      "gpt-5.4-2026-03-05": "Error code: 400 - Unsupported value: 'temperature' does not support 0 with this model. Only the default (1) value is supported."
+    }
+  },
+  "run": "noseed",
+  "seed_term": null,
+  "random_seed": 0,
+  "params": {
+    "filter_n_quotes": 11,
+    "summ_n_bullets": 8,
+    "synth_n_concepts": 6
+  },
+  "gen_error": null,
+  "n_synth_completed": 1,
+  "llm_failures": 0,
+  "cache_hits": 0,
+  "n_synth": 1,
+  "documents": {
+    "source": "results/letters.parquet",
+    "n": 200
+  },
+  "selection": {
+    "n_generated": 14,
+    "max_concepts": 21,
+    "n_selected": 14,
+    "random_fallback_fired": false,
+    "note": "<= K concepts: all kept, no select_auto"
+  },
+  "n_selected": 14,
+  "concepts": [
+    {
+      "id": "8cccb640-615b-488d-abaa-473ebdd50e9c",
+      "name": "Failure-Driven Foundation",
+      "inclusion_prompt": "Given a new text example, determine whether it describes starting in testing, maintenance, or legacy systems work and learning system behavior through failures or inherited problems.",
+      "example_ids": [
+        "L0160",
+        "L0011"
+      ],
+      "selected": true
+    },
+    {
+      "id": "8e1652e1-9cd5-4455-a741-bc597e415a82",
+      "name": "Bachelor's CS Degree",
+      "inclusion_prompt": "Decide whether the text emphasizes a bachelor's or other undergraduate degree in computer science.",
+      "example_ids": [
+        "L0036",
+        "L0051"
+      ],
+      "selected": true
+    },
+    {
+      "id": "83fa7741-216e-41e9-a984-0b520e1c0c9c",
+      "name": "Go Python Proficiency",
+      "inclusion_prompt": "Given a new text example, determine whether it highlights strong hands-on software engineering experience in both Go and Python, including one as a primary language or both as core tools.",
+      "example_ids": [
+        "L0193",
+        "L0152"
+      ],
+      "selected": true
+    },
+    {
+      "id": "7bad67d9-3db6-4f77-9666-a7e3f33f7640",
+      "name": "Production AI Delivery",
+      "inclusion_prompt": "Given a new text example, determine whether it describes building, shipping, integrating, or evaluating AI or LLM features in real production systems or workflows.",
+      "example_ids": [
+        "L0037",
+        "L0103"
+      ],
+      "selected": true
+    },
+    {
+      "id": "54a1cb70-8f5f-4fb2-a997-7b9e5bda2270",
+      "name": "Agentic System Design",
+      "inclusion_prompt": "Given a new text example, determine whether it emphasizes designing or building autonomous, agentic, or pipeline-based systems rather than just using AI features.",
+      "example_ids": [
+        "L0127",
+        "L0051"
+      ],
+      "selected": true
+    },
+    {
+      "id": "558e44cd-e5c3-41bb-ae04-effd27e083ee",
+      "name": "Automation and Tooling",
+      "inclusion_prompt": "Given a new text example, determine whether it focuses on creating automation, internal tools, analysis workflows, or operational/backend tooling, especially with Python or Go.",
+      "example_ids": [
+        "L0198",
+        "L0101"
+      ],
+      "selected": true
+    },
+    {
+      "id": "1b9e1e9a-3490-407a-bd02-829701aeae5a",
+      "name": "Trustworthy Secure AI",
+      "inclusion_prompt": "Given a new text example, determine whether it stresses security, correctness, guardrails, permissions, auditing, or other reliability controls for AI or agent-based systems.",
+      "example_ids": [
+        "L0041",
+        "L0076"
+      ],
+      "selected": true
+    },
+    {
+      "id": "14c1f5fa-4a12-4700-b5ff-f801bfbc7ac4",
+      "name": "Foundational Leverage",
+      "inclusion_prompt": "Determine whether the text emphasizes foundational infrastructure, platform, or central security work because it creates broad downstream leverage or organization-wide impact.",
+      "example_ids": [
+        "L0042",
+        "L0016"
+      ],
+      "selected": true
+    },
+    {
+      "id": "71a1365c-65ad-4bca-ad23-2653752c8517",
+      "name": "Builder-Minded Assessments",
+      "inclusion_prompt": "Determine whether the text highlights security assessments, reviews, or threat modeling done with a builder's mindset, treating systems as design problems and validating fixes.",
+      "example_ids": [
+        "L0127",
+        "L0171"
+      ],
+      "selected": true
+    },
+    {
+      "id": "f5980d17-677a-43d5-a192-95e682db500c",
+      "name": "Security Credibility Signals",
+      "inclusion_prompt": "Determine whether the text uses certifications, CTF participation, or open-source maintenance/contributions as evidence of security and engineering capability.",
+      "example_ids": [
+        "L0155",
+        "L0170"
+      ],
+      "selected": true
+    },
+    {
+      "id": "9f2a7386-d42d-48ba-82cb-77e68ed6cfd2",
+      "name": "Security Triage Scaling",
+      "inclusion_prompt": "Given a new text example, determine whether it describes using automation to handle high-volume security or vulnerability signals by triaging, routing, prioritizing, or otherwise scaling scarce expert judgment.",
+      "example_ids": [
+        "L0024",
+        "L0116",
+        "L0191",
+        "L0025"
+      ],
+      "selected": true
+    },
+    {
+      "id": "6939be84-bf3b-456a-bd8e-451fd6d06458",
+      "name": "Production Engineering",
+      "inclusion_prompt": "Given a new text example, determine whether it highlights building, operating, or scaling reliable backend or service-oriented systems in real production environments.",
+      "example_ids": [
+        "L0182",
+        "L0163",
+        "L0144",
+        "L0068"
+      ],
+      "selected": true
+    },
+    {
+      "id": "01a05fe4-18d2-4afd-8de4-91c714b6bec1",
+      "name": "Developer-First Security",
+      "inclusion_prompt": "Given a new text example, determine whether it frames security as a proactive, developer-supportive practice enabled by tooling, secure defaults, or workflow improvements that prevent issues early.",
+      "example_ids": [
+        "L0019",
+        "L0182",
+        "L0152",
+        "L0196"
+      ],
+      "selected": true
+    },
+    {
+      "id": "45e004f9-6737-45c0-9db2-e06bea440396",
+      "name": "Systems Problem-Solving",
+      "inclusion_prompt": "Given a new text example, determine whether it emphasizes strong algorithmic, data-structure, systems-design, or distributed-systems problem-solving ability as a core qualification.",
+      "example_ids": [
+        "L0194",
+        "L0088",
+        "L0199",
+        "L0125"
+      ],
+      "selected": true
+    }
+  ],
+  "retries": 0,
+  "failures": 0,
+  "cost": {
+    "step": "gen_noseed",
+    "usd_real": 0.40686918499999974,
+    "usd_paper": 0.22764040500000005,
+    "cap_usd": 2.25,
+    "estimate_usd": 1.5,
+    "blocked_calls": 0,
+    "by_model": [
+      {
+        "model": "gpt-5.4-mini-2026-03-17",
+        "transport": "batch",
+        "requests": 400,
+        "input_tokens": 160673,
+        "cached_tokens": 0,
+        "output_tokens": 78687,
+        "reasoning_tokens": 0,
+        "usd_real": 0.23729812499999978,
+        "usd_paper": 0.09877112500000006
+      },
+      {
+        "model": "text-embedding-3-large",
+        "transport": "sync",
+        "requests": 1,
+        "input_tokens": 10412,
+        "cached_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "usd_real": 0.00135356,
+        "usd_paper": 0.00067678
+      },
+      {
+        "model": "gpt-5.4-2026-03-05",
+        "transport": "batch",
+        "requests": 6,
+        "input_tokens": 38514,
+        "cached_tokens": 0,
+        "output_tokens": 16010,
+        "reasoning_tokens": 14041,
+        "usd_real": 0.1682175,
+        "usd_paper": 0.1281925
+      }
+    ]
+  },
+  "n_batches": 5
+}

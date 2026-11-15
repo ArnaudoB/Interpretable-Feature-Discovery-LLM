@@ -1,0 +1,27 @@
+{
+  "usage": {
+    "step": "native",
+    "usd_real": 2.1696719999999994,
+    "usd_paper": 0.7671429999999999,
+    "cap_usd": 3.1500000000000004,
+    "estimate_usd": 2.1,
+    "blocked_calls": 0,
+    "by_model": [
+      {
+        "model": "gpt-5.4-mini-2026-03-17",
+        "transport": "batch",
+        "requests": 5600,
+        "input_tokens": 4731736,
+        "cached_tokens": 0,
+        "output_tokens": 175676,
+        "reasoning_tokens": 0,
+        "usd_real": 2.1696719999999994,
+        "usd_paper": 0.7671429999999999
+      }
+    ]
+  },
+  "replay": {
+    "hits": 5600,
+    "misses": 0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "set": "H",
+  "n_features": 30,
+  "n_specs": 2962,
+  "n_scored": 2962,
+  "n_missing": 0,
+  "served_models": [
+    "jev-1.13.0"
+  ],
+  "max_abs_score_minus_expectation": 0.04000000000000048,
+  "input_tokens": 40484872,
+  "usd": 1.700364624,
+  "score_sd_median": 0.9337989396643185,
+  "n_constant_features": 0
+}

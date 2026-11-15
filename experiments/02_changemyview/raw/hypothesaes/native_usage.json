@@ -1,0 +1,34 @@
+{
+  "collect": {
+    "ok": 66671,
+    "unparsed": 0,
+    "errors": 0,
+    "batch_ids": [
+      "batch_6af2c6dd4c848190b43eeb63085e0074",
+      "batch_6af2c6e53a608190b5b63e0c73a27638",
+      "batch_6af2c6eb567c81908050f16b2837e9a4",
+      "batch_6af2c6ee2eb081908d78055942c29bd6"
+    ]
+  },
+  "usage": {
+    "step": "native",
+    "usd_real": 25.484717475000615,
+    "usd_paper": 9.140943625000025,
+    "cap_usd": 39.150000000000006,
+    "estimate_usd": 26.1,
+    "blocked_calls": 0,
+    "by_model": [
+      {
+        "model": "gpt-5.4-mini-2026-03-17",
+        "transport": "batch",
+        "requests": 66671,
+        "input_tokens": 52475997,
+        "cached_tokens": 6016,
+        "output_tokens": 2581444,
+        "reasoning_tokens": 0,
+        "usd_real": 25.484717475000615,
+        "usd_paper": 9.140943625000025
+      }
+    ]
+  }
+}

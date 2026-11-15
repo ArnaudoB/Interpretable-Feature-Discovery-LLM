@@ -1,0 +1,125 @@
+# Experiment 4 -- API half: models, prompts, cells, OpenReview invitations, budget.
+# Analysis settings are in config.yaml. Every setting that enters a request (model, effort,
+# output cap, prompt) is part of its cache key: changing one re-keys the request.
+
+budget:
+  total_usd_cap: 250                  # list price, all API stages
+  max_overspend_ratio: 1.5            # per stage: stop when spend > 1.5 x the estimate
+
+openreview:
+  api: v1                             # https://api.openreview.net
+  # from `00_fetch_openreview.py discover` (results/openreview/invitations.json); 2021 has
+  # per-paper Decision invitations only (decisions are read from each paper's replies)
+  invitations:
+    2020:
+      Blind_Submission: ICLR.cc/2020/Conference/-/Blind_Submission
+      Official_Review: ICLR.cc/2020/Conference/-/Official_Review
+      Submission: ICLR.cc/2020/Conference/-/Submission
+      Decision: ICLR.cc/2020/Conference/-/Decision
+      Withdrawn_Submission: ICLR.cc/2020/Conference/-/Withdrawn_Submission
+      Desk_Rejected_Submission: ICLR.cc/2020/Conference/-/Desk_Rejected_Submission
+    2021:
+      Blind_Submission: ICLR.cc/2021/Conference/-/Blind_Submission
+      Official_Review: ICLR.cc/2021/Conference/-/Official_Review
+      Submission: ICLR.cc/2021/Conference/-/Submission
+      Withdrawn_Submission: ICLR.cc/2021/Conference/-/Withdrawn_Submission
+      Desk_Rejected_Submission: ICLR.cc/2021/Conference/-/Desk_Rejected_Submission
+    2022:
+      Blind_Submission: ICLR.cc/2022/Conference/-/Blind_Submission
+      Official_Review: ICLR.cc/2022/Conference/-/Official_Review
+      Submission: ICLR.cc/2022/Conference/-/Submission
+      Decision: ICLR.cc/2022/Conference/-/Decision
+      Withdrawn_Submission: ICLR.cc/2022/Conference/-/Withdrawn_Submission
+      Desk_Rejected_Submission: ICLR.cc/2022/Conference/-/Desk_Rejected_Submission
+
+cells:                                # run -> directory under raw/cells/
+  generation: generation              # step 02: gpt-5.4-mini, original prompt
+  generation_gpt_voice: generation_gpt_voice   # step 02b
+  generation_haiku_g1: generation_haiku_g1
+  generation_haiku_voice: generation_haiku_voice
+  discovery: discovery                # step 06
+  taxonomy: taxonomy                  # step 07
+  prior: prior                        # step 09
+  jev_D: jev_D                        # step 10, training-version reviews
+  jev_H: jev_H
+  jev_L: jev_L
+  jev_P: jev_P                        # steps 10 and 14b: P on every version
+  jev_styles: jev_styles              # step 14b: D, L, H on the three additional versions
+  pw_valid_A: pw_valid_A              # step 10b
+  pw_valid_B: pw_valid_B
+  zeroshot_paired: zeroshot_paired    # steps 11 and 14b
+  zeroshot_single: zeroshot_single
+
+generation:
+  model: gpt-5.4-mini-2026-03-17
+  effort: none
+  max_out: 8000
+  prompt: prompts/generate_review.md
+  smoke_n: 15                         # 1% of 1,500 papers, >= 10
+  smoke_seed: 0
+  probe_batch_n: 2                    # a 2-request batch checks that Batch accepts file inputs
+  chunk_size: 500
+
+generation_styles:                    # step 02b
+  max_out: 8000
+  chunk_size: 500                     # requests per batch (OpenAI and Anthropic)
+  smoke: {per_year: 5, seed: 11, split: train}   # training papers only
+  conditions:                         # gpt_g1 is step 02's generation (cell "generation")
+    gpt_voice:   {provider: openai,    model: gpt-5.4-mini-2026-03-17, effort: none,     prompt: generate_review_voice, cell: generation_gpt_voice,
+                  length_factor: {2020: 1.273, 2021: 1.205, 2022: 1.352}}   # median words/target on the smoke; request = prompt_words / factor
+    haiku_g1:    {provider: anthropic, model: claude-haiku-5-5,        thinking: disabled, prompt: generate_review,       cell: generation_haiku_g1}
+    haiku_voice: {provider: anthropic, model: claude-haiku-5-5,        thinking: disabled, prompt: generate_review_voice, cell: generation_haiku_voice,
+                  length_factor: {2020: 1.437, 2021: 1.630, 2022: 2.196}}
+
+discovery:
+  model: gpt-5.4-mini-2026-03-17
+  effort: none
+  max_out: 3000
+  prompt: prompts/discovery.md
+  smoke_frac: 0.01
+  smoke_seed: 0
+  chunk_size: 1000
+
+taxonomy:
+  model: gpt-5.4-2026-03-05
+  effort: high
+  max_out: 60000
+  min_cite: 3
+  single_call_max_dims: 900           # above: core.cmv.taxonomy map -> reduce
+  chunk_dims: 600
+  timeout_s: 2400
+
+prior:
+  model: gpt-5.4-2026-03-05
+  effort: high
+  max_out: 16000
+  draws: 10                           # draw 0 is P
+
+jev:
+  model: jev-1.13.0                   # pinned version
+  levels: 5
+  template: prompts/jev_score_template.md
+  workers: 8
+
+pointwise:                            # step 10b reference scorer (CMV pointwise prompt analogue)
+  model: gpt-5.4-mini-2026-03-17
+  effort: none
+  max_out: 6000
+  prompt: prompts/score_pointwise.md
+
+zeroshot:
+  model: gpt-5.4-mini-2026-03-17
+  effort: none
+  max_out: 400
+  prompt: prompts/zeroshot.md
+  seed: 42
+
+embeddings:
+  model: text-embedding-3-large
+
+hypothesaes:                          # step 12; estimates from the 1-neuron smokes (USD, Batch)
+  interpret_est_usd: 7.7
+  fidelity_est_usd: 4.2
+
+lloom:                                # step 13; estimate from the smoke
+  gen_est_usd: 3.0

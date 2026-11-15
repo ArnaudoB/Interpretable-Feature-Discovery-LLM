@@ -1,0 +1,17 @@
+# Downloads and API-run files that are never part of the release:
+# OpenReview notes and PDFs (step 00; raw/openreview/MANIFEST.json holds their SHA-256),
+# main-text cuts (step 01), Files API id maps and Batch API request/output files.
+raw/openreview/notes/
+raw/openreview/pdfs/
+raw/openreview/main_text/
+raw/openreview/verify/
+raw/openreview/pdf_log.jsonl
+raw/anthropic_files/
+raw/cells/*/batch/
+raw/cells/*/file_ids.json
+raw/hypothesaes/sae/
+raw/hypothesaes/batch_*/
+raw/hypothesaes/annotation_cache/
+raw/lloom/batch/
+# Rebuilt offline from raw/embed_cache by `11_baselines.py embeddings` (36 MB).
+results/baselines/embeddings.npy

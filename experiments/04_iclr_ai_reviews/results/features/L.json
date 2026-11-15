@@ -1,0 +1,42 @@
+{
+  "n_features": 9,
+  "source": "LLooM concepts; name = concept name, definition = inclusion prompt",
+  "criteria": [
+    {
+      "name": "Constructive Revision Guidance",
+      "definition": "Given a review text, determine whether the reviewer offers actionable suggestions for improving the paper, such as specific revision steps or requests for added ablations, controls, baselines, or analyses."
+    },
+    {
+      "name": "Evidence Calibration",
+      "definition": "Given a review, determine whether it evaluates the paper by demanding stronger empirical validation or by arguing that the claims should be narrowed to match the available evidence."
+    },
+    {
+      "name": "Novelty Positioning",
+      "definition": "Given a review, determine whether it judges the paper mainly by questioning its originality, incremental contribution, or distinction from prior work or venue expectations."
+    },
+    {
+      "name": "Clarity and Foundations",
+      "definition": "Given a review, determine whether a major part of its evaluation focuses on presentation clarity, organization, notation and definitions, or on scrutiny of theoretical assumptions, proofs, and derivations."
+    },
+    {
+      "name": "Hedged Evaluation Language",
+      "definition": "Given a review text, determine whether the reviewer uses cautious, hedged, or qualified language to soften evaluative claims and signal uncertainty."
+    },
+    {
+      "name": "Recommendation Framing",
+      "definition": "Given a review text, determine whether the review presents a concise overall recommendation either near the beginning or in a nuanced closing that frames the critique or summarizes unresolved concerns."
+    },
+    {
+      "name": "Grounded Justification",
+      "definition": "Given a review text, determine whether the reviewer backs evaluations with concrete references, results, examples, or explicit reasoning rather than unsupported assertions."
+    },
+    {
+      "name": "Stance Progression",
+      "definition": "Given a review text, determine whether the reviewer clearly signals an overall stance through a balanced move from praise to substantive criticism or through an explicitly critical tone."
+    },
+    {
+      "name": "Evaluation Structure",
+      "definition": "Given a review text, determine whether it follows an explicit evaluative structure, such as a summary, separated strengths and weaknesses, numbered concerns, or a clearly signposted overall verdict."
+    }
+  ]
+}

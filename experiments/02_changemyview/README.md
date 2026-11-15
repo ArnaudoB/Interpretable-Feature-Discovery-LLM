@@ -79,8 +79,21 @@ multi-core workstation.
 | 10b | `scripts/10b_matched_k.py` | `results/matched_k/` | `fig:cmv-dimension-curve` (right), `fig:cmv-diff-dr`, Sec. `sec:cmv` | no | ~40 s (`refit`: minutes per set) |
 | 11 | `scripts/11_win_rates.py` | `results/win_rates.csv`, `win_rates_meta.json` | `tab:cmv-win-rates`, `fig:cmv-win-rates{,-full}` | no | seconds |
 | 12 | `scripts/12_contamination.py` | `results/contamination.json` | `tab:cmv-contamination`, App. `app:cmv-contamination` | no | seconds |
-| 13 | `scripts/13_paper_tables.py` | `results/tables/*.tex` (6 tables) | `tab:cmv-predictive`, `tab:cmv-predictive-2`, `tab:cmv-contamination`, `tab:cmv-win-rates`, `tab:cmv-features-p`, `tab:cmv-features-s` | no | seconds |
-| 14 | `scripts/14_paper_numbers.py` | `results/paper_numbers.json` | numbers quoted in the text | no | seconds |
+| 15 | `scripts/15_paired_tests.py` | `results/additional/paired_tests.{csv,json}` | `tab:rr-paired`, Sec. `sec:cmv-debates`, non-zero coefficients (App. `app:reb-cmv-filter`) | no | seconds |
+| 16 | `scripts/16_pooled_fits.py` | `results/additional/pooled_fits.json` | pooled feature sets (App. `app:reb-cmv-paired`) | no | ~1 min |
+| 17 | `scripts/17_length_adjusted.py` | `results/additional/length_adjusted.{csv,json}`, `figures/length_adjusted.pdf` | `fig:rr-length`, App. `app:reb-cmv-length` | no | seconds |
+| 18 | `scripts/18_reliability.py` | `results/additional/reliability.{csv,json}` | `tab:rr-reliability`, Sec. `sec:cmv-debates` | no | seconds |
+| 19 | `scripts/19_filter_controls.py` | `results/additional/filter_controls.json` | App. `app:reb-cmv-filter` | no | ~1 min |
+| 20 | `scripts/20_hypothesaes_discover.py {train,interpret,fidelity,finalize}` | `raw/hypothesaes/`, `results/hypothesaes/hypotheses.json` | HypotheSAEs hypotheses (H) | batch; `hsae` extra | h |
+| 21 | `scripts/21_hypothesaes_score.py {act,pw-cells,pw,native}` | H-act, H + PW cells (`raw/hypothesaes/cells/`), H-native | H arms | batch (`act` offline) | min |
+| 22 | `scripts/22_baselines_predict.py` | `results/{hypothesaes,lloom}/{predict.json,table2_rows.tex}` | H / L rows of `tab:cmv-predictive{,-2}`, `tab:rr-baselines-cmv` | no | ~1 min |
+| 23 | `scripts/23_baselines_matched_k.py {fits,analyse}` | `results/{hypothesaes,lloom}/matched_k.json`, `figures/cmv_matched_k_baselines.pdf` | `fig:rr-matchedk`, matched-k rows of `tab:rr-baselines-cmv` | no | ~10 min (`fits`), minutes (`analyse`) |
+| 24 | `scripts/24_hypothesaes_sensitivity.py` | `results/hypothesaes/sensitivity.json` | SAE configurations and seeds of H-act | no; `hsae` extra | minutes |
+| 25 | `scripts/25_lloom_generate.py` (LLooM environment) | `results/lloom/concepts.json` | LLooM concepts (L) | batch | h |
+| 26 | `scripts/26_lloom_score.py {cells,pw}` | L + PW cells (`raw/lloom/cells/`) | L + PW | batch | min |
+| 27 | `scripts/27_baselines_pointwise_repair.py {audit,retry}` | repaired H / L pointwise panels | (re-run only) | batch | min |
+| 13 | `scripts/13_paper_tables.py` | `results/tables/*.tex` (6 tables) | `tab:cmv-predictive`, `tab:cmv-predictive-2`, `tab:cmv-contamination`, `tab:cmv-win-rates`, `tab:cmv-features-p`, `tab:cmv-features-s` (after 22) | no | seconds |
+| 14 | `scripts/14_paper_numbers.py` | `results/paper_numbers.json` | numbers quoted in the text (runs last) | no | seconds |
 | fig | `figures/make_cmv_dimension_accuracy.py` | `figures/cmv_dimension_accuracy.pdf` | `fig:cmv-dimension-curve` | no | seconds |
 | fig | `figures/make_cmv_dimension_curve.py` | `figures/cmv_dimension_curve.pdf` | `fig:cmv-dimension-curve-full` | no | seconds |
 | fig | `figures/make_cmv_diff_grid.py` | `figures/cmv_diff_grid.pdf` | `fig:cmv-diff-dr` | no | seconds |
@@ -101,6 +114,14 @@ python scripts/10_dimensionality.py            # the slow one, ~15-20 min
 python scripts/10b_matched_k.py
 python scripts/11_win_rates.py
 python scripts/12_contamination.py
+python scripts/15_paired_tests.py
+python scripts/16_pooled_fits.py
+python scripts/17_length_adjusted.py
+python scripts/18_reliability.py
+python scripts/19_filter_controls.py
+python scripts/21_hypothesaes_score.py act
+python scripts/22_baselines_predict.py
+python scripts/23_baselines_matched_k.py analyse
 python scripts/13_paper_tables.py
 python scripts/14_paper_numbers.py
 python figures/make_cmv_dimension_accuracy.py
@@ -137,6 +158,17 @@ embeddings themselves (`08_baselines.py embeddings`) calls the embeddings API.
 `tests/test_cmv.py` and `tests/test_cmv_replay.py` (run with `pytest` from the repository root)
 check the analysis outputs and that every shipped request hits the cache.
 
+Step 24 (the SAE-sensitivity analysis of H-act) needs the `hsae` extra of `pyproject.toml` and
+loads the shipped SAE checkpoints (`./reproduce.sh baselines-sae` from the repository root).
+
+**Baselines.** HypotheSAEs (H) and LLooM (L) live in `raw/hypothesaes/` and `raw/lloom/`:
+`embeddings.npy` holds the text-embedding-3-large vectors of the 2,400 replies (the Emb. arm's
+vectors; row order = `exchanges.parquet`), `sae/` the SAE checkpoints, `matched_k/fits/` the
+matched-k fits of H + PW and L + PW, `cells/` their two pointwise scoring runs each (cloned from
+`pw_prior` / `pw_prior_rep`, registered in memory by the baseline scripts), `annotation_cache/`
+and `llm_cache.jsonl` the libraries' own response caches. `annotations/hypothesaes_reading.csv`
+is the authors' reading of the 29 hypotheses (topic or argument), counted by step 14.
+
 ## Full paid path
 
 To regenerate the cells from the corpus, run the same steps with `--in-place` and the paid
@@ -149,6 +181,11 @@ python scripts/02_judge_discovery.py submit --in-place --yes
 python scripts/02_judge_discovery.py collect --in-place
 python scripts/03_taxonomy.py run --in-place --yes
 ```
+
+The baselines are re-run with steps 20-27 (H needs the `hsae` extra; step 25 runs in the LLooM
+environment of `environment/lloom-requirements.txt`): `20 train/interpret/fidelity/finalize`,
+`21 act`, `21 pw-cells`, `21 pw submit|collect [--rep]`, `21 native submit|collect`, `25`,
+`26 cells`, `26 pw submit|collect [--rep]`, `27 retry`, about $62 at list prices.
 
 `07_score_pointwise.py retry --in-place --yes` re-requests pointwise panels that come back
 incomplete (`07_score_pointwise.py audit` lists them without calling the API). The API key is

@@ -304,8 +304,141 @@ def main() -> int:
         },
     )
 
+    record_additional(L, root)
     L.write(res / "paper_numbers.json")
     return 0
+
+
+def _r(x, nd=3):
+    """Round a float (NaN kept as None) for a stable ledger value."""
+    x = float(x)
+    return None if x != x else round(x, nd)
+
+
+def record_additional(L: Ledger, root: Path) -> None:
+    """App. app:reb-synth-extra and app:reb-synth-baselines, and the baseline rows of tab:main:
+    the outputs of steps 14-24 (results/additional/, results/hypothesaes/, results/lloom/)."""
+    add = root / "results" / "additional"
+    X = "App. app:reb-synth-extra"
+
+    inv = json.loads((add / "cache_inventory.json").read_text())
+    L.record("additional.models", X, "cached LLM responses behind Table 1: total and per model id",
+             {"total": inv["n_records"], **inv["by_model"]})
+
+    ds = json.loads((add / "dial_stability.json").read_text())
+    dist = ds["n_dials_tracked_distribution"]
+    L.record(
+        "additional.dial_stability",
+        "Sec. sec:synthetic; Table tab:rr-dials",
+        "dials tracked per bootstrap replicate with discovery re-run (count of replicates per "
+        "number of dials, mean, share of replicates tracking at least 15) for Ours (matching and "
+        "letter resampling) and Direct LLM (letter resampling)",
+        {a: {"replicates_by_n_tracked": dist[a], "mean": _r(ds["mean_dials_tracked"][a], 2),
+             "share_at_least_15": _r(sum(v for k, v in dist[a].items() if int(k) >= 15)
+                                     / sum(dist[a].values()), 2)}
+         for a in dist},
+    )
+    L.record("additional.dial_stability_per_dial", "Table tab:rr-dials",
+             "share of replicates tracking each dial (Ours matchings / Ours letters / Direct LLM)",
+             {d: [_r(v[a], 2) for a in ("ours_matchings", "ours_letters", "direct_llm_letters")]
+              for d, v in ds["per_dial_tracking_frequency"].items()})
+
+    ps = json.loads((add / "paired_scoring.json").read_text())
+    keys = ("mean", "lo", "hi", "share_stat_better")
+    L.record(
+        "additional.paired_scoring",
+        "Table tab:rr-scoring",
+        "gated model minus LLM scoring of the same 21 features over the 50 paired letter "
+        "resamples (B-C: 1 repetition, B-D: 20 repetitions): mean difference, 95% CI, share of "
+        "replicates won by the statistical arm, per metric",
+        {c: {m: [_r(ps["contrasts"][c][m][k]) for k in keys] for m in ("SF", "SM", "SR", "AF", "LK")}
+         for c in ("B-C", "B-D")},
+    )
+    L.record(
+        "additional.paired_scoring_full_pipeline",
+        "App. app:reb-synth-extra",
+        "full pipeline re-filtered per replicate (arm A) minus LLM scoring of 21 or 32 features: "
+        "mean Attrib. difference, mean K of arm A, mean degree of the gated arms",
+        {"AF": {c: _r(ps["contrasts"][c]["AF"]["mean"], 2) for c in ("A-C", "A-D", "A-E", "A-F")},
+         "K_A": _r(ps["replicate_means"]["A"]["K"], 1),
+         "mean_degree": _r(ps["mean_degree_gated_arms"], 1)},
+    )
+
+    ff = json.loads((add / "frequency_filter.json").read_text())
+    ov = ff["Freq21_intersect_kept21"]
+    L.record(
+        "additional.frequency_filter",
+        "Table tab:rr-freq",
+        "Freq21 (21 most-cited features) versus the kappa/rho-kept 21: overlap, swapped features, "
+        "and the scorecards of Freq21 under both scorings",
+        {"overlap": ov["n"], "Freq21_only": ov["Freq21_only"], "kept21_only": ov["kept21_only"],
+         "scorecards": {k: {m: _r(v[m]) for m in ("SF", "SM", "SR", "AF", "LK")}
+                        for k, v in ff["scorecards"].items()}},
+    )
+
+    bc = json.loads((add / "budget_curve.json").read_text())["per_d"]
+    L.record(
+        "additional.budget_curve",
+        "Table tab:rr-budget",
+        "recovery against the number d of matchings (mean over 20 draws; [min, max] for K and "
+        "Tracked): cost, K, Tracked (of 16), Stat.R., Sem.R., Attrib., LK",
+        {d: {"cost": _r(v["USD"]["mean"], 2),
+             "K": [_r(v["K"]["mean"], 1), _r(v["K"]["min"], 0), _r(v["K"]["max"], 0)],
+             "tracked": [_r(v["tracked_of_16"]["mean"], 1), _r(v["tracked_of_16"]["min"], 0),
+                         _r(v["tracked_of_16"]["max"], 0)],
+             "SM": _r(v["SM"]["mean"], 2), "SR": _r(v["SR"]["mean"], 2),
+             "AF": None if v["AF"]["mean"] is None else _r(v["AF"]["mean"]),
+             "LK": None if v["LK"]["mean"] is None else _r(v["LK"]["mean"])}
+         for d, v in bc.items()},
+    )
+
+    # ---- HypotheSAEs and LLooM (Table 1 "Other" rows, tab:rr-baselines-synth) ---------- #
+    def row(a):
+        m, c = a["metrics"], a["cost"]["usd_paper"]
+        return {"cost": _r(c, 2), "K": int(m["K"]), **{k: _r(m[k]) for k in ("SF", "SM", "SR", "AF", "LK")}}
+
+    hs = json.loads((root / "results/hypothesaes/scorecard.json").read_text())
+    L.record(
+        "baselines.hypothesaes",
+        "Table tab:main; Table tab:rr-baselines-synth",
+        "HypotheSAEs without label-based selection: own binary scorer (Table 1 row), our LLM "
+        "scorer, SAE activations",
+        {a: row(v) for a, v in hs["arms"].items()},
+    )
+    reading = pd.read_csv(root / "annotations/hypothesaes_reading.csv", comment="#")
+    L.record(
+        "baselines.hypothesaes_details",
+        "App. app:reb-synth-baselines",
+        "median fidelity F1 of the kept interpretations; dials tracked; template-dominated "
+        "features per scoring; authors' reading of the hypotheses (signature names, fixed "
+        "openings or salutations)",
+        {"median_fidelity_f1": _r(hs["median_fidelity_f1"], 2),
+         "tracked": hs["arms"]["H-native"]["tracked"],
+         "template_dominated": {a: v["template_diagnostic"]["n_template_dominated"]
+                                for a, v in hs["arms"].items()},
+         "reading": reading.reading.value_counts().to_dict()},
+    )
+    sens = json.loads((root / "results/hypothesaes/sensitivity.json").read_text())
+    L.record(
+        "baselines.hypothesaes_sensitivity",
+        "App. app:reb-synth-baselines",
+        "Tracked of the SAE activations under five SAE seeds, M in {16, 32, 64}, and paragraph "
+        "chunks",
+        {"seeds_SF": [_r(sens["seed_summary"]["SF"]["min"]), _r(sens["seed_summary"]["SF"]["max"])],
+         "configs_SF": {k: _r(v["SF"]) for k, v in sens["configs"].items()},
+         "chunked_SF": _r(sens["chunked_max"]["SF"])},
+    )
+    ll = json.loads((root / "results/lloom/scorecard.json").read_text())
+    nat = ll["arms"]["L-native [primary]"]
+    L.record(
+        "baselines.lloom",
+        "Table tab:main; Table tab:rr-baselines-synth",
+        "LLooM: own scorer (Table 1 row), our LLM scorer, and our LLM scorer on generation seeds "
+        "1, 2 and without seed term; concepts generated and selected",
+        {**{a: row(v) for a, v in ll["arms"].items()},
+         "n_generated": nat["n_generated"], "n_selected": int(nat["metrics"]["K"]),
+         "seed_range_SF": [_r(x) for x in ll["seed_range"]["SF"]]},
+    )
 
 
 if __name__ == "__main__":

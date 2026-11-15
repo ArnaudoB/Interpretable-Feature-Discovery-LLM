@@ -1,0 +1,11 @@
+{
+  "n_ok": 1481,
+  "n_failed": 0,
+  "failed": [],
+  "n_retried_ok": 2,
+  "served_models": [
+    "claude-haiku-5-5"
+  ],
+  "usd_real": 2.647331999999999,
+  "usd_paper": 2.647331999999999
+}

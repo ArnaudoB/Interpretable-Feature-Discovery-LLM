@@ -1,0 +1,14 @@
+{
+  "usage": {
+    "requests": 200,
+    "input_tokens": 320112,
+    "output_tokens": 82933,
+    "usd_real": 0.30664125,
+    "usd_paper": 0.122947
+  },
+  "n_specs": 200,
+  "n_present": 200,
+  "partial_panels": 0,
+  "partial_panels_strict_names": 0,
+  "names_canonicalized": 0
+}

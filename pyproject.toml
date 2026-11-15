@@ -22,6 +22,14 @@ dependencies = [
 judges = ["anthropic==0.105.2", "google-genai==2.22.0"]
 # Rebuilding the POS baseline of Experiment 2 from raw text (then: python -m spacy download en_core_web_sm).
 baselines = ["spacy==3.8.14"]
+# Token counting of the trace condensation (Experiment 5, step 01).
+traces = ["tiktoken==0.14.0"]
+# Fetching the ICLR papers and reviews and re-generating the AI reviews (Experiment 4).
+reviews = ["openreview-py==2.2.2", "pymupdf==2.1", "anthropic==0.105.2", "tiktoken==0.14.0"]
+# The HypotheSAEs baseline (Experiments 1, 2, 4): SAE training, the SAE-sensitivity steps and
+# re-running its annotation. Install CPU torch first:
+#   pip install torch==2.12.0 --index-url https://download.pytorch.org/whl/cpu
+hsae = ["hypothesaes==2.0.1", "torch==2.12.0"]
 dev = ["pytest==9.0.3", "ruff==0.16.9"]
 
 [build-system]

@@ -1,0 +1,382 @@
+{
+  "provenance": {
+    "library": "text_lloom",
+    "version": "0.8.2.1",
+    "source": "PyPI text_lloom==0.8.2.1 (GitHub HEAD 8252533, 2025-06-04)",
+    "openai_sdk": "1.109.1",
+    "distill_model": "gpt-5.4-mini-2026-03-17",
+    "score_model": "gpt-5.4-mini-2026-03-17",
+    "synth_model": "gpt-5.4-2026-03-05",
+    "cluster_model": "text-embedding-3-large",
+    "reasoning_effort": {
+      "gpt-5.4-mini-2026-03-17": "none",
+      "gpt-5.4-2026-03-05": "high"
+    },
+    "temperature_dropped": {
+      "gpt-5.4-2026-03-05": "Error code: 400 - Unsupported value: 'temperature' does not support 0 with this model. Only the default (1) value is supported."
+    }
+  },
+  "run": "seed1",
+  "seed_term": "qualifications and qualities that make the cover letter a stronger application for the advertised software-engineering security role",
+  "random_seed": 1,
+  "params": {
+    "filter_n_quotes": 11,
+    "summ_n_bullets": 8,
+    "synth_n_concepts": 6
+  },
+  "gen_error": null,
+  "n_synth_completed": 1,
+  "llm_failures": 0,
+  "cache_hits": 400,
+  "n_synth": 1,
+  "documents": {
+    "source": "results/letters.parquet",
+    "n": 200
+  },
+  "selection": {
+    "n_generated": 29,
+    "max_concepts": 21,
+    "n_selected": 12,
+    "random_fallback_fired": false
+  },
+  "n_selected": 12,
+  "concepts": [
+    {
+      "id": "1d693bc2-c0b6-4bf2-8d15-8a54020acb73",
+      "name": "Vulnerability Triage Automation",
+      "inclusion_prompt": "Determine whether the text shows hands-on experience automating vulnerability triage, report routing, security queues, or related security workflows that would directly strengthen fit for a software-engineering security role.",
+      "example_ids": [
+        "L0026",
+        "L0171"
+      ],
+      "selected": false
+    },
+    {
+      "id": "0085edc8-454e-4108-b70b-46bfdca93341",
+      "name": "Doctoral CS Training",
+      "inclusion_prompt": "Determine whether the text highlights a PhD, doctorate, or other doctoral-level computer science education that signals advanced technical depth for a software-security engineering role.",
+      "example_ids": [
+        "L0088",
+        "L0199"
+      ],
+      "selected": false
+    },
+    {
+      "id": "4c8a546f-c10f-424c-b89c-1b9147049844",
+      "name": "Master's CS Education",
+      "inclusion_prompt": "Determine whether the text emphasizes a master's degree in computer science or equivalent graduate training that strengthens the candidate's qualifications for software-security engineering work.",
+      "example_ids": [
+        "L0087",
+        "L0073"
+      ],
+      "selected": false
+    },
+    {
+      "id": "89ae79a8-5939-4366-aa0e-83f5e8f9d912",
+      "name": "Bachelor's CS Foundation",
+      "inclusion_prompt": "Determine whether the text presents a bachelor's degree in computer science as a core credential showing relevant academic preparation for the role.",
+      "example_ids": [
+        "L0044",
+        "L0078"
+      ],
+      "selected": false
+    },
+    {
+      "id": "1c9f0c60-fba0-4b86-8fd1-a4f698159e35",
+      "name": "Top University Pedigree",
+      "inclusion_prompt": "Determine whether the text highlights education from a highly regarded computer science institution such as MIT, Stanford, Berkeley, or Princeton as a signal of rigor and credibility.",
+      "example_ids": [
+        "L0074",
+        "L0014"
+      ],
+      "selected": false
+    },
+    {
+      "id": "20952f76-c2fc-4863-8918-4672fa21abea",
+      "name": "Industry Engineering Experience",
+      "inclusion_prompt": "Determine whether the text combines academic background with hands-on industry, production, or big-tech experience that makes the applicant more immediately effective in a software-security role.",
+      "example_ids": [
+        "L0008",
+        "L0118"
+      ],
+      "selected": false
+    },
+    {
+      "id": "9afe5dba-a305-4b36-96fc-fd8e828403b4",
+      "name": "Multi-Year Experience",
+      "inclusion_prompt": "Determine whether the text explicitly states a clear duration of relevant experience in software engineering, software development, backend engineering, or production systems work.",
+      "example_ids": [
+        "L0147",
+        "L0185"
+      ],
+      "selected": false
+    },
+    {
+      "id": "bc14c24d-c793-4863-9e2a-7c5298ab281d",
+      "name": "Software Engineering Foundation",
+      "inclusion_prompt": "Determine whether the text highlights direct professional experience in software engineering or software development as a core qualification.",
+      "example_ids": [
+        "L0037",
+        "L0195"
+      ],
+      "selected": false
+    },
+    {
+      "id": "c1cd166b-1327-47a7-b5cc-fa82e19db7f6",
+      "name": "Backend Services Expertise",
+      "inclusion_prompt": "Determine whether the text emphasizes backend or service-side engineering experience that would transfer well to security-focused platform work.",
+      "example_ids": [
+        "L0068",
+        "L0128"
+      ],
+      "selected": true
+    },
+    {
+      "id": "fd744992-2d9a-40c8-8023-eac19a37bb6a",
+      "name": "Top Tech Experience",
+      "inclusion_prompt": "Determine whether the text cites engineering experience at a well-known technology company or similarly demanding production environment.",
+      "example_ids": [
+        "L0121",
+        "L0170"
+      ],
+      "selected": false
+    },
+    {
+      "id": "03ee5cef-93cb-412c-a50f-379c8bfe302d",
+      "name": "Security Reliability Focus",
+      "inclusion_prompt": "Determine whether the text highlights security-related work or operating reliable, high-stakes production systems relevant to a software-engineering security role.",
+      "example_ids": [
+        "L0162",
+        "L0174"
+      ],
+      "selected": false
+    },
+    {
+      "id": "ece5f0c2-b5be-409e-8442-f6440ff02d74",
+      "name": "Production AI Delivery",
+      "inclusion_prompt": "Determine whether the text shows hands-on experience shipping AI or LLM features in production, including integration, evaluation, hardening, or responsible deployment.",
+      "example_ids": [
+        "L0001",
+        "L0197"
+      ],
+      "selected": true
+    },
+    {
+      "id": "e8e42cd8-46ca-4808-a1fe-7bbfa036e8b6",
+      "name": "Secure Agentic Design",
+      "inclusion_prompt": "Determine whether the text emphasizes designing autonomous or agentic systems with guardrails, supervision, governance, clear contracts, or auditable actions to keep behavior safe and bounded.",
+      "example_ids": [
+        "L0046",
+        "L0174"
+      ],
+      "selected": false
+    },
+    {
+      "id": "a701a53c-02ab-49f6-bad4-d7156234207a",
+      "name": "Automation Tooling Experience",
+      "inclusion_prompt": "Determine whether the text shows strong experience with Python-driven automation, internal tooling, or operational tooling that improves engineering workflows.",
+      "example_ids": [
+        "L0071",
+        "L0188"
+      ],
+      "selected": false
+    },
+    {
+      "id": "340a9cf2-e811-4b05-a5e5-b7be40851e16",
+      "name": "Open-Source Stewardship",
+      "inclusion_prompt": "Determine whether the text shows meaningful open-source ownership through maintaining projects, upstreaming fixes, managing releases, or leading contributor collaboration in ways that signal engineering maturity.",
+      "example_ids": [
+        "L0162",
+        "L0151"
+      ],
+      "selected": true
+    },
+    {
+      "id": "42778f08-cd9a-4fd7-885f-cce282091342",
+      "name": "Distributed Systems Depth",
+      "inclusion_prompt": "Determine whether the text describes building resilient distributed systems such as replicated services, consensus-backed components, failover mechanisms, or other fault-tolerant infrastructure relevant to secure software engineering.",
+      "example_ids": [
+        "L0168",
+        "L0112"
+      ],
+      "selected": true
+    },
+    {
+      "id": "07fc50c5-e1c0-407c-a629-7d5d060b3e45",
+      "name": "OSCP Practical Skills",
+      "inclusion_prompt": "Determine whether the text cites OSCP or a similar hands-on offensive-security credential as evidence of practical exploitation, penetration-testing ability, or real-world security rigor.",
+      "example_ids": [
+        "L0081",
+        "L0175"
+      ],
+      "selected": false
+    },
+    {
+      "id": "913fbcdc-21c9-40a8-8aab-7a4d7b22255e",
+      "name": "Security+ Foundations",
+      "inclusion_prompt": "Determine whether the text mentions Security+ or a similar foundational certification that demonstrates baseline security knowledge and credibility for security-focused engineering work.",
+      "example_ids": [
+        "L0011",
+        "L0127"
+      ],
+      "selected": false
+    },
+    {
+      "id": "dbde6b19-3fba-42b6-a65a-f405f12f328c",
+      "name": "Personal Project Drive",
+      "inclusion_prompt": "Determine whether the text emphasizes self-directed initiative through substantial side projects, personal software, or independently built tools that make the candidate a stronger security-engineering applicant.",
+      "example_ids": [
+        "L0090",
+        "L0190"
+      ],
+      "selected": true
+    },
+    {
+      "id": "19f0828f-210c-456f-8741-13d0aa598de0",
+      "name": "Security Assessment Depth",
+      "inclusion_prompt": "Determine whether the text shows hands-on experience with security assessments such as threat modeling, code review, vulnerability analysis, remediation, or fix validation in real software systems.",
+      "example_ids": [
+        "L0131",
+        "L0006"
+      ],
+      "selected": true
+    },
+    {
+      "id": "c69f8c95-1533-48f1-8aff-45fbbdc78605",
+      "name": "Foundational Systems Leverage",
+      "inclusion_prompt": "Determine whether the text highlights work on foundational infrastructure or internal platforms where security improvements create broad downstream impact across the organization.",
+      "example_ids": [
+        "L0133",
+        "L0199"
+      ],
+      "selected": true
+    },
+    {
+      "id": "328b6574-61da-4246-ae5c-052858e383ea",
+      "name": "Embedded Secure Development",
+      "inclusion_prompt": "Determine whether the text describes integrating security into the development lifecycle through secure defaults, workflow improvements, or developer-friendly practices that reduce friction.",
+      "example_ids": [
+        "L0135",
+        "L0154"
+      ],
+      "selected": true
+    },
+    {
+      "id": "198c3bd1-f3be-4caf-9dd5-8afe37dfce24",
+      "name": "Role Mission Alignment",
+      "inclusion_prompt": "Determine whether the text shows strong motivation for this specific security engineering role through explicit mission fit, career alignment, or enthusiasm for the team\u2019s mandate.",
+      "example_ids": [
+        "L0192",
+        "L0065"
+      ],
+      "selected": false
+    },
+    {
+      "id": "0b113db7-6bcb-477b-a5fb-c50f3a079b67",
+      "name": "Production Ownership",
+      "inclusion_prompt": "Determine whether the text shows experience shipping, operating, and taking responsibility for production services or systems in a real-world environment.",
+      "example_ids": [
+        "L0186",
+        "L0098",
+        "L0191",
+        "L0197"
+      ],
+      "selected": true
+    },
+    {
+      "id": "54e15f53-52f4-4c4f-93ec-e33c08a214a9",
+      "name": "Go Language Breadth",
+      "inclusion_prompt": "Determine whether the text demonstrates strong Go expertise plus fluency in Python or other languages relevant to backend or security engineering.",
+      "example_ids": [
+        "L0041",
+        "L0190",
+        "L0154",
+        "L0194"
+      ],
+      "selected": false
+    },
+    {
+      "id": "97c5aaf3-2b93-4056-8f88-58fb0808d447",
+      "name": "Offensive Security Mindset",
+      "inclusion_prompt": "Determine whether the text shows attacker-oriented security intuition through CTFs, offensive practice, or broader adversarial thinking.",
+      "example_ids": [
+        "L0024",
+        "L0070",
+        "L0188",
+        "L0197"
+      ],
+      "selected": true
+    },
+    {
+      "id": "ab5ee96f-5521-4bf1-9ac7-42758077b432",
+      "name": "Security Workflow Automation",
+      "inclusion_prompt": "Determine whether the text highlights building scalable tools or automation that streamline security workflows and extend security engineering impact.",
+      "example_ids": [
+        "L0125",
+        "L0116",
+        "L0161",
+        "L0100"
+      ],
+      "selected": true
+    },
+    {
+      "id": "8712f154-4d8a-45a9-bf82-90809711e3f8",
+      "name": "CS Problem Solving",
+      "inclusion_prompt": "Determine whether the text demonstrates strong computer science grounding through algorithms, data structures, optimization, or systems-oriented problem solving.",
+      "example_ids": [
+        "L0125",
+        "L0163",
+        "L0092",
+        "L0045"
+      ],
+      "selected": false
+    },
+    {
+      "id": "5571f1ec-e72b-4c1c-a7a5-3ed7d98d8b1c",
+      "name": "Reliability Engineering",
+      "inclusion_prompt": "Determine whether the text shows reliability-focused engineering through testing, maintenance, robust system design, and learning from failures.",
+      "example_ids": [
+        "L0178",
+        "L0040",
+        "L0130",
+        "L0198"
+      ],
+      "selected": true
+    }
+  ],
+  "retries": 0,
+  "failures": 0,
+  "cost": {
+    "step": "gen_seed1",
+    "usd_real": 0.21599328,
+    "usd_paper": 0.16108851499999996,
+    "cap_usd": 2.25,
+    "estimate_usd": 1.5,
+    "blocked_calls": 0,
+    "by_model": [
+      {
+        "model": "text-embedding-3-large",
+        "transport": "sync",
+        "requests": 1,
+        "input_tokens": 10381,
+        "cached_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "usd_real": 0.00134953,
+        "usd_paper": 0.000674765
+      },
+      {
+        "model": "gpt-5.4-2026-03-05",
+        "transport": "batch",
+        "requests": 9,
+        "input_tokens": 41563,
+        "cached_tokens": 0,
+        "output_tokens": 21692,
+        "reasoning_tokens": 18770,
+        "usd_real": 0.21464375000000002,
+        "usd_paper": 0.16041374999999997
+      }
+    ]
+  },
+  "n_batches": 4
+}

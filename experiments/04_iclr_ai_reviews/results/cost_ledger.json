@@ -1,0 +1,51 @@
+{
+  "basis": "list prices; OpenAI and Anthropic Batch at half price; Jev input tokens only",
+  "parts": {
+    "main": {
+      "label": "the experiment on the training version (generation, discovery, every feature set but P, validation, baselines)",
+      "usd_real": 47.63608031599972,
+      "sources": {
+        "HypotheSAEs": 11.386279375,
+        "Jev scores of D with a second wording of the template, on the 150 validation reviews": 0.038265444,
+        "Jev scores of the fixed-count P on the 2,962 reviews": 0.45122406000000004,
+        "LLooM": 0.832916825,
+        "P elicited with a fixed count of 16 dimensions (5 draws)": 0.2445175,
+        "cell discovery": 11.473413749999983,
+        "cell generation": 13.25630999999999,
+        "cell jev_D": 0.7862440320000017,
+        "cell jev_H": 1.7003646239999968,
+        "cell jev_L": 0.3061689959999995,
+        "cell pw_valid_A": 0.4478565000000001,
+        "cell pw_valid_B": 0.41143350000000006,
+        "cell taxonomy": 3.9646950000000003,
+        "cell zeroshot_paired": 1.1088543749999977,
+        "cell zeroshot_single": 0.6491186249999996,
+        "text-embedding-3-large vectors of the 2,962 reviews and of the other human reviews of the same papers": 0.57841771
+      }
+    },
+    "versions": {
+      "label": "the three additional versions (generation, Jev scores, zero-shot, embeddings)",
+      "usd_real": 25.317635304999726,
+      "sources": {
+        "Jev scores of D on the 74 reviews of the generation-style smoke (15 training papers)": 0.020102418,
+        "Jev scores of the fixed-count P on the three additional versions": 0.693437976,
+        "cell generation_gpt_voice": 10.028206874999984,
+        "cell generation_haiku_g1": 2.647331999999999,
+        "cell generation_haiku_voice": 2.785395850000002,
+        "cell jev_styles": 4.238972136000005,
+        "cell zeroshot_paired": 3.4643212499999967,
+        "cell zeroshot_single": 1.0682182500000001,
+        "text-embedding-3-large vectors of the three additional versions' reviews": 0.37164854999999997
+      }
+    },
+    "P": {
+      "label": "eliciting P and scoring it on every version",
+      "usd_real": 1.9500943759999998,
+      "sources": {
+        "cell jev_P": 1.2485393759999979,
+        "cell prior": 0.701555
+      }
+    }
+  },
+  "total_usd_real": 74.90380999699944
+}

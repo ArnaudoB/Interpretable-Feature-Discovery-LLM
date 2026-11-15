@@ -1,0 +1,42 @@
+# Experiment 5 -- discovering failure modes of LLM multi-agent systems (MAST traces).
+
+sources:                      # pinned upstream revisions; files and SHA-256 in raw/mast/MANIFEST.json
+  mast_github:
+    repo: multi-agent-systems-failure-taxonomy/MAST
+    commit: a70542e541b2104ef8fcd785778179e173fb8d70
+  swebench:
+    repo: swe-bench/experiments
+    commit: ac9138ac3a6f874a28dcdb8cdda4767a7ca805b2
+
+items:
+  id_seed: 42                 # opaque item ids t000.. ordered by sha256(seed:framework:instance_id)
+  task_max_words: 600
+  block_max_chars: 4000       # a longer message keeps its first block_head and last block_tail chars
+  block_head: 2400
+  block_tail: 800
+  cap_tokens: 24000           # on the condensed trajectory
+  cap_keep: 0.45              # past the cap: the first and last cap_keep * cap_tokens tokens
+  tokenizer: o200k_base
+
+graph:
+  degree: 40                  # comparisons per trace: n * degree / 2 pairs
+  block: 20                   # exact regularity is restored after every block of 20 matchings
+  seed: 42
+
+judge:
+  comparative_model: gpt-5.4-mini-2026-03-17
+  judge_effort: none
+  max_out_comparative: 3000
+  smoke_frac: 0.01            # `smoke`: a seeded 1% of the comparisons, realtime
+  smoke_seed: 0
+  chunk_size: 500             # requests per batch in `run`
+  max_overspend_ratio: 1.5    # `run` stops when realized spend exceeds 1.5 x the estimate
+
+taxonomy:
+  reasoning_model: gpt-5.4-2026-03-05
+  effort: high
+  min_cite: 2                 # dimensions cited at least twice are listed
+  max_out_annotated: 60000    # output cap of the taxonomy call on the 54 annotated traces
+  max_out_all: 128000         # ... on all 249 traces (the answer lists 2,290 dimensions)
+  max_out_placement: 60000    # the placement call of step 06
+  timeout_s: 5400

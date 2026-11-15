@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}X r l c@{}}
+\toprule
+Researchers' category & Flags & Closest discovered feature (54 traces) & Match \\
+\midrule
+Evaluator agent fails to be critical          & 19 & Verification Fidelity        & \cmark$^{*}$ \\
+No attempt to verify outcome                  & 17 & Verification Follow-Through  & \cmark \\
+Trajectory restart                            & 13 & Convergence and Completion   & \cmark$^{*}$ \\
+Invented content                              &  9 & Evidence Grounding           & \cmark$^{*}$ \\
+Fail to detect ambiguities/contradictions     &  9 & Problem Interpretation       & \cmark$^{*}$ \\
+Derailing from task objectives                &  8 & Execution Focus              & \cmark \\
+Proceed with incorrect assumptions            &  7 & Unsupported Assumptions      & \cmark \\
+Step repetition                               &  7 & Convergence and Completion   & \cmark$^{*}$ \\
+Misalignment between thoughts and response    &  2 & Reasoning Coherence          & \cmark$^{*}$ \\
+Poor adherence to specified constraints       &  1 & Output Format and Exactness  & \cmark \\
+Claiming that a task is done while it is not  &  1 & Unsupported Closure          & \cmark \\
+Discontinued reasoning                        &  1 & Convergence and Completion   & \cmark$^{*}$ \\
+\midrule
+\multicolumn{4}{@{}p{\linewidth}@{}}{\xmark: Blurring role(s) (4 flags), Withholding relevant information (4), Fail to elicit clarification (4), Ignoring good suggestions from other agent (2).} \\
+\multicolumn{4}{@{}p{\linewidth}@{}}{\emph{Our features with no MAST category:} Quantitative Modeling, Diagnostic Accuracy, Localization and Targeting, Codebase Grounding, Fix Alignment, Calculation Accuracy, Edit Quality, Result Interpretation, Environment and Tool Hygiene, State Tracking.} \\
+\bottomrule
+\end{tabularx}
+\caption{MAST researchers' failure categories on the 54 annotated traces, and the closest features our method discovers on the same traces without labels (taxonomy features only, not unplaced single dimensions). \cmark: same failure; \cmark$^{*}$: partial (our feature is broader, including when it is the closest for several categories, or does not blame a specific agent); \xmark: none. Flags: traces on which the category was ticked. Matches assessed by the authors.}
+\label{tab:mast-match}
+\end{table}

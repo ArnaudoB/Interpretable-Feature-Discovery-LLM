@@ -1,0 +1,157 @@
+{
+  "arms": {
+    "ours_matchings": "Ours (matching resampling, 08b)",
+    "ours_letters": "Ours (letter resampling, 08d)",
+    "direct_llm_letters": "Direct LLM (letter resampling, 08)"
+  },
+  "tau": 0.4,
+  "sanity_gate": {
+    "ours_matchings": {
+      "n_replicates": 49,
+      "n_shipped": 49,
+      "mismatches": {},
+      "passed": true
+    },
+    "ours_letters": {
+      "n_replicates": 50,
+      "n_shipped": 50,
+      "mismatches": {},
+      "passed": true
+    },
+    "direct_llm_letters": {
+      "n_replicates": 50,
+      "n_shipped": 50,
+      "mismatches": {},
+      "passed": true
+    }
+  },
+  "n_dials_tracked_distribution": {
+    "ours_matchings": {
+      "15": 37,
+      "14": 12
+    },
+    "ours_letters": {
+      "16": 3,
+      "15": 35,
+      "14": 11,
+      "13": 1
+    },
+    "direct_llm_letters": {
+      "14": 8,
+      "13": 19,
+      "12": 19,
+      "11": 3,
+      "10": 1
+    }
+  },
+  "share_replicates_16_of_16": {
+    "ours_matchings": 0.0,
+    "ours_letters": 0.06,
+    "direct_llm_letters": 0.0
+  },
+  "mean_dials_tracked": {
+    "ours_matchings": 14.755102040816327,
+    "ours_letters": 14.8,
+    "direct_llm_letters": 12.6
+  },
+  "direct_llm_full_run_missed_dials": {
+    "employer_prestige": {
+      "ours_matchings": 0.0,
+      "ours_letters": 0.08,
+      "direct_llm_letters": 0.0
+    },
+    "n_languages": {
+      "ours_matchings": 1.0,
+      "ours_letters": 1.0,
+      "direct_llm_letters": 0.18
+    },
+    "school_prestige": {
+      "ours_matchings": 0.9591836734693877,
+      "ours_letters": 0.86,
+      "direct_llm_letters": 0.0
+    }
+  },
+  "per_dial_tracking_frequency": {
+    "ctf": {
+      "ours_matchings": 0.7959183673469388,
+      "ours_letters": 0.88,
+      "direct_llm_letters": 0.98
+    },
+    "education": {
+      "ours_matchings": 1.0,
+      "ours_letters": 1.0,
+      "direct_llm_letters": 0.98
+    },
+    "employer_prestige": {
+      "ours_matchings": 0.0,
+      "ours_letters": 0.08,
+      "direct_llm_letters": 0.0
+    },
+    "experience": {
+      "ours_matchings": 1.0,
+      "ours_letters": 1.0,
+      "direct_llm_letters": 0.94
+    },
+    "n_languages": {
+      "ours_matchings": 1.0,
+      "ours_letters": 1.0,
+      "direct_llm_letters": 0.18
+    },
+    "n_launches": {
+      "ours_matchings": 1.0,
+      "ours_letters": 1.0,
+      "direct_llm_letters": 0.52
+    },
+    "open_source": {
+      "ours_matchings": 1.0,
+      "ours_letters": 0.98,
+      "direct_llm_letters": 1.0
+    },
+    "school_prestige": {
+      "ours_matchings": 0.9591836734693877,
+      "ours_letters": 0.86,
+      "direct_llm_letters": 0.0
+    },
+    "security_cert": {
+      "ours_matchings": 1.0,
+      "ours_letters": 1.0,
+      "direct_llm_letters": 1.0
+    },
+    "side_project": {
+      "ours_matchings": 1.0,
+      "ours_letters": 1.0,
+      "direct_llm_letters": 1.0
+    },
+    "skill_agentic_tooling_design": {
+      "ours_matchings": 1.0,
+      "ours_letters": 1.0,
+      "direct_llm_letters": 1.0
+    },
+    "skill_ai_agents_experience": {
+      "ours_matchings": 1.0,
+      "ours_letters": 1.0,
+      "direct_llm_letters": 1.0
+    },
+    "skill_dsa_depth": {
+      "ours_matchings": 1.0,
+      "ours_letters": 1.0,
+      "direct_llm_letters": 1.0
+    },
+    "skill_python": {
+      "ours_matchings": 1.0,
+      "ours_letters": 1.0,
+      "direct_llm_letters": 1.0
+    },
+    "skill_security_assessments": {
+      "ours_matchings": 1.0,
+      "ours_letters": 1.0,
+      "direct_llm_letters": 1.0
+    },
+    "skill_vuln_triage_automation": {
+      "ours_matchings": 1.0,
+      "ours_letters": 1.0,
+      "direct_llm_letters": 1.0
+    }
+  },
+  "note": "08b keeps its shipped kept>=16 guard (all 49 replicates pass it); 08d skips replicates with <2 kept criteria (none in the shipped run)"
+}

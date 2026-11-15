@@ -1,0 +1,68 @@
+{
+  "description": "Token usage of the API calls whose responses are not in raw/cells: the embedding requests (their vectors are in raw/embed_cache) and the calls whose outputs no reported number reads. Step 16 prices them with the same tables as the cached calls and adds them to the cost ledger.",
+  "calls": [
+    {
+      "part": "main",
+      "what": "P elicited with a fixed count of 16 dimensions (5 draws)",
+      "model": "gpt-5.4-2026-03-05",
+      "source": "realtime",
+      "n_calls": 5,
+      "input_tokens": 1315,
+      "output_tokens": 16082
+    },
+    {
+      "part": "main",
+      "what": "Jev scores of the fixed-count P on the 2,962 reviews",
+      "model": "jev-1.13.0",
+      "source": "realtime",
+      "n_calls": 2962,
+      "input_tokens": 10743430,
+      "output_tokens": 770120
+    },
+    {
+      "part": "main",
+      "what": "Jev scores of D with a second wording of the template, on the 150 validation reviews",
+      "model": "jev-1.13.0",
+      "source": "realtime",
+      "n_calls": 150,
+      "input_tokens": 911082,
+      "output_tokens": 72600
+    },
+    {
+      "part": "versions",
+      "what": "Jev scores of D on the 74 reviews of the generation-style smoke (15 training papers)",
+      "model": "jev-1.13.0",
+      "source": "realtime",
+      "n_calls": 74,
+      "input_tokens": 478629,
+      "output_tokens": 35816
+    },
+    {
+      "part": "versions",
+      "what": "Jev scores of the fixed-count P on the three additional versions",
+      "model": "jev-1.13.0",
+      "source": "realtime",
+      "n_calls": 4443,
+      "input_tokens": 16510428,
+      "output_tokens": 1155180
+    },
+    {
+      "part": "main",
+      "what": "text-embedding-3-large vectors of the 2,962 reviews and of the other human reviews of the same papers",
+      "model": "text-embedding-3-large",
+      "source": "embeddings",
+      "n_calls": null,
+      "input_tokens": 4449367,
+      "output_tokens": 0
+    },
+    {
+      "part": "versions",
+      "what": "text-embedding-3-large vectors of the three additional versions' reviews",
+      "model": "text-embedding-3-large",
+      "source": "embeddings",
+      "n_calls": null,
+      "input_tokens": 2858835,
+      "output_tokens": 0
+    }
+  ]
+}

@@ -1,0 +1,808 @@
+{
+  "summary": {
+    "counts": [
+      18,
+      19,
+      17,
+      18,
+      18,
+      18,
+      19,
+      20,
+      20,
+      18
+    ],
+    "mean": 18.5,
+    "sd": 0.97182531580755,
+    "median": 18.0,
+    "min": 17,
+    "max": 20,
+    "shared_names_with_draw0": [
+      18,
+      0,
+      3,
+      2,
+      1,
+      1,
+      3,
+      2,
+      5,
+      1
+    ],
+    "usd_real": 0.701555,
+    "output_tokens": [
+      3161,
+      6239,
+      5552,
+      3038,
+      5359,
+      4733,
+      5613,
+      3967,
+      4529,
+      4081
+    ]
+  },
+  "draws": [
+    [
+      {
+        "name": "Paper grounded specificity",
+        "definition": "Measures how tightly the review's claims are anchored to concrete elements of the manuscript, such as particular methods, experiments, assumptions, tables, or sections."
+      },
+      {
+        "name": "Technical penetration",
+        "definition": "Measures how far the review engages with the paper's core technical ideas and failure modes rather than staying at a surface summary level."
+      },
+      {
+        "name": "Factual fidelity",
+        "definition": "Measures how accurately the review represents what the paper actually does, claims, and reports, without invented or distorted details."
+      },
+      {
+        "name": "Evaluative density",
+        "definition": "Measures the extent to which the text spends its space on judgment and analysis rather than on neutral paraphrase of the paper."
+      },
+      {
+        "name": "Actionable feedback",
+        "definition": "Measures how often criticisms are paired with specific, feasible suggestions for revision, analysis, or clarification."
+      },
+      {
+        "name": "Original insight",
+        "definition": "Measures the extent to which the review raises non-obvious concerns, connections, or perspectives beyond generic checklist items."
+      },
+      {
+        "name": "Venue context awareness",
+        "definition": "Measures how much the review reflects field norms, prior literature, benchmark conventions, or conference specific evaluation standards."
+      },
+      {
+        "name": "Experiential grounding",
+        "definition": "Measures the extent to which comments draw on practical know-how about implementing, evaluating, or comparing methods in the area."
+      },
+      {
+        "name": "Jargon precision",
+        "definition": "Measures how precisely and naturally technical terminology is used, as opposed to broad or buzzword like deployment."
+      },
+      {
+        "name": "Template formulaicity",
+        "definition": "Measures how strongly the review follows stock phrasing and a generic review template rather than a reviewer specific structure."
+      },
+      {
+        "name": "Linguistic uniformity",
+        "definition": "Measures how unusually smooth, polished, and stylistically even the prose is from start to finish."
+      },
+      {
+        "name": "Redundant restatement",
+        "definition": "Measures how much the review repeats the same point in slightly different wording without adding substance."
+      },
+      {
+        "name": "Mechanical balance",
+        "definition": "Measures how strongly the review distributes praise and criticism in an artificially even or symmetrical way regardless of importance."
+      },
+      {
+        "name": "Confidence calibration",
+        "definition": "Measures how well the review's certainty, hedging, and stated confidence match the evidence and depth of reasoning it provides."
+      },
+      {
+        "name": "Idiosyncratic voice",
+        "definition": "Measures the extent to which the review reveals a distinctive personal perspective, priorities, or stylistic quirks."
+      },
+      {
+        "name": "Issue prioritization",
+        "definition": "Measures how clearly the review identifies a small set of decisive issues instead of spreading attention evenly across many minor points."
+      },
+      {
+        "name": "Internal consistency",
+        "definition": "Measures how free the review is from tensions, contradictions, or mismatches between its separate claims and overall stance."
+      },
+      {
+        "name": "Tradeoff synthesis",
+        "definition": "Measures how well the review integrates strengths and weaknesses into a coherent overall judgment rather than listing them independently."
+      }
+    ],
+    [
+      {
+        "name": "Paper-Specific Grounding",
+        "definition": "Measures how much the review anchors its claims in concrete elements of the submission, such as particular experiments, assumptions, figures, or claims."
+      },
+      {
+        "name": "Analytical Depth",
+        "definition": "Measures how far the review goes beyond summary into substantive reasoning about the paper's methods, evidence, and implications."
+      },
+      {
+        "name": "Summary Dominance",
+        "definition": "Measures how much of the review is spent restating the paper instead of evaluating it."
+      },
+      {
+        "name": "Actionable Specificity",
+        "definition": "Measures how concrete and revision-guiding the criticisms, questions, and suggestions are."
+      },
+      {
+        "name": "Comparative Anchoring",
+        "definition": "Measures how specifically the review situates the paper relative to prior work, baselines, or field norms."
+      },
+      {
+        "name": "Independent Insight",
+        "definition": "Measures how much the review contributes original, non-obvious evaluative observations rather than generic review tropes."
+      },
+      {
+        "name": "Formulaic Structure",
+        "definition": "Measures how strongly the review follows a template-like sequence of standard review moves or rubric headings."
+      },
+      {
+        "name": "Boilerplate Wording",
+        "definition": "Measures how much the review relies on stock phrases and interchangeable language common across many reviews."
+      },
+      {
+        "name": "Redundancy",
+        "definition": "Measures how often the review repeats points or paraphrases the same concern without adding substance."
+      },
+      {
+        "name": "Balanced Symmetry",
+        "definition": "Measures how mechanically the review presents matched strengths and weaknesses in an overly even, checklist-like way."
+      },
+      {
+        "name": "Hedged Neutrality",
+        "definition": "Measures how strongly the tone avoids firm commitment through cautious, noncommittal, or diplomatically softened wording."
+      },
+      {
+        "name": "Unsupported Verdicts",
+        "definition": "Measures how much the review delivers overall judgments or strong claims without enough evidence or reasoning in the text itself."
+      },
+      {
+        "name": "Technical Precision",
+        "definition": "Measures how precisely the review uses technical concepts, terms, and distinctions rather than sounding merely plausible."
+      },
+      {
+        "name": "Terminology Stability",
+        "definition": "Measures how consistently the review refers to the same methods, objectives, and quantities throughout the text."
+      },
+      {
+        "name": "Concern Prioritization",
+        "definition": "Measures how clearly the review separates central issues from secondary comments instead of presenting a flat list."
+      },
+      {
+        "name": "Internal Coherence",
+        "definition": "Measures how well the different parts of the review, including its praise, criticism, confidence, and overall stance, fit together without contradiction."
+      },
+      {
+        "name": "Reviewer Presence",
+        "definition": "Measures how much the text reveals a situated reviewer perspective, such as personal checks performed, expertise boundaries, or reading-process traces."
+      },
+      {
+        "name": "Surface Polish",
+        "definition": "Measures how uniformly fluent, grammatical, and mechanically polished the prose is."
+      },
+      {
+        "name": "Bounded Uncertainty",
+        "definition": "Measures how specifically any uncertainty or caution is tied to identifiable reasons, missing evidence, or limits of inspection."
+      }
+    ],
+    [
+      {
+        "name": "Paper Specificity",
+        "definition": "Measures how strongly the review anchors its comments in concrete details of the submission, such as particular claims, experiments, sections, or assumptions."
+      },
+      {
+        "name": "Summary Share",
+        "definition": "Measures how much of the review is devoted to restating the paper rather than evaluating it."
+      },
+      {
+        "name": "Technical Engagement",
+        "definition": "Measures how substantively the review engages with the paper's methods, results, or theoretical claims beyond high-level impressions."
+      },
+      {
+        "name": "Jargon Naturalness",
+        "definition": "Measures how precisely and naturally the review uses field-specific terminology rather than vague or decorative jargon."
+      },
+      {
+        "name": "Justification Grounding",
+        "definition": "Measures how explicitly the review connects each evaluative judgment to supporting reasons, examples, or cited aspects of the paper."
+      },
+      {
+        "name": "Issue Prioritization",
+        "definition": "Measures how clearly the review separates major decision-driving concerns from minor observations instead of giving all points equal weight."
+      },
+      {
+        "name": "Tradeoff Nuance",
+        "definition": "Measures how well the review integrates strengths and weaknesses into a nuanced overall assessment rather than a flat pros-and-cons list."
+      },
+      {
+        "name": "Actionable Guidance",
+        "definition": "Measures how specific, feasible, and paper-tailored the review's suggested improvements or requested experiments are."
+      },
+      {
+        "name": "Template Language",
+        "definition": "Measures how much the wording relies on stock review phrases that could be reused across many papers with little change."
+      },
+      {
+        "name": "Checklist Framing",
+        "definition": "Measures how strongly the review follows a standard bucketed format or sequence driven by reviewing convention rather than the paper's actual issues."
+      },
+      {
+        "name": "Mechanical Balance",
+        "definition": "Measures how evenly and mirror-like praise and criticism are distributed in a way that feels obligatory rather than organically earned."
+      },
+      {
+        "name": "Repeated Points",
+        "definition": "Measures how much the review restates the same criticism or praise in different words without adding new information."
+      },
+      {
+        "name": "Insight Originality",
+        "definition": "Measures how much the review offers non-obvious or incisive observations rather than only predictable, conventional critiques."
+      },
+      {
+        "name": "Individual Voice",
+        "definition": "Measures how strongly the prose conveys a particular person's perspective, reactions, or stylistic fingerprint rather than a fully impersonal register."
+      },
+      {
+        "name": "Uniform Polish",
+        "definition": "Measures how uniformly polished, grammatically regular, and tonally smooth the writing remains throughout the review."
+      },
+      {
+        "name": "Stance Commitment",
+        "definition": "Measures how clearly the review commits to a bottom-line view instead of retreating into broad hedging or safe ambiguity."
+      },
+      {
+        "name": "Internal Consistency",
+        "definition": "Measures how free the review is from contradictions, unexplained reversals, or tensions between different parts of its evaluation."
+      }
+    ],
+    [
+      {
+        "name": "Paper Specificity",
+        "definition": "Measures the extent to which the review refers to concrete elements of the submission, such as particular methods, experiments, figures, claims, or sections, rather than using interchangeable comments."
+      },
+      {
+        "name": "Factual Fidelity",
+        "definition": "Measures the extent to which the review's descriptions of the paper's content, results, and limitations are accurate and free of invented or distorted details."
+      },
+      {
+        "name": "Technical Precision",
+        "definition": "Measures the extent to which the review uses field-appropriate technical concepts and terminology in a precise, well-targeted way."
+      },
+      {
+        "name": "Reasoning Depth",
+        "definition": "Measures the extent to which the review supports its judgments with clear, multi-step reasoning that connects evidence from the paper to evaluation."
+      },
+      {
+        "name": "Insight Originality",
+        "definition": "Measures the extent to which the review offers non-obvious observations or critiques rather than relying on common review boilerplate."
+      },
+      {
+        "name": "Actionable Guidance",
+        "definition": "Measures the extent to which the review provides specific suggestions or questions that could concretely guide revision or rebuttal."
+      },
+      {
+        "name": "Uncertainty Calibration",
+        "definition": "Measures the extent to which the review expresses confidence and doubt in a nuanced way that matches the evidence available in the paper."
+      },
+      {
+        "name": "Boundary Awareness",
+        "definition": "Measures the extent to which the review explicitly recognizes when the paper does not provide enough information to support a firm judgment instead of filling gaps with speculation."
+      },
+      {
+        "name": "Internal Coherence",
+        "definition": "Measures the extent to which the review's claims, priorities, and overall assessment are mutually consistent rather than pulling in conflicting directions."
+      },
+      {
+        "name": "Content Density",
+        "definition": "Measures the extent to which the review contains distinct substantive points relative to its length rather than filler or diffuse wording."
+      },
+      {
+        "name": "Repetition Level",
+        "definition": "Measures the extent to which the review restates the same praise, concern, or phrasing without adding new substance."
+      },
+      {
+        "name": "Structural Formulaicity",
+        "definition": "Measures the extent to which the review follows a stereotyped and predictable review template or stock progression of summary, strengths, and weaknesses."
+      },
+      {
+        "name": "Pros-Cons Symmetry",
+        "definition": "Measures the extent to which strengths and weaknesses are presented in a highly even, checklist-like balance rather than in proportion to their actual importance."
+      },
+      {
+        "name": "Stylistic Homogeneity",
+        "definition": "Measures the extent to which the prose maintains an unusually smooth, uniform register with little variation in cadence, emphasis, or tone."
+      },
+      {
+        "name": "Surface Fluency",
+        "definition": "Measures the extent to which the review is free of typos, grammatical slips, awkward wording, and other low-level disfluencies."
+      },
+      {
+        "name": "Personal Voice",
+        "definition": "Measures the extent to which the review shows individualized phrasing, priorities, or stance rather than impersonal generic reviewer language."
+      },
+      {
+        "name": "Experiential Grounding",
+        "definition": "Measures the extent to which the review refers to concrete acts of reading, checking, comparing, or attempting to verify claims as part of the reviewer's own evaluation process."
+      },
+      {
+        "name": "Contextual Awareness",
+        "definition": "Measures the extent to which the review situates the paper relative to relevant literature, baselines, task conventions, or venue standards."
+      }
+    ],
+    [
+      {
+        "name": "Manuscript Specificity",
+        "definition": "The extent to which the review anchors its comments in identifiable features of the submission, such as named methods, assumptions, experimental settings, or results."
+      },
+      {
+        "name": "Boilerplate Generality",
+        "definition": "The extent to which the review relies on stock evaluative language that could fit many papers with little or no editing."
+      },
+      {
+        "name": "Technical Exactness",
+        "definition": "The extent to which domain terminology and methodological concepts are used precisely rather than approximately or decoratively."
+      },
+      {
+        "name": "Argument Elaboration",
+        "definition": "The extent to which the review supports its judgments with explicit chains of reasoning instead of unsupported verdicts."
+      },
+      {
+        "name": "Critique Granularity",
+        "definition": "The extent to which strengths and weaknesses are expressed as localized, fine-grained points rather than broad categories."
+      },
+      {
+        "name": "Suggestion Concreteness",
+        "definition": "The extent to which the review offers specific, feasible improvements tied to the problems it identifies."
+      },
+      {
+        "name": "Tradeoff Nuance",
+        "definition": "The extent to which the review recognizes conditional judgments and non-obvious balances between merits and limitations."
+      },
+      {
+        "name": "Confidence Calibration",
+        "definition": "The extent to which the certainty and hedging in the review feel proportionate to the evidence and specificity of its claims."
+      },
+      {
+        "name": "Recommendation Alignment",
+        "definition": "The extent to which the overall score or recommendation coheres with the detailed comments and tone of the review."
+      },
+      {
+        "name": "Template Regularity",
+        "definition": "The extent to which the review follows a highly standardized, slot-filled structure with predictable transitions and balanced sectioning."
+      },
+      {
+        "name": "Surface Polish",
+        "definition": "The extent to which the prose is uniformly fluent, grammatical, and evenly polished throughout."
+      },
+      {
+        "name": "Reviewer Situatedness",
+        "definition": "The extent to which the reviewer situates judgments in a personal reading process, expertise boundary, or stated uncertainty."
+      },
+      {
+        "name": "Literature Anchoring",
+        "definition": "The extent to which the review relates the paper to specific prior work or named comparison points rather than vague references to the literature."
+      },
+      {
+        "name": "Novel Insightfulness",
+        "definition": "The extent to which the review contributes non-obvious observations, failure modes, or interpretive angles beyond routine checklist items."
+      },
+      {
+        "name": "Salience Focus",
+        "definition": "The extent to which the review concentrates attention on the paper's central claims and decisive issues rather than distributing attention evenly across minor points."
+      },
+      {
+        "name": "Tonal Flatness",
+        "definition": "The extent to which the review maintains an affectively even, detached, and uniformly diplomatic tone."
+      },
+      {
+        "name": "Phrasing Redundancy",
+        "definition": "The extent to which similar sentence frames, qualifiers, or evaluative phrases recur within the review."
+      },
+      {
+        "name": "Substantive Density",
+        "definition": "The extent to which the amount of prose is packed with distinct informational content rather than padded with transition or filler language."
+      }
+    ],
+    [
+      {
+        "name": "Formulaic Structure",
+        "definition": "This measures the extent to which the review follows a rigid, checklist-like structure with predictable sectioning or sequencing."
+      },
+      {
+        "name": "Stock Review Diction",
+        "definition": "This measures the extent to which the wording relies on conventional, interchangeable peer-review phrases rather than bespoke language."
+      },
+      {
+        "name": "Paper Anchoring",
+        "definition": "This measures the extent to which comments are tied to concrete elements of the submission, such as particular methods, experiments, assumptions, figures, or tables."
+      },
+      {
+        "name": "Technical Granularity",
+        "definition": "This measures how finely the review engages with methodological, mathematical, or empirical details rather than staying at a high level."
+      },
+      {
+        "name": "Reasoning Explicitness",
+        "definition": "This measures the extent to which evaluative claims are supported by explicit reasons, examples, or inferential steps."
+      },
+      {
+        "name": "Revision Actionability",
+        "definition": "This measures the extent to which the feedback suggests concrete, operational changes the authors could make."
+      },
+      {
+        "name": "Issue Prioritization",
+        "definition": "This measures the extent to which the review clearly distinguishes major concerns from minor ones and ranks their importance."
+      },
+      {
+        "name": "Summary Dominance",
+        "definition": "This measures how much of the review is devoted to recapping the paper instead of assessing it."
+      },
+      {
+        "name": "Content Redundancy",
+        "definition": "This measures the extent to which points are repeated or lightly rephrased without adding new substance."
+      },
+      {
+        "name": "Discursive Inflation",
+        "definition": "This measures the extent to which the prose uses filler, throat-clearing, or overly elaborate transitions relative to the information conveyed."
+      },
+      {
+        "name": "Politeness Homogeneity",
+        "definition": "This measures how uniformly courteous, sanitized, and non-confrontational the social tone remains throughout the review."
+      },
+      {
+        "name": "Hedge Density",
+        "definition": "This measures how densely the review uses qualifiers, modals, and softening language that reduce commitment."
+      },
+      {
+        "name": "Symmetric Balance",
+        "definition": "This measures the extent to which praise and criticism are presented in an artificially even, paired, or symmetrical way."
+      },
+      {
+        "name": "Judgment Alignment",
+        "definition": "This measures the extent to which the review's detailed comments, emphases, and bottom-line recommendation or score fit together coherently."
+      },
+      {
+        "name": "Voice Idiosyncrasy",
+        "definition": "This measures how much the prose shows distinctive personal phrasing, sharpness, or stylistic quirks rather than anonymous neutrality."
+      },
+      {
+        "name": "Reviewer Situatedness",
+        "definition": "This measures the extent to which the reviewer locates comments in their own expertise, uncertainty, or reading process."
+      },
+      {
+        "name": "Insight Originality",
+        "definition": "This measures the extent to which the review contributes non-obvious observations rather than standard, widely reusable review points."
+      },
+      {
+        "name": "Surface Polish",
+        "definition": "This measures how free the review is from typos, disfluencies, abruptness, and other rough edges at the sentence level."
+      }
+    ],
+    [
+      {
+        "name": "Submission Grounding",
+        "definition": "Measures the extent to which the review refers to specific elements of the submission, such as claims, assumptions, experiments, figures, or analyses, rather than generic review language."
+      },
+      {
+        "name": "External Context Anchoring",
+        "definition": "Measures the extent to which the review situates the paper relative to named prior work, baselines, or field standards rather than only vague comparisons."
+      },
+      {
+        "name": "Evidential Justification",
+        "definition": "Measures the extent to which evaluative judgments are backed by explicit observations, examples, or details rather than unsupported assertions."
+      },
+      {
+        "name": "Mechanistic Reasoning",
+        "definition": "Measures the extent to which the review explains the technical or causal reasons behind its praise or criticism instead of merely listing judgments."
+      },
+      {
+        "name": "Issue Prioritization",
+        "definition": "Measures the extent to which the review clearly distinguishes central concerns from secondary points instead of flattening them into one undifferentiated list."
+      },
+      {
+        "name": "Actionable Specificity",
+        "definition": "Measures the extent to which the review offers concrete, feasible suggestions for clarification, experiments, or revisions rather than only pointing out problems."
+      },
+      {
+        "name": "Thematic Cohesion",
+        "definition": "Measures the extent to which the review's individual points connect into a coherent overall assessment rather than appearing as unrelated bullets."
+      },
+      {
+        "name": "Internal Consistency",
+        "definition": "Measures the extent to which statements within the review agree with one another in substance and tone rather than conflicting."
+      },
+      {
+        "name": "Recommendation Alignment",
+        "definition": "Measures the extent to which the bottom-line recommendation or overall stance matches the strength and emphasis of the arguments given."
+      },
+      {
+        "name": "Content Generality",
+        "definition": "Measures the extent to which the review's substance could plausibly fit many different papers with minimal editing."
+      },
+      {
+        "name": "Formulaic Structure",
+        "definition": "Measures the extent to which the review follows a rigid checklist or stock review template regardless of what seems uniquely important about the paper."
+      },
+      {
+        "name": "Point Redundancy",
+        "definition": "Measures the extent to which the review repeats the same criticism or compliment in multiple phrasings instead of adding new information."
+      },
+      {
+        "name": "Substantive Density",
+        "definition": "Measures the extent to which the prose packs in concrete evaluative content instead of filler, throat-clearing, or generic niceties."
+      },
+      {
+        "name": "Evaluative Focus",
+        "definition": "Measures the extent to which the review spends its space on judgment and analysis rather than on neutral summary of the paper."
+      },
+      {
+        "name": "Hedging Intensity",
+        "definition": "Measures the extent to which the language relies on uncertainty markers and softeners such as \"somewhat,\" \"possibly,\" or \"it would be interesting\"."
+      },
+      {
+        "name": "Confidence Calibration",
+        "definition": "Measures the extent to which the review's certainty level seems proportionate to the specificity and support of its claims rather than oddly overconfident or evasive."
+      },
+      {
+        "name": "Interpersonal Smoothing",
+        "definition": "Measures the extent to which criticism is wrapped in unusually polished, diplomatic, or appeasing language."
+      },
+      {
+        "name": "Stylistic Uniformity",
+        "definition": "Measures the extent to which sentence length, syntax, and diction remain unusually even and homogeneous throughout the review."
+      },
+      {
+        "name": "Reviewer Perspective",
+        "definition": "Measures the extent to which the review conveys an individual evaluator's priorities, expertise, or reading experience rather than a generic impersonal voice."
+      }
+    ],
+    [
+      {
+        "name": "Paper grounding",
+        "definition": "Measures how strongly the review anchors its comments in concrete elements of the submission, such as specific claims, methods, experiments, tables, or assumptions."
+      },
+      {
+        "name": "Evidential support",
+        "definition": "Measures how consistently the review backs praise or criticism with explicit reasons, examples, or causal explanations rather than unsupported assertions."
+      },
+      {
+        "name": "Technical precision",
+        "definition": "Measures the degree to which the review uses exact, domain-appropriate terminology and methodologically precise language instead of vague generalities."
+      },
+      {
+        "name": "Integrative reasoning",
+        "definition": "Measures how much the review connects observations across different parts of the paper, showing how methods, assumptions, results, and claims bear on one another."
+      },
+      {
+        "name": "Issue prioritization",
+        "definition": "Measures how clearly the review distinguishes central concerns from secondary ones and allocates attention accordingly."
+      },
+      {
+        "name": "Tradeoff analysis",
+        "definition": "Measures how well the review weighs strengths against weaknesses and explains how that balance leads to its overall judgment."
+      },
+      {
+        "name": "Uncertainty calibration",
+        "definition": "Measures how proportionate and specifically targeted the review's confidence, hedging, and expressions of doubt are."
+      },
+      {
+        "name": "Internal consistency",
+        "definition": "Measures how free the review is from contradictions or tension among its claims, tone, and conclusions."
+      },
+      {
+        "name": "Verdict alignment",
+        "definition": "Measures how well the written comments support and match any overall score, rating, or recommendation given on the review form."
+      },
+      {
+        "name": "Actionable suggestions",
+        "definition": "Measures how often the review translates criticism into concrete, feasible suggestions for improvement or further validation."
+      },
+      {
+        "name": "Reviewer situatedness",
+        "definition": "Measures how much the review signals a personal reading process, expertise boundary, or first-hand reaction rather than an anonymous generic stance."
+      },
+      {
+        "name": "Template structure",
+        "definition": "Measures how strongly the review follows a formulaic, checklist-like organization or stock progression of sections."
+      },
+      {
+        "name": "Rubric overcoverage",
+        "definition": "Measures how much the review mechanically touches standard evaluation categories whether or not they seem genuinely salient to the paper."
+      },
+      {
+        "name": "Stylistic uniformity",
+        "definition": "Measures how unusually even, polished, and tonally homogeneous the prose is from start to finish."
+      },
+      {
+        "name": "Boilerplate phrasing",
+        "definition": "Measures how heavily the review relies on stock review clichés, reusable sentence frames, or generic evaluative formulas."
+      },
+      {
+        "name": "Redundancy",
+        "definition": "Measures how much the review repeats the same point in slightly different wording without adding substantive content."
+      },
+      {
+        "name": "Information density",
+        "definition": "Measures how much substantive evaluative content each sentence carries relative to filler, preamble, or generic framing."
+      },
+      {
+        "name": "Phrasal naturalness",
+        "definition": "Measures how spontaneous and idiomatic the local wording feels, as opposed to overly smoothed, slightly uncanny, or mechanically assembled phrasing."
+      },
+      {
+        "name": "Critique originality",
+        "definition": "Measures how much the review offers non-obvious, paper-tailored insights rather than only standard, easily reusable comments."
+      },
+      {
+        "name": "Relevance discipline",
+        "definition": "Measures how tightly the review stays focused on evaluation-relevant points rather than drifting into background exposition or tangential remarks."
+      }
+    ],
+    [
+      {
+        "name": "Paper-Specific Grounding",
+        "definition": "The extent to which the review refers to concrete elements of this particular paper, such as methods, claims, tables, or experimental choices, rather than generic language."
+      },
+      {
+        "name": "Evaluative Focus",
+        "definition": "The extent to which the review spends its limited space on assessment and reasoning rather than merely summarizing the submission."
+      },
+      {
+        "name": "Technical Depth",
+        "definition": "The extent to which the review demonstrates detailed understanding of the paper’s methods, assumptions, and evaluation choices."
+      },
+      {
+        "name": "Evidence-Linked Justification",
+        "definition": "The extent to which positive and negative judgments are explicitly supported by reasons tied to identifiable content in the submission."
+      },
+      {
+        "name": "Issue Prioritization",
+        "definition": "The extent to which the review distinguishes major concerns from minor ones and allocates attention accordingly."
+      },
+      {
+        "name": "Actionable Feedback",
+        "definition": "The extent to which the review offers concrete, feasible suggestions that could realistically improve the paper."
+      },
+      {
+        "name": "Nuanced Tradeoff Reasoning",
+        "definition": "The extent to which the review weighs strengths and weaknesses in a conditional, comparative, or qualified manner rather than as a simple pro/con list."
+      },
+      {
+        "name": "Original Insight",
+        "definition": "The extent to which the review contains non-obvious observations or bespoke critiques not reducible to generic reviewing heuristics."
+      },
+      {
+        "name": "Genre-Sensitive Standards",
+        "definition": "The extent to which the review applies evaluation criteria that fit the paper’s type, goals, and claimed contribution."
+      },
+      {
+        "name": "Comparative Contextualization",
+        "definition": "The extent to which the review situates its judgments relative to baselines, prior work, or field norms in a specific way."
+      },
+      {
+        "name": "Internal Consistency",
+        "definition": "The extent to which the review’s summary, detailed comments, and overall stance cohere without substantive contradiction."
+      },
+      {
+        "name": "Rating-Text Alignment",
+        "definition": "The extent to which the written comments match any numerical ratings or confidence values given elsewhere in the review."
+      },
+      {
+        "name": "Epistemic Calibration",
+        "definition": "The extent to which the review’s certainty, hedging, and confidence appear proportionate to the evidence and the complexity of the issues raised."
+      },
+      {
+        "name": "Self-Limitation Disclosure",
+        "definition": "The extent to which the reviewer transparently notes what they may not have checked, understood, or evaluated fully."
+      },
+      {
+        "name": "Hallucinated Detail",
+        "definition": "The extent to which the review introduces specific-sounding claims, criticisms, or references that seem unsupported by the paper itself."
+      },
+      {
+        "name": "Boilerplate Phrasing",
+        "definition": "The extent to which the review relies on stock expressions, templated sentence patterns, or formulaic section-to-section transitions."
+      },
+      {
+        "name": "Redundant Restatement",
+        "definition": "The extent to which the review repeats the same point in slightly different wording instead of adding new content."
+      },
+      {
+        "name": "Stylistic Uniformity",
+        "definition": "The extent to which the prose is unusually even in tone, cadence, and polish, with few natural irregularities or spontaneous shifts."
+      },
+      {
+        "name": "Personal Voice",
+        "definition": "The extent to which the writing conveys an individual perspective through idiosyncratic phrasing, self-positioning, or recognizable reviewer stance."
+      },
+      {
+        "name": "Affective Coloration",
+        "definition": "The extent to which the review conveys felt enthusiasm, skepticism, frustration, or surprise rather than emotionally flat neutrality."
+      }
+    ],
+    [
+      {
+        "name": "Paper-specific anchoring",
+        "definition": "The extent to which the review ties its judgments to concrete features of the submission, such as stated assumptions, design choices, datasets, or reported results."
+      },
+      {
+        "name": "Technical granularity",
+        "definition": "The extent to which the review engages with mechanism-level or design-level details rather than only high-level impressions."
+      },
+      {
+        "name": "Causal justification",
+        "definition": "The extent to which evaluative claims are explained in terms of why a feature helps or harms the paper."
+      },
+      {
+        "name": "Actionable revision guidance",
+        "definition": "The extent to which suggested improvements are specific enough that the authors could clearly act on them."
+      },
+      {
+        "name": "Original critical insight",
+        "definition": "The extent to which the review offers non-obvious observations or synthesis rather than only standard reviewer tropes."
+      },
+      {
+        "name": "Content density",
+        "definition": "The extent to which most sentences contribute substantive evaluation instead of filler, restatement, or politeness."
+      },
+      {
+        "name": "Generic review language",
+        "definition": "The extent to which the wording relies on stock phrases that could apply to many different submissions."
+      },
+      {
+        "name": "Templated organization",
+        "definition": "The extent to which the review follows a rigid, formula-like structure such as neatly separated praise, criticism, and suggestions."
+      },
+      {
+        "name": "Checklist coverage",
+        "definition": "The extent to which the review touches many expected criteria in a broad, list-like sweep."
+      },
+      {
+        "name": "Issue prioritization",
+        "definition": "The extent to which the review clearly distinguishes central concerns from secondary or minor comments."
+      },
+      {
+        "name": "Polarity symmetry",
+        "definition": "The extent to which positive and negative remarks are presented in an unusually balanced or mirror-image way."
+      },
+      {
+        "name": "Hedging intensity",
+        "definition": "The extent to which judgments are softened by qualifiers, caveats, or reluctance to commit strongly."
+      },
+      {
+        "name": "Repetitiveness",
+        "definition": "The extent to which points or phrasings recur without adding new information."
+      },
+      {
+        "name": "Surface polish uniformity",
+        "definition": "The extent to which the prose remains consistently fluent, grammatical, and even-toned throughout."
+      },
+      {
+        "name": "Stylistic idiosyncrasy",
+        "definition": "The extent to which the writing shows a distinctive personal voice, unusual phrasing, or individual habits."
+      },
+      {
+        "name": "Personal perspective cues",
+        "definition": "The extent to which the reviewer situates comments in their own expertise, reading process, or practical experience."
+      },
+      {
+        "name": "Internal coherence",
+        "definition": "The extent to which the review's claims, criticisms, and praise fit together without contradiction."
+      },
+      {
+        "name": "Verdict-rationale alignment",
+        "definition": "The extent to which any overall recommendation, score, or summary judgment matches the strength of the reasons given."
+      }
+    ]
+  ]
+}

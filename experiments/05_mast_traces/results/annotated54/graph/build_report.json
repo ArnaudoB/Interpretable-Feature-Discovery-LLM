@@ -1,0 +1,21 @@
+{
+  "n_items": 54,
+  "degree": 40,
+  "seed": 42,
+  "block": 20,
+  "n_pairs": 1080,
+  "deg_min": 40,
+  "deg_max": 40,
+  "regular": true,
+  "components": 1,
+  "fiedler": 34.96984064431052,
+  "n_duplicate_pairs": 0,
+  "n_self_pairs": 0,
+  "edge_types": {
+    "cross": 556,
+    "HA-HA": 282,
+    "AG2-AG2": 242
+  },
+  "share_A_is_lower_id": 0.5055555555555555,
+  "all_ok": true
+}

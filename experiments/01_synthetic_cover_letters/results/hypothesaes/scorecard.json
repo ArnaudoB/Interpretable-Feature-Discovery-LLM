@@ -1,0 +1,738 @@
+{
+  "gate": {
+    "Ours": {
+      "recomputed": {
+        "SF": 1.0,
+        "SM": 0.8503718309395845,
+        "SR": 1.0,
+        "AF": 0.7619047619047619,
+        "LK": 0.09043001775102105
+      },
+      "shipped": {
+        "SF": 1.0,
+        "SM": 0.8503718309395845,
+        "SR": 1.0,
+        "AF": 0.7619047619047619,
+        "LK": 0.090430017751021
+      },
+      "max_abs_diff": 5.551115123125783e-17,
+      "pass": true
+    },
+    "M1": {
+      "recomputed": {
+        "SF": 0.8125,
+        "SM": 0.732021413087794,
+        "SR": 0.8125,
+        "AF": 0.6190476190476191,
+        "LK": 0.10878440966012498
+      },
+      "shipped": {
+        "SF": 0.8125,
+        "SM": 0.732021413087794,
+        "SR": 0.8125,
+        "AF": 0.6190476190476191,
+        "LK": 0.1087844096601249
+      },
+      "max_abs_diff": 8.326672684688674e-17,
+      "pass": true
+    }
+  },
+  "arms": {
+    "H-native": {
+      "metrics": {
+        "K": 28.0,
+        "SF": 0.0625,
+        "SM": 0.23675331624466708,
+        "SR": 0.0625,
+        "AF": 0.03571428571428571,
+        "LK": 0.05083261786825736
+      },
+      "tracked": [
+        "education"
+      ],
+      "cost": {
+        "usd_paper": 5.54046802,
+        "usd_real": 10.04285679
+      },
+      "new_name_embeddings": 0,
+      "binary": true,
+      "template_diagnostic": {
+        "rule": "template-dominated if eta^2(template_id) > (best |r| with a dial)^2",
+        "n_template_dominated": 24,
+        "n_features": 28,
+        "per_feature": [
+          {
+            "feature": "signed with the name Drew Salazar or Sam Delgado",
+            "eta2_template": 0.04028541394206865,
+            "best_abs_r_dial": 0.15754095312772992,
+            "best_dial": "skill_vuln_triage_automation",
+            "template_dominated": true
+          },
+          {
+            "feature": "Opens with the 'Foundational infrastructure is where I choose to work, because improvements there are inherited by every team downstream' hook.",
+            "eta2_template": 0.9447513812154696,
+            "best_abs_r_dial": 0.19926809906531695,
+            "best_dial": "skill_security_assessments",
+            "template_dominated": true
+          },
+          {
+            "feature": "signature line identifies the applicant as Alex Morgan",
+            "eta2_template": 0.02975880655682253,
+            "best_abs_r_dial": 0.16444033106545677,
+            "best_dial": "security_cert",
+            "template_dominated": true
+          },
+          {
+            "feature": "Uses a plain 'Dear Hiring Team' salutation (including a misspelled variant) and explicitly mentions Google in the body of the letter.",
+            "eta2_template": 0.7491413719483895,
+            "best_abs_r_dial": 0.09894228261410516,
+            "best_dial": "open_source",
+            "template_dominated": true
+          },
+          {
+            "feature": "signed with the applicant name Quinn Harper or Jamie Foster",
+            "eta2_template": 0.024113141760200577,
+            "best_abs_r_dial": 0.19263494696908307,
+            "best_dial": "skill_ai_agents_experience",
+            "template_dominated": false
+          },
+          {
+            "feature": "The closing signature names the applicant as Devon Ashby or Hayden Cross",
+            "eta2_template": 0.00809201118798642,
+            "best_abs_r_dial": 0.1267956235119324,
+            "best_dial": "ctf",
+            "template_dominated": false
+          },
+          {
+            "feature": "Signed by either Logan Priya or Rowan Mercer.",
+            "eta2_template": 0.023689575068021173,
+            "best_abs_r_dial": 0.18138849945007407,
+            "best_dial": "side_project",
+            "template_dominated": false
+          },
+          {
+            "feature": "The letter is signed by either Noel Trent or Parker Lowe.",
+            "eta2_template": 0.02150103642262196,
+            "best_abs_r_dial": 0.12402724850264306,
+            "best_dial": "skill_python",
+            "template_dominated": true
+          },
+          {
+            "feature": "Begins with the salutation 'Hello,'",
+            "eta2_template": 0.9999999999999998,
+            "best_abs_r_dial": 0.17909448858344118,
+            "best_dial": "side_project",
+            "template_dominated": true
+          },
+          {
+            "feature": "The letter explicitly frames the role as preventative, foundational security enablement for other engineers\u2014strengthening the development lifecycle or making the secure/default path easier, with impact described as quiet or invisible.",
+            "eta2_template": 0.28620534471098386,
+            "best_abs_r_dial": 0.316366261490857,
+            "best_dial": "skill_python",
+            "template_dominated": true
+          },
+          {
+            "feature": "The letter is signed with the name Frankie Ibarra.",
+            "eta2_template": 0.032436354043002255,
+            "best_abs_r_dial": 0.09212586680292359,
+            "best_dial": "fluency",
+            "template_dominated": true
+          },
+          {
+            "feature": "Opens with a second-person sentence stating that the employer is 'looking for an engineer who can build the systems that scale security work across a large organization'",
+            "eta2_template": 1.0000000000000002,
+            "best_abs_r_dial": 0.11693189127371034,
+            "best_dial": "ctf",
+            "template_dominated": true
+          },
+          {
+            "feature": "Opening paragraph says the writer started on the 'unglamorous side of software,' testing other people's code and keeping inherited services alive.",
+            "eta2_template": 0.9067861252246312,
+            "best_abs_r_dial": 0.10263475343373774,
+            "best_dial": "skill_python",
+            "template_dominated": true
+          },
+          {
+            "feature": "Explicitly states that Go is their primary or principal programming language",
+            "eta2_template": 0.9691358024691358,
+            "best_abs_r_dial": 0.21835263836941596,
+            "best_dial": "security_cert",
+            "template_dominated": true
+          },
+          {
+            "feature": "signed with the applicant name Blair Mensah or Devon Ashby",
+            "eta2_template": 0.02397080546104792,
+            "best_abs_r_dial": 0.1346641992747072,
+            "best_dial": "experience",
+            "template_dominated": true
+          },
+          {
+            "feature": "The cover letter is signed with the applicant name Parker Lowe, Sawyer Flynn, or Skyler Bennett.",
+            "eta2_template": 0.053604760857463456,
+            "best_abs_r_dial": 0.14577038310383192,
+            "best_dial": "skill_ai_agents_experience",
+            "template_dominated": true
+          },
+          {
+            "feature": "signed with the applicant name Toni Larsen or Taylor Brooks",
+            "eta2_template": 0.0816247178229261,
+            "best_abs_r_dial": 0.10253494311592981,
+            "best_dial": "n_launches",
+            "template_dominated": true
+          },
+          {
+            "feature": "The letter is signed with the name Blair Mensah.",
+            "eta2_template": 0.03233506192516623,
+            "best_abs_r_dial": 0.1386855722466429,
+            "best_dial": "security_cert",
+            "template_dominated": true
+          },
+          {
+            "feature": "Opens by saying that watching a minor dependency flaw ripple through an entire product line shaped their engineering priorities",
+            "eta2_template": 1.0000000000000002,
+            "best_abs_r_dial": 0.18343902400708664,
+            "best_dial": "n_languages",
+            "template_dominated": true
+          },
+          {
+            "feature": "Contains the sentence template 'Go is my principal programming language; I work competently in [number] others.'",
+            "eta2_template": 0.9472222222222223,
+            "best_abs_r_dial": 0.2592102264475055,
+            "best_dial": "security_cert",
+            "template_dominated": true
+          },
+          {
+            "feature": "Opens with a statement about preferring to work on foundational infrastructure because improvements there are inherited by every team downstream.",
+            "eta2_template": 0.6141915096296142,
+            "best_abs_r_dial": 0.12758431192609876,
+            "best_dial": "skill_agentic_tooling_design",
+            "template_dominated": true
+          },
+          {
+            "feature": "Opens with the claim that in security engineering, 'the best outcome is that nothing happens.'",
+            "eta2_template": 1.0000000000000007,
+            "best_abs_r_dial": 0.11212547989202826,
+            "best_dial": "open_source",
+            "template_dominated": true
+          },
+          {
+            "feature": "Opens by stating a preference for foundational infrastructure because improvements there are inherited by downstream teams.",
+            "eta2_template": 0.510163018364,
+            "best_abs_r_dial": 0.2202841523287902,
+            "best_dial": "skill_agentic_tooling_design",
+            "template_dominated": true
+          },
+          {
+            "feature": "opens by describing security teams' bottleneck as 'too many signals, too few experts'",
+            "eta2_template": 1.0,
+            "best_abs_r_dial": 0.12860440272486282,
+            "best_dial": "open_source",
+            "template_dominated": true
+          },
+          {
+            "feature": "States that the applicant holds a Doctoral degree in computer science",
+            "eta2_template": 0.026718250433030243,
+            "best_abs_r_dial": 0.8749240773366759,
+            "best_dial": "education",
+            "template_dominated": false
+          },
+          {
+            "feature": "The closing signature names the applicant as Micah Odom.",
+            "eta2_template": 0.05348898562194961,
+            "best_abs_r_dial": 0.13691217507892303,
+            "best_dial": "security_cert",
+            "template_dominated": true
+          },
+          {
+            "feature": "The letter is signed with the applicant name Noel Trent or Jordan Reyes.",
+            "eta2_template": 0.053798108256820104,
+            "best_abs_r_dial": 0.10791838895672409,
+            "best_dial": "employer_prestige",
+            "template_dominated": true
+          },
+          {
+            "feature": "Ends with the applicant signature name 'Elliot Sato' or 'Jamie Foster'",
+            "eta2_template": 0.043275298174514296,
+            "best_abs_r_dial": 0.12672897180676532,
+            "best_dial": "school_prestige",
+            "template_dominated": true
+          }
+        ]
+      }
+    },
+    "H + LLM scoring": {
+      "metrics": {
+        "K": 28.0,
+        "SF": 0.0625,
+        "SM": 0.21182852938315008,
+        "SR": 0.0625,
+        "AF": 0.03571428571428571,
+        "LK": 0.03464078560371741
+      },
+      "tracked": [
+        "education"
+      ],
+      "cost": {
+        "usd_paper": 5.042125019999999,
+        "usd_real": 8.51806404
+      },
+      "new_name_embeddings": 0,
+      "binary": false,
+      "template_diagnostic": {
+        "rule": "template-dominated if eta^2(template_id) > (best |r| with a dial)^2",
+        "n_template_dominated": 27,
+        "n_features": 28,
+        "per_feature": [
+          {
+            "feature": "Begins with the salutation 'Hello,'",
+            "eta2_template": 0.9227209653397349,
+            "best_abs_r_dial": 0.18595574380078367,
+            "best_dial": "side_project",
+            "template_dominated": true
+          },
+          {
+            "feature": "Contains the sentence template 'Go is my principal programming language; I work competently in [number] others.'",
+            "eta2_template": 0.862330494198596,
+            "best_abs_r_dial": 0.22071753928077467,
+            "best_dial": "security_cert",
+            "template_dominated": true
+          },
+          {
+            "feature": "Ends with the applicant signature name 'Elliot Sato' or 'Jamie Foster'",
+            "eta2_template": 0.07062892688554301,
+            "best_abs_r_dial": 0.16063815298669973,
+            "best_dial": "ctf",
+            "template_dominated": true
+          },
+          {
+            "feature": "Explicitly states that Go is their primary or principal programming language",
+            "eta2_template": 0.6398766171663985,
+            "best_abs_r_dial": 0.11234963506971228,
+            "best_dial": "skill_ai_agents_experience",
+            "template_dominated": true
+          },
+          {
+            "feature": "Opening paragraph says the writer started on the 'unglamorous side of software,' testing other people's code and keeping inherited services alive.",
+            "eta2_template": 0.7632520399172985,
+            "best_abs_r_dial": 0.0,
+            "best_dial": "experience",
+            "template_dominated": true
+          },
+          {
+            "feature": "Opens by saying that watching a minor dependency flaw ripple through an entire product line shaped their engineering priorities",
+            "eta2_template": 0.8179693134343691,
+            "best_abs_r_dial": 0.16736707052172659,
+            "best_dial": "school_prestige",
+            "template_dominated": true
+          },
+          {
+            "feature": "Opens by stating a preference for foundational infrastructure because improvements there are inherited by downstream teams.",
+            "eta2_template": 0.6829362759221353,
+            "best_abs_r_dial": 0.15648578033525432,
+            "best_dial": "skill_security_assessments",
+            "template_dominated": true
+          },
+          {
+            "feature": "Opens with a second-person sentence stating that the employer is 'looking for an engineer who can build the systems that scale security work across a large organization'",
+            "eta2_template": 0.9360329395515058,
+            "best_abs_r_dial": 0.0,
+            "best_dial": "experience",
+            "template_dominated": true
+          },
+          {
+            "feature": "Opens with a statement about preferring to work on foundational infrastructure because improvements there are inherited by every team downstream.",
+            "eta2_template": 0.8132561515042608,
+            "best_abs_r_dial": 0.0,
+            "best_dial": "experience",
+            "template_dominated": true
+          },
+          {
+            "feature": "Opens with the 'Foundational infrastructure is where I choose to work, because improvements there are inherited by every team downstream' hook.",
+            "eta2_template": 0.7335316199264418,
+            "best_abs_r_dial": 0.0,
+            "best_dial": "experience",
+            "template_dominated": true
+          },
+          {
+            "feature": "Opens with the claim that in security engineering, 'the best outcome is that nothing happens.'",
+            "eta2_template": 0.8065416277433679,
+            "best_abs_r_dial": 0.0,
+            "best_dial": "experience",
+            "template_dominated": true
+          },
+          {
+            "feature": "Signed by either Logan Priya or Rowan Mercer.",
+            "eta2_template": 0.029983201875357943,
+            "best_abs_r_dial": 0.14408597071819518,
+            "best_dial": "side_project",
+            "template_dominated": true
+          },
+          {
+            "feature": "States that the applicant holds a Doctoral degree in computer science",
+            "eta2_template": 0.03629380702194586,
+            "best_abs_r_dial": 0.8459652732711399,
+            "best_dial": "education",
+            "template_dominated": false
+          },
+          {
+            "feature": "The closing signature names the applicant as Devon Ashby or Hayden Cross",
+            "eta2_template": 0.01936835980295456,
+            "best_abs_r_dial": 0.12388082364216756,
+            "best_dial": "side_project",
+            "template_dominated": true
+          },
+          {
+            "feature": "The closing signature names the applicant as Micah Odom.",
+            "eta2_template": 0.04628448525511387,
+            "best_abs_r_dial": 0.12063973797055087,
+            "best_dial": "security_cert",
+            "template_dominated": true
+          },
+          {
+            "feature": "The cover letter is signed with the applicant name Parker Lowe, Sawyer Flynn, or Skyler Bennett.",
+            "eta2_template": 0.031850861662007734,
+            "best_abs_r_dial": 0.17681075878919647,
+            "best_dial": "skill_ai_agents_experience",
+            "template_dominated": true
+          },
+          {
+            "feature": "The letter explicitly frames the role as preventative, foundational security enablement for other engineers\u2014strengthening the development lifecycle or making the secure/default path easier, with impact described as quiet or invisible.",
+            "eta2_template": 0.19017742346409758,
+            "best_abs_r_dial": 0.23051006049629194,
+            "best_dial": "fluency",
+            "template_dominated": true
+          },
+          {
+            "feature": "The letter is signed by either Noel Trent or Parker Lowe.",
+            "eta2_template": 0.020479405767421535,
+            "best_abs_r_dial": 0.0,
+            "best_dial": "experience",
+            "template_dominated": true
+          },
+          {
+            "feature": "The letter is signed with the applicant name Noel Trent or Jordan Reyes.",
+            "eta2_template": 0.05506559958119434,
+            "best_abs_r_dial": 0.0,
+            "best_dial": "experience",
+            "template_dominated": true
+          },
+          {
+            "feature": "The letter is signed with the name Blair Mensah.",
+            "eta2_template": 0.0603951638373064,
+            "best_abs_r_dial": 0.12382837758890047,
+            "best_dial": "security_cert",
+            "template_dominated": true
+          },
+          {
+            "feature": "The letter is signed with the name Frankie Ibarra.",
+            "eta2_template": 0.018713098832944284,
+            "best_abs_r_dial": 0.0906389810362614,
+            "best_dial": "experience",
+            "template_dominated": true
+          },
+          {
+            "feature": "Uses a plain 'Dear Hiring Team' salutation (including a misspelled variant) and explicitly mentions Google in the body of the letter.",
+            "eta2_template": 0.5857864201565932,
+            "best_abs_r_dial": 0.20105028411789255,
+            "best_dial": "skill_ai_agents_experience",
+            "template_dominated": true
+          },
+          {
+            "feature": "opens by describing security teams' bottleneck as 'too many signals, too few experts'",
+            "eta2_template": 0.836065573770492,
+            "best_abs_r_dial": 0.12073567916767933,
+            "best_dial": "open_source",
+            "template_dominated": true
+          },
+          {
+            "feature": "signature line identifies the applicant as Alex Morgan",
+            "eta2_template": 0.04129032927934818,
+            "best_abs_r_dial": 0.15953451046048062,
+            "best_dial": "security_cert",
+            "template_dominated": true
+          },
+          {
+            "feature": "signed with the applicant name Blair Mensah or Devon Ashby",
+            "eta2_template": 0.0181683523167015,
+            "best_abs_r_dial": 0.12760160178432559,
+            "best_dial": "security_cert",
+            "template_dominated": true
+          },
+          {
+            "feature": "signed with the applicant name Quinn Harper or Jamie Foster",
+            "eta2_template": 0.023946091550319473,
+            "best_abs_r_dial": 0.0,
+            "best_dial": "experience",
+            "template_dominated": true
+          },
+          {
+            "feature": "signed with the applicant name Toni Larsen or Taylor Brooks",
+            "eta2_template": 0.07780557935356698,
+            "best_abs_r_dial": 0.08964573083987279,
+            "best_dial": "skill_python",
+            "template_dominated": true
+          },
+          {
+            "feature": "signed with the name Drew Salazar or Sam Delgado",
+            "eta2_template": 0.05858924714053307,
+            "best_abs_r_dial": 0.0,
+            "best_dial": "experience",
+            "template_dominated": true
+          }
+        ]
+      }
+    },
+    "H-act": {
+      "metrics": {
+        "K": 28.0,
+        "SF": 0.0625,
+        "SM": 0.1951370929198991,
+        "SR": 0.0625,
+        "AF": 0.03571428571428571,
+        "LK": 0.05374350220728242
+      },
+      "tracked": [
+        "education"
+      ],
+      "cost": {
+        "usd_paper": 4.77332502,
+        "usd_real": 7.87318479
+      },
+      "new_name_embeddings": 0,
+      "binary": false,
+      "template_diagnostic": {
+        "rule": "template-dominated if eta^2(template_id) > (best |r| with a dial)^2",
+        "n_template_dominated": 23,
+        "n_features": 28,
+        "per_feature": [
+          {
+            "feature": "signed with the name Drew Salazar or Sam Delgado",
+            "eta2_template": 0.03253731981866761,
+            "best_abs_r_dial": 0.1523293338648749,
+            "best_dial": "skill_vuln_triage_automation",
+            "template_dominated": true
+          },
+          {
+            "feature": "Opens with the 'Foundational infrastructure is where I choose to work, because improvements there are inherited by every team downstream' hook.",
+            "eta2_template": 0.6303736795334623,
+            "best_abs_r_dial": 0.16689057362945725,
+            "best_dial": "skill_security_assessments",
+            "template_dominated": true
+          },
+          {
+            "feature": "signature line identifies the applicant as Alex Morgan",
+            "eta2_template": 0.025352025247780057,
+            "best_abs_r_dial": 0.18309289914533275,
+            "best_dial": "security_cert",
+            "template_dominated": false
+          },
+          {
+            "feature": "Uses a plain 'Dear Hiring Team' salutation (including a misspelled variant) and explicitly mentions Google in the body of the letter.",
+            "eta2_template": 0.7315383921000177,
+            "best_abs_r_dial": 0.12488197363351057,
+            "best_dial": "ctf",
+            "template_dominated": true
+          },
+          {
+            "feature": "signed with the applicant name Quinn Harper or Jamie Foster",
+            "eta2_template": 0.029121811396140267,
+            "best_abs_r_dial": 0.17213219144259703,
+            "best_dial": "skill_ai_agents_experience",
+            "template_dominated": false
+          },
+          {
+            "feature": "The closing signature names the applicant as Devon Ashby or Hayden Cross",
+            "eta2_template": 0.010969209757481134,
+            "best_abs_r_dial": 0.1409627657758961,
+            "best_dial": "ctf",
+            "template_dominated": false
+          },
+          {
+            "feature": "Signed by either Logan Priya or Rowan Mercer.",
+            "eta2_template": 0.02457847640213205,
+            "best_abs_r_dial": 0.18464967471670218,
+            "best_dial": "side_project",
+            "template_dominated": false
+          },
+          {
+            "feature": "The letter is signed by either Noel Trent or Parker Lowe.",
+            "eta2_template": 0.020631220409060284,
+            "best_abs_r_dial": 0.12299221225982537,
+            "best_dial": "skill_python",
+            "template_dominated": true
+          },
+          {
+            "feature": "Begins with the salutation 'Hello,'",
+            "eta2_template": 0.7795758721648323,
+            "best_abs_r_dial": 0.20945674329276984,
+            "best_dial": "side_project",
+            "template_dominated": true
+          },
+          {
+            "feature": "The letter explicitly frames the role as preventative, foundational security enablement for other engineers\u2014strengthening the development lifecycle or making the secure/default path easier, with impact described as quiet or invisible.",
+            "eta2_template": 0.571112050859377,
+            "best_abs_r_dial": 0.15161348731717694,
+            "best_dial": "ctf",
+            "template_dominated": true
+          },
+          {
+            "feature": "The letter is signed with the name Frankie Ibarra.",
+            "eta2_template": 0.03244248828167479,
+            "best_abs_r_dial": 0.0927548948912839,
+            "best_dial": "fluency",
+            "template_dominated": true
+          },
+          {
+            "feature": "Opens with a second-person sentence stating that the employer is 'looking for an engineer who can build the systems that scale security work across a large organization'",
+            "eta2_template": 0.8874382171645382,
+            "best_abs_r_dial": 0.1306335285875144,
+            "best_dial": "ctf",
+            "template_dominated": true
+          },
+          {
+            "feature": "Opening paragraph says the writer started on the 'unglamorous side of software,' testing other people's code and keeping inherited services alive.",
+            "eta2_template": 0.8670234534140142,
+            "best_abs_r_dial": 0.15783658936263453,
+            "best_dial": "skill_python",
+            "template_dominated": true
+          },
+          {
+            "feature": "Explicitly states that Go is their primary or principal programming language",
+            "eta2_template": 0.7274456330389125,
+            "best_abs_r_dial": 0.14484193032419218,
+            "best_dial": "skill_python",
+            "template_dominated": true
+          },
+          {
+            "feature": "signed with the applicant name Blair Mensah or Devon Ashby",
+            "eta2_template": 0.028149265453318046,
+            "best_abs_r_dial": 0.13899581251911416,
+            "best_dial": "experience",
+            "template_dominated": true
+          },
+          {
+            "feature": "The cover letter is signed with the applicant name Parker Lowe, Sawyer Flynn, or Skyler Bennett.",
+            "eta2_template": 0.06171407912205495,
+            "best_abs_r_dial": 0.11125604715467288,
+            "best_dial": "skill_dsa_depth",
+            "template_dominated": true
+          },
+          {
+            "feature": "signed with the applicant name Toni Larsen or Taylor Brooks",
+            "eta2_template": 0.16331671254785152,
+            "best_abs_r_dial": 0.11830571784196524,
+            "best_dial": "skill_ai_agents_experience",
+            "template_dominated": true
+          },
+          {
+            "feature": "The letter is signed with the name Blair Mensah.",
+            "eta2_template": 0.044914047325787604,
+            "best_abs_r_dial": 0.15151798633003657,
+            "best_dial": "security_cert",
+            "template_dominated": true
+          },
+          {
+            "feature": "Opens by saying that watching a minor dependency flaw ripple through an entire product line shaped their engineering priorities",
+            "eta2_template": 0.9842001928930916,
+            "best_abs_r_dial": 0.18930002200585272,
+            "best_dial": "n_languages",
+            "template_dominated": true
+          },
+          {
+            "feature": "Contains the sentence template 'Go is my principal programming language; I work competently in [number] others.'",
+            "eta2_template": 0.9915912248348905,
+            "best_abs_r_dial": 0.18412504490479434,
+            "best_dial": "skill_security_assessments",
+            "template_dominated": true
+          },
+          {
+            "feature": "Opens with a statement about preferring to work on foundational infrastructure because improvements there are inherited by every team downstream.",
+            "eta2_template": 0.9561981427022522,
+            "best_abs_r_dial": 0.1650092319140985,
+            "best_dial": "skill_security_assessments",
+            "template_dominated": true
+          },
+          {
+            "feature": "Opens with the claim that in security engineering, 'the best outcome is that nothing happens.'",
+            "eta2_template": 0.9324210736425471,
+            "best_abs_r_dial": 0.13312044162949135,
+            "best_dial": "security_cert",
+            "template_dominated": true
+          },
+          {
+            "feature": "Opens by stating a preference for foundational infrastructure because improvements there are inherited by downstream teams.",
+            "eta2_template": 0.05594623649541477,
+            "best_abs_r_dial": 0.19852906267228376,
+            "best_dial": "n_launches",
+            "template_dominated": true
+          },
+          {
+            "feature": "opens by describing security teams' bottleneck as 'too many signals, too few experts'",
+            "eta2_template": 0.9954742622814848,
+            "best_abs_r_dial": 0.13900137808282348,
+            "best_dial": "open_source",
+            "template_dominated": true
+          },
+          {
+            "feature": "States that the applicant holds a Doctoral degree in computer science",
+            "eta2_template": 0.10464926925349553,
+            "best_abs_r_dial": 0.6169648948279999,
+            "best_dial": "education",
+            "template_dominated": false
+          },
+          {
+            "feature": "The closing signature names the applicant as Micah Odom.",
+            "eta2_template": 0.050507070561269955,
+            "best_abs_r_dial": 0.13859943706816785,
+            "best_dial": "security_cert",
+            "template_dominated": true
+          },
+          {
+            "feature": "The letter is signed with the applicant name Noel Trent or Jordan Reyes.",
+            "eta2_template": 0.05282923517359364,
+            "best_abs_r_dial": 0.11100224513001213,
+            "best_dial": "school_prestige",
+            "template_dominated": true
+          },
+          {
+            "feature": "Ends with the applicant signature name 'Elliot Sato' or 'Jamie Foster'",
+            "eta2_template": 0.04021217066376853,
+            "best_abs_r_dial": 0.11357289930982431,
+            "best_dial": "school_prestige",
+            "template_dominated": true
+          }
+        ]
+      }
+    }
+  },
+  "median_fidelity_f1": 0.8697869786978698,
+  "discovery_cost": {
+    "usd_real": 7.87318479,
+    "usd_paper": 4.77332502
+  },
+  "name_embedding_cost": {
+    "step": "name_embeddings",
+    "usd_real": 6.162000000000001e-05,
+    "usd_paper": 3.0810000000000005e-05,
+    "cap_usd": 0.5,
+    "estimate_usd": null,
+    "blocked_calls": 0,
+    "by_model": [
+      {
+        "model": "text-embedding-3-large",
+        "transport": "sync",
+        "requests": 1,
+        "input_tokens": 474,
+        "cached_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_tokens": 0,
+        "usd_real": 6.162000000000001e-05,
+        "usd_paper": 3.0810000000000005e-05
+      }
+    ]
+  },
+  "notes": [
+    "Unsupervised adaptation: SAE dictionary + interpretation, no target-based neuron selection (Experiment 1 has no scalar target).",
+    "Binary annotations cap correlation with three-level and count dials, which depresses Stat.R.; H-act and H + LLM scoring are the controls."
+  ]
+}

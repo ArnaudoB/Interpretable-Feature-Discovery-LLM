@@ -45,9 +45,22 @@ def emit(
     print(f"  {label:<24} {len(ours):>2} rows -> {name}")
 
 
+def with_baselines(acc: pd.DataFrame) -> pd.DataFrame:
+    """Add the HypotheSAEs / LLooM arms refitted by step 22 (results/hypothesaes/predict.json)."""
+    p = C.RESULTS / "hypothesaes" / "predict.json"
+    if not p.exists():
+        return acc
+    arms = json.loads(p.read_text())["arms"]
+    extra = pd.DataFrame(
+        {a: {"acc": r["acc"], "ci_lo": r["ci"][0], "ci_hi": r["ci"][1], "dims": r["dims"]}
+         for a, r in arms.items() if a in C.BASELINE_ARMS}
+    ).T
+    return pd.concat([acc, extra])
+
+
 def acc_rows(acc: pd.DataFrame, arms: list[str], appendix: bool) -> list[str]:
     rows = []
-    for arm in arms:
+    for arm in (a for a in arms if a in acc.index):
         r = acc.loc[arm]
         name = C.ARM_TEX.get(arm, arm)
         a = f"{half_up(100 * r.acc, 2)}\\%"
@@ -74,6 +87,7 @@ def main() -> int:
     out = C.RESULTS / "tables"
     out.mkdir(parents=True, exist_ok=True)
     acc = pd.read_csv(C.RESULTS / "accuracy.csv").set_index("arm")
+    acc = with_baselines(acc)
 
     # ---- accuracy ------------------------------------------------------------ #
     emit(

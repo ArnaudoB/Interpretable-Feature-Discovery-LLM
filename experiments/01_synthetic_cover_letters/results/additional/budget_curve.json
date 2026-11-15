@@ -1,0 +1,579 @@
+{
+  "sanity_gate": {
+    "passed": true,
+    "d40": {
+      "K": {
+        "observed": 21.0,
+        "published": 21.0
+      },
+      "SF": {
+        "observed": 1.0,
+        "published": 1.0
+      },
+      "SM": {
+        "observed": 0.8503718309395845,
+        "published": 0.8503718309395845
+      },
+      "SR": {
+        "observed": 1.0,
+        "published": 1.0
+      },
+      "AF": {
+        "observed": 0.7619047619047619,
+        "published": 0.7619047619047619
+      },
+      "LK": {
+        "observed": 0.09043001775102105,
+        "published": 0.090430017751021
+      },
+      "USD": {
+        "observed": 3.449711375000011,
+        "published": 3.4497113750000055
+      }
+    }
+  },
+  "design": {
+    "grid": [
+      1,
+      2,
+      3,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      40
+    ],
+    "R": 20,
+    "rng": "numpy.random.default_rng(0), d in grid order",
+    "taxonomy": "frozen canonical (gated/llm_taxonomy, 33 incl. Other)",
+    "guard": "08b's kept >= 16 guard removed; kept = 0 -> SF=SR=SM=0, AF/LK NaN"
+  },
+  "cost": {
+    "taxonomy_call_usd": 0.23529125,
+    "basis": "Batch-API prices, core/judging/pricing.py"
+  },
+  "per_d": {
+    "1": {
+      "USD": {
+        "mean": 0.31588645625000006,
+        "min": 0.31359925,
+        "max": 0.3180112500000001
+      },
+      "K": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "kept": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "SF": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "tracked_of_16": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "SM": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "SR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "AF": {
+        "mean": null,
+        "min": null,
+        "max": null
+      },
+      "LK": {
+        "mean": null,
+        "min": null,
+        "max": null
+      },
+      "n_draws": 20,
+      "n_draws_kept0": 20,
+      "n_draws_AF_nan": 20
+    },
+    "2": {
+      "USD": {
+        "mean": 0.39679418125000004,
+        "min": 0.39343425000000004,
+        "max": 0.39975325000000006
+      },
+      "K": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "kept": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "SF": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "tracked_of_16": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "SM": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "SR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "AF": {
+        "mean": null,
+        "min": null,
+        "max": null
+      },
+      "LK": {
+        "mean": null,
+        "min": null,
+        "max": null
+      },
+      "n_draws": 20,
+      "n_draws_kept0": 20,
+      "n_draws_AF_nan": 20
+    },
+    "3": {
+      "USD": {
+        "mean": 0.4758956875,
+        "min": 0.47401275,
+        "max": 0.47818025000000003
+      },
+      "K": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "kept": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "SF": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "tracked_of_16": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "SM": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "SR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "AF": {
+        "mean": null,
+        "min": null,
+        "max": null
+      },
+      "LK": {
+        "mean": null,
+        "min": null,
+        "max": null
+      },
+      "n_draws": 20,
+      "n_draws_kept0": 20,
+      "n_draws_AF_nan": 20
+    },
+    "5": {
+      "USD": {
+        "mean": 0.63692464375,
+        "min": 0.6318852499999996,
+        "max": 0.6427482499999998
+      },
+      "K": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "kept": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "SF": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "tracked_of_16": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "SM": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "SR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "AF": {
+        "mean": null,
+        "min": null,
+        "max": null
+      },
+      "LK": {
+        "mean": null,
+        "min": null,
+        "max": null
+      },
+      "n_draws": 20,
+      "n_draws_kept0": 20,
+      "n_draws_AF_nan": 20
+    },
+    "10": {
+      "USD": {
+        "mean": 1.03906495625,
+        "min": 1.0323282500000004,
+        "max": 1.0456942499999997
+      },
+      "K": {
+        "mean": 9.15,
+        "min": 6.0,
+        "max": 12.0
+      },
+      "kept": {
+        "mean": 9.15,
+        "min": 6.0,
+        "max": 12.0
+      },
+      "SF": {
+        "mean": 0.56875,
+        "min": 0.375,
+        "max": 0.6875
+      },
+      "tracked_of_16": {
+        "mean": 9.1,
+        "min": 6.0,
+        "max": 11.0
+      },
+      "SM": {
+        "mean": 0.5260187294695237,
+        "min": 0.38848029456988104,
+        "max": 0.608945405217965
+      },
+      "SR": {
+        "mean": 0.534375,
+        "min": 0.3125,
+        "max": 0.6875
+      },
+      "AF": {
+        "mean": 0.9958333333333332,
+        "min": 0.9166666666666666,
+        "max": 1.0
+      },
+      "LK": {
+        "mean": 0.07915514761630679,
+        "min": 0.06504385480741545,
+        "max": 0.0879870399218176
+      },
+      "n_draws": 20,
+      "n_draws_kept0": 0,
+      "n_draws_AF_nan": 0
+    },
+    "15": {
+      "USD": {
+        "mean": 1.442260281249999,
+        "min": 1.4353137500000004,
+        "max": 1.4476932499999997
+      },
+      "K": {
+        "mean": 13.25,
+        "min": 12.0,
+        "max": 15.0
+      },
+      "kept": {
+        "mean": 13.25,
+        "min": 12.0,
+        "max": 15.0
+      },
+      "SF": {
+        "mean": 0.825,
+        "min": 0.75,
+        "max": 0.9375
+      },
+      "tracked_of_16": {
+        "mean": 13.2,
+        "min": 12.0,
+        "max": 15.0
+      },
+      "SM": {
+        "mean": 0.7130449810436355,
+        "min": 0.6618396793868488,
+        "max": 0.7593809691778985
+      },
+      "SR": {
+        "mean": 0.7625,
+        "min": 0.6875,
+        "max": 0.875
+      },
+      "AF": {
+        "mean": 0.9964285714285716,
+        "min": 0.9285714285714286,
+        "max": 1.0
+      },
+      "LK": {
+        "mean": 0.08784277702866165,
+        "min": 0.08037988177399052,
+        "max": 0.09724841527736262
+      },
+      "n_draws": 20,
+      "n_draws_kept0": 0,
+      "n_draws_AF_nan": 0
+    },
+    "20": {
+      "USD": {
+        "mean": 1.8414982749999997,
+        "min": 1.8341948749999961,
+        "max": 1.8468347500000006
+      },
+      "K": {
+        "mean": 14.7,
+        "min": 14.0,
+        "max": 16.0
+      },
+      "kept": {
+        "mean": 14.7,
+        "min": 14.0,
+        "max": 16.0
+      },
+      "SF": {
+        "mean": 0.909375,
+        "min": 0.875,
+        "max": 0.9375
+      },
+      "tracked_of_16": {
+        "mean": 14.55,
+        "min": 14.0,
+        "max": 15.0
+      },
+      "SM": {
+        "mean": 0.772860347507484,
+        "min": 0.7565755811778216,
+        "max": 0.7858272016355856
+      },
+      "SR": {
+        "mean": 0.846875,
+        "min": 0.8125,
+        "max": 0.875
+      },
+      "AF": {
+        "mean": 0.9904166666666667,
+        "min": 0.9333333333333333,
+        "max": 1.0
+      },
+      "LK": {
+        "mean": 0.08958457077106649,
+        "min": 0.0853268623445824,
+        "max": 0.0944884697369683
+      },
+      "n_draws": 20,
+      "n_draws_kept0": 0,
+      "n_draws_AF_nan": 0
+    },
+    "25": {
+      "USD": {
+        "mean": 2.2437029125000008,
+        "min": 2.237677375,
+        "max": 2.251282875
+      },
+      "K": {
+        "mean": 15.45,
+        "min": 14.0,
+        "max": 18.0
+      },
+      "kept": {
+        "mean": 15.45,
+        "min": 14.0,
+        "max": 18.0
+      },
+      "SF": {
+        "mean": 0.909375,
+        "min": 0.875,
+        "max": 0.9375
+      },
+      "tracked_of_16": {
+        "mean": 14.55,
+        "min": 14.0,
+        "max": 15.0
+      },
+      "SM": {
+        "mean": 0.7871533239746833,
+        "min": 0.7713338157440603,
+        "max": 0.7965533469928012
+      },
+      "SR": {
+        "mean": 0.85,
+        "min": 0.8125,
+        "max": 0.875
+      },
+      "AF": {
+        "mean": 0.9463194444444444,
+        "min": 0.875,
+        "max": 1.0
+      },
+      "LK": {
+        "mean": 0.08986761314666677,
+        "min": 0.08536535451947376,
+        "max": 0.09173842183751418
+      },
+      "n_draws": 20,
+      "n_draws_kept0": 0,
+      "n_draws_AF_nan": 0
+    },
+    "30": {
+      "USD": {
+        "mean": 2.64633495000001,
+        "min": 2.6426663750000112,
+        "max": 2.6502083750000085
+      },
+      "K": {
+        "mean": 17.8,
+        "min": 16.0,
+        "max": 21.0
+      },
+      "kept": {
+        "mean": 17.8,
+        "min": 16.0,
+        "max": 21.0
+      },
+      "SF": {
+        "mean": 0.934375,
+        "min": 0.875,
+        "max": 1.0
+      },
+      "tracked_of_16": {
+        "mean": 14.95,
+        "min": 14.0,
+        "max": 16.0
+      },
+      "SM": {
+        "mean": 0.8069653017587474,
+        "min": 0.7862972253507012,
+        "max": 0.8473524581223151
+      },
+      "SR": {
+        "mean": 0.88125,
+        "min": 0.8125,
+        "max": 1.0
+      },
+      "AF": {
+        "mean": 0.8587119145903974,
+        "min": 0.7777777777777778,
+        "max": 0.9411764705882353
+      },
+      "LK": {
+        "mean": 0.09160407130227136,
+        "min": 0.08929236284711584,
+        "max": 0.09361288488051439
+      },
+      "n_draws": 20,
+      "n_draws_kept0": 0,
+      "n_draws_AF_nan": 0
+    },
+    "40": {
+      "USD": {
+        "mean": 3.449711375000011,
+        "min": 3.449711375000011,
+        "max": 3.449711375000011
+      },
+      "K": {
+        "mean": 21.0,
+        "min": 21.0,
+        "max": 21.0
+      },
+      "kept": {
+        "mean": 21.0,
+        "min": 21.0,
+        "max": 21.0
+      },
+      "SF": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "tracked_of_16": {
+        "mean": 16.0,
+        "min": 16.0,
+        "max": 16.0
+      },
+      "SM": {
+        "mean": 0.8503718309395845,
+        "min": 0.8503718309395845,
+        "max": 0.8503718309395845
+      },
+      "SR": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "AF": {
+        "mean": 0.7619047619047619,
+        "min": 0.7619047619047619,
+        "max": 0.7619047619047619
+      },
+      "LK": {
+        "mean": 0.09043001775102105,
+        "min": 0.09043001775102105,
+        "max": 0.09043001775102105
+      },
+      "n_draws": 1,
+      "n_draws_kept0": 0,
+      "n_draws_AF_nan": 0
+    }
+  },
+  "summary": {
+    "smallest_mean_cost_mean_tracked_ge_13": {
+      "d": 15,
+      "mean_USD": 1.442260281249999,
+      "mean_tracked": 13.2
+    },
+    "smallest_mean_cost_mean_tracked_ge_15": {
+      "d": 40,
+      "mean_USD": 3.449711375000011,
+      "mean_tracked": 16.0
+    },
+    "at_cost_closest_to_0.26": {
+      "d": 1,
+      "mean_USD": 0.31588645625000006,
+      "mean_tracked": 0.0,
+      "mean_SemR": 0.0
+    },
+    "note": "the taxonomy call alone costs $0.235 and one matching ~$0.08, so no draw can cost $0.26; the cheapest budget is d = 1"
+  },
+  "caveat": "the taxonomy is frozen at the one built from all 40 matchings, so small-budget draws inherit a vocabulary they did not discover themselves; low-d recovery is therefore optimistic"
+}

@@ -1,0 +1,719 @@
+{
+  "experiment": "04_iclr_ai_reviews",
+  "n": 55,
+  "numbers": [
+    {
+      "id": "data.papers",
+      "where": "Sec. sec:iclr; App. app:iclr-dataset",
+      "what": "papers (one human and one AI review each)",
+      "value": 1481
+    },
+    {
+      "id": "features.sizes",
+      "where": "Sec. sec:iclr; Table tab:iclr-main",
+      "what": "features in D, P, L, H",
+      "value": {
+        "D": 30,
+        "L": 9,
+        "P": 18,
+        "H": 30
+      }
+    },
+    {
+      "id": "discovery.reviews",
+      "where": "Sec. sec:iclr",
+      "what": "discovery reviews and papers",
+      "value": {
+        "reviews": 300,
+        "papers": 150
+      }
+    },
+    {
+      "id": "split.heldout_papers",
+      "where": "Sec. sec:iclr",
+      "what": "held-out papers",
+      "value": 1081
+    },
+    {
+      "id": "transfer.D_range",
+      "where": "Sec. sec:iclr",
+      "what": "D's paired accuracy (%) when the generator or the prompt changes: min, max",
+      "value": [
+        89.5,
+        99.2
+      ]
+    },
+    {
+      "id": "H.topical",
+      "where": "Sec. sec:iclr; App. app:methods-iclr",
+      "what": "H hypotheses that name the paper's topic (annotations/H_topics.csv), of all",
+      "value": {
+        "topical": 17,
+        "of": 30
+      }
+    },
+    {
+      "id": "P.vs_D_paired_voice",
+      "where": "Sec. sec:iclr",
+      "what": "P ahead of D, paired, voice prompt (GPT, Haiku), points",
+      "value": [
+        2.8,
+        4.1
+      ]
+    },
+    {
+      "id": "P.vs_D_single_range",
+      "where": "Sec. sec:iclr; App. app:iclr-additional-results",
+      "what": "P ahead of D in single-review AUC on every version: min, max (AUC points)",
+      "value": {
+        "all_versions_ahead": true,
+        "min": 0.5,
+        "max": 4.5
+      }
+    },
+    {
+      "id": "L.concepts",
+      "where": "Sec. sec:iclr; App. app:methods-iclr",
+      "what": "LLooM: maximum concepts allowed, concepts returned",
+      "value": {
+        "allowed": 30,
+        "returned": 9
+      }
+    },
+    {
+      "id": "scoring.reviews",
+      "where": "Sec. sec:iclr; App. app:methods-iclr",
+      "what": "reviews scored by Jev (human + four AI versions)",
+      "value": 7405
+    },
+    {
+      "id": "cost.D_training",
+      "where": "Sec. sec:iclr; App. app:methods-iclr",
+      "what": "Jev scoring of D on the training version (USD)",
+      "value": 0.79
+    },
+    {
+      "id": "scale.full_discovery",
+      "where": "Sec. sec:iclr",
+      "what": "comparisons for discovery on every review at the same degree (n x 40 / 2)",
+      "value": 148100
+    },
+    {
+      "id": "main.gpt_g1",
+      "where": "Table tab:iclr-main",
+      "what": "gpt_g1: paired D accuracy (%), D-L, D-P, D-H (points, * = Holm significant); single-review D AUC x 100, D-L, D-P, D-H (AUC points)",
+      "value": {
+        "paired": {
+          "D": 99.7,
+          "D-L": 2.1,
+          "D-P": -0.2,
+          "D-H": 0.6,
+          "star": {
+            "D-L": true,
+            "D-P": false,
+            "D-H": false
+          }
+        },
+        "single": {
+          "D": 99.5,
+          "D-L": 2.3,
+          "D-P": -0.5,
+          "D-H": 0.7
+        }
+      }
+    },
+    {
+      "id": "main.gpt_voice",
+      "where": "Table tab:iclr-main",
+      "what": "gpt_voice: paired D accuracy (%), D-L, D-P, D-H (points, * = Holm significant); single-review D AUC x 100, D-L, D-P, D-H (AUC points)",
+      "value": {
+        "paired": {
+          "D": 96.5,
+          "D-L": 2.2,
+          "D-P": -2.8,
+          "D-H": 15.6,
+          "star": {
+            "D-L": true,
+            "D-P": true,
+            "D-H": true
+          }
+        },
+        "single": {
+          "D": 97.6,
+          "D-L": 6.5,
+          "D-P": -1.9,
+          "D-H": 18.0
+        }
+      }
+    },
+    {
+      "id": "main.haiku_g1",
+      "where": "Table tab:iclr-main",
+      "what": "haiku_g1: paired D accuracy (%), D-L, D-P, D-H (points, * = Holm significant); single-review D AUC x 100, D-L, D-P, D-H (AUC points)",
+      "value": {
+        "paired": {
+          "D": 99.2,
+          "D-L": 8.5,
+          "D-P": 0.3,
+          "D-H": 17.9,
+          "star": {
+            "D-L": true,
+            "D-P": false,
+            "D-H": true
+          }
+        },
+        "single": {
+          "D": 99.3,
+          "D-L": 14.5,
+          "D-P": -0.5,
+          "D-H": 15.4
+        }
+      }
+    },
+    {
+      "id": "main.haiku_voice",
+      "where": "Table tab:iclr-main",
+      "what": "haiku_voice: paired D accuracy (%), D-L, D-P, D-H (points, * = Holm significant); single-review D AUC x 100, D-L, D-P, D-H (AUC points)",
+      "value": {
+        "paired": {
+          "D": 89.5,
+          "D-L": 7.9,
+          "D-P": -4.1,
+          "D-H": 37.3,
+          "star": {
+            "D-L": true,
+            "D-P": true,
+            "D-H": true
+          }
+        },
+        "single": {
+          "D": 93.2,
+          "D-L": 21.7,
+          "D-P": -4.5,
+          "D-H": 28.2
+        }
+      }
+    },
+    {
+      "id": "data.sample",
+      "where": "App. app:iclr-dataset",
+      "what": "papers sampled per year; excluded (no eligible human review); kept",
+      "value": {
+        "per_year": {
+          "2020": 500,
+          "2021": 500,
+          "2022": 500
+        },
+        "excluded": 19,
+        "kept": 1481
+      }
+    },
+    {
+      "id": "data.pages_kept_median",
+      "where": "App. app:iclr-dataset",
+      "what": "median pages of the main-text cut, over the kept papers",
+      "value": 9.0
+    },
+    {
+      "id": "split.sizes",
+      "where": "App. app:iclr-dataset; App. app:methods-iclr",
+      "what": "training papers, held-out papers, discovery papers",
+      "value": {
+        "train": 400,
+        "heldout": 1081,
+        "discovery": 150
+      }
+    },
+    {
+      "id": "generation.failed",
+      "where": "App. app:iclr-dataset",
+      "what": "papers whose generation failed (original prompt)",
+      "value": 0
+    },
+    {
+      "id": "generation.length_ratio",
+      "where": "App. app:iclr-dataset",
+      "what": "median AI/human word ratio per year (original prompt): by year, min, max",
+      "value": {
+        "by_year": {
+          "2020": 1.22,
+          "2021": 1.13,
+          "2022": 1.11
+        },
+        "min": 1.11,
+        "max": 1.22
+      }
+    },
+    {
+      "id": "generation.anachronisms_ai",
+      "where": "App. app:iclr-dataset",
+      "what": "share of AI reviews with an anachronism",
+      "value": 0.0
+    },
+    {
+      "id": "versions.generated",
+      "where": "App. app:iclr-dataset",
+      "what": "reviews generated per additional version, and failures",
+      "value": {
+        "gpt_voice": {
+          "n_ok": 1481,
+          "n_failed": 0
+        },
+        "haiku_g1": {
+          "n_ok": 1481,
+          "n_failed": 0
+        },
+        "haiku_voice": {
+          "n_ok": 1481,
+          "n_failed": 0
+        }
+      }
+    },
+    {
+      "id": "versions.haiku_2022_length",
+      "where": "App. app:iclr-dataset",
+      "what": "median AI/human word ratio of Claude Haiku 5.5 on the 2022 form (original, voice)",
+      "value": [
+        1.31,
+        1.5
+      ]
+    },
+    {
+      "id": "versions.no2022",
+      "where": "App. app:iclr-dataset",
+      "what": "largest change in D on Haiku reviews when 2022 is removed: paired accuracy (points) and single-review AUC, and the bound at the paper's precision (rounded up)",
+      "value": {
+        "paired_points": 0.283,
+        "single_auc": 0.0023,
+        "paired_points_at_most": 0.3,
+        "single_auc_at_most": 0.003
+      }
+    },
+    {
+      "id": "task.sizes",
+      "where": "App. app:methods-iclr",
+      "what": "training pairs, held-out pairs, training reviews, held-out reviews per version",
+      "value": {
+        "train_pairs": 400,
+        "heldout_pairs": 1081,
+        "train_reviews": 800,
+        "heldout_reviews": 2162
+      }
+    },
+    {
+      "id": "task.c_grid",
+      "where": "App. app:methods-iclr",
+      "what": "values in the penalty grid, CV folds",
+      "value": {
+        "grid": 13,
+        "folds": 5
+      }
+    },
+    {
+      "id": "discovery.graph",
+      "where": "App. app:methods-iclr",
+      "what": "comparison graph: degree, comparisons, same-paper comparisons",
+      "value": {
+        "degree": 40,
+        "comparisons": 6000,
+        "same_paper": 0
+      }
+    },
+    {
+      "id": "discovery.citations",
+      "where": "App. app:methods-iclr",
+      "what": "dimensions per comparison, citations, distinct phrases",
+      "value": {
+        "per_comparison": 9.33,
+        "citations": 55961,
+        "distinct_phrases": 21303
+      }
+    },
+    {
+      "id": "taxonomy.sizes",
+      "where": "App. app:methods-iclr",
+      "what": "dimensions cited >= 3 times, their share of citations (%), criteria, D (without Other)",
+      "value": {
+        "dimensions": 3432,
+        "coverage_pct": 64,
+        "criteria": 31,
+        "D": 30
+      }
+    },
+    {
+      "id": "P.draws",
+      "where": "App. app:methods-iclr",
+      "what": "features named per draw over the draws: n draws, mean, SD, min, max, draw 0",
+      "value": {
+        "draws": 10,
+        "mean": 18.5,
+        "sd": 1.0,
+        "min": 17,
+        "max": 20,
+        "draw0": 18
+      }
+    },
+    {
+      "id": "H.sae",
+      "where": "App. app:methods-iclr",
+      "what": "HypotheSAEs: top-K, SAE training reviews, selected neurons",
+      "value": {
+        "K": 4,
+        "train_reviews": 800,
+        "neurons": 30
+      }
+    },
+    {
+      "id": "validation.agreement",
+      "where": "App. app:methods-iclr",
+      "what": "scorer check: reviews, median Spearman Jev vs GPT mean, GPT test-retest",
+      "value": {
+        "reviews": 150,
+        "agreement": 0.81,
+        "test_retest": 0.79
+      }
+    },
+    {
+      "id": "cost.parts",
+      "where": "App. app:methods-iclr",
+      "what": "USD at list prices: the experiment on the training version, the three additional versions, P",
+      "value": {
+        "experiment": 47.64,
+        "versions": 25.32,
+        "P": 1.95
+      }
+    },
+    {
+      "id": "add.training_version",
+      "where": "App. app:iclr-additional-results",
+      "what": "training version: D-L paired and single; |D-P|, |D-H| below one point",
+      "value": {
+        "D-L_paired": 2.1,
+        "D-L_single": 2.3,
+        "within_one_point": true
+      }
+    },
+    {
+      "id": "add.lead_H",
+      "where": "App. app:iclr-additional-results",
+      "what": "D's lead over H on the three other versions: paired min, max; single min, max",
+      "value": {
+        "paired": [
+          15.6,
+          37.3
+        ],
+        "single": [
+          15.4,
+          28.2
+        ]
+      }
+    },
+    {
+      "id": "add.lead_L",
+      "where": "App. app:iclr-additional-results",
+      "what": "D's lead over L on the three other versions: paired min, max; single min, max",
+      "value": {
+        "paired": [
+          2.2,
+          8.5
+        ],
+        "single": [
+          6.5,
+          21.7
+        ]
+      }
+    },
+    {
+      "id": "add.P_paired",
+      "where": "App. app:iclr-additional-results",
+      "what": "D-P paired: original prompt (GPT, Haiku), voice prompt (GPT, Haiku)",
+      "value": {
+        "original": [
+          -0.2,
+          0.3
+        ],
+        "voice": [
+          -2.8,
+          -4.1
+        ]
+      }
+    },
+    {
+      "id": "add.mixed_L",
+      "where": "App. app:iclr-additional-results",
+      "what": "mixed training (three versions in, the fourth held out): D-L single-review, min, max (AUC points)",
+      "value": [
+        3.2,
+        16.8
+      ]
+    },
+    {
+      "id": "add.mixed_P",
+      "where": "App. app:iclr-additional-results",
+      "what": "mixed training: D-P single-review when GPT original is held out, and the largest |D-P| on the other three",
+      "value": {
+        "gpt_g1": -3.0,
+        "others_max_abs": 0.3
+      }
+    },
+    {
+      "id": "paired.gpt_g1",
+      "where": "Table tab:iclr-transfer-paired",
+      "what": "gpt_g1: D accuracy (%); D minus L, P, H (points) with 95% interval; Holm star",
+      "value": {
+        "D": 99.7,
+        "L": [
+          2.1,
+          1.2,
+          3.1,
+          true
+        ],
+        "P": [
+          -0.2,
+          -0.6,
+          0.2,
+          false
+        ],
+        "H": [
+          0.6,
+          0.0,
+          1.3,
+          false
+        ]
+      }
+    },
+    {
+      "id": "single.gpt_g1",
+      "where": "Table tab:iclr-transfer-single",
+      "what": "gpt_g1: D AUC; D minus L, P, H (AUC points) with 95% interval",
+      "value": {
+        "D": 0.995,
+        "L": [
+          2.3,
+          1.7,
+          2.9
+        ],
+        "P": [
+          -0.5,
+          -0.8,
+          -0.3
+        ],
+        "H": [
+          0.7,
+          0.2,
+          1.1
+        ]
+      }
+    },
+    {
+      "id": "paired.gpt_voice",
+      "where": "Table tab:iclr-transfer-paired",
+      "what": "gpt_voice: D accuracy (%); D minus L, P, H (points) with 95% interval; Holm star",
+      "value": {
+        "D": 96.5,
+        "L": [
+          2.2,
+          0.6,
+          3.9,
+          true
+        ],
+        "P": [
+          -2.8,
+          -4.0,
+          -1.7,
+          true
+        ],
+        "H": [
+          15.6,
+          13.1,
+          18.3,
+          true
+        ]
+      }
+    },
+    {
+      "id": "single.gpt_voice",
+      "where": "Table tab:iclr-transfer-single",
+      "what": "gpt_voice: D AUC; D minus L, P, H (AUC points) with 95% interval",
+      "value": {
+        "D": 0.976,
+        "L": [
+          6.5,
+          5.3,
+          7.8
+        ],
+        "P": [
+          -1.9,
+          -2.5,
+          -1.4
+        ],
+        "H": [
+          18.0,
+          16.2,
+          19.8
+        ]
+      }
+    },
+    {
+      "id": "paired.haiku_g1",
+      "where": "Table tab:iclr-transfer-paired",
+      "what": "haiku_g1: D accuracy (%); D minus L, P, H (points) with 95% interval; Holm star",
+      "value": {
+        "D": 99.2,
+        "L": [
+          8.5,
+          6.8,
+          10.3,
+          true
+        ],
+        "P": [
+          0.3,
+          -0.5,
+          1.1,
+          false
+        ],
+        "H": [
+          17.9,
+          15.5,
+          20.4,
+          true
+        ]
+      }
+    },
+    {
+      "id": "single.haiku_g1",
+      "where": "Table tab:iclr-transfer-single",
+      "what": "haiku_g1: D AUC; D minus L, P, H (AUC points) with 95% interval",
+      "value": {
+        "D": 0.993,
+        "L": [
+          14.5,
+          12.9,
+          16.0
+        ],
+        "P": [
+          -0.5,
+          -0.8,
+          -0.2
+        ],
+        "H": [
+          15.4,
+          13.9,
+          17.1
+        ]
+      }
+    },
+    {
+      "id": "paired.haiku_voice",
+      "where": "Table tab:iclr-transfer-paired",
+      "what": "haiku_voice: D accuracy (%); D minus L, P, H (points) with 95% interval; Holm star",
+      "value": {
+        "D": 89.5,
+        "L": [
+          7.9,
+          5.1,
+          10.6,
+          true
+        ],
+        "P": [
+          -4.1,
+          -6.2,
+          -1.9,
+          true
+        ],
+        "H": [
+          37.3,
+          34.0,
+          40.7,
+          true
+        ]
+      }
+    },
+    {
+      "id": "single.haiku_voice",
+      "where": "Table tab:iclr-transfer-single",
+      "what": "haiku_voice: D AUC; D minus L, P, H (AUC points) with 95% interval",
+      "value": {
+        "D": 0.932,
+        "L": [
+          21.7,
+          19.5,
+          23.7
+        ],
+        "P": [
+          -4.5,
+          -5.5,
+          -3.5
+        ],
+        "H": [
+          28.2,
+          25.9,
+          30.6
+        ]
+      }
+    },
+    {
+      "id": "paired.holm_max",
+      "where": "Table tab:iclr-transfer-paired",
+      "what": "largest Holm-adjusted p among the starred contrasts (every version's family)",
+      "value": 0.021
+    },
+    {
+      "id": "matched.gpt_g1",
+      "where": "Table tab:iclr-transfer-matched",
+      "what": "gpt_g1: D on 9-feature subsets minus L, paired accuracy (points) with 95% interval",
+      "value": [
+        -2.5,
+        -3.4,
+        -1.5
+      ]
+    },
+    {
+      "id": "matched.gpt_voice",
+      "where": "Table tab:iclr-transfer-matched",
+      "what": "gpt_voice: D on 9-feature subsets minus L, paired accuracy (points) with 95% interval",
+      "value": [
+        -5.9,
+        -7.3,
+        -4.4
+      ]
+    },
+    {
+      "id": "matched.haiku_g1",
+      "where": "Table tab:iclr-transfer-matched",
+      "what": "haiku_g1: D on 9-feature subsets minus L, paired accuracy (points) with 95% interval",
+      "value": [
+        2.1,
+        0.5,
+        3.9
+      ]
+    },
+    {
+      "id": "matched.haiku_voice",
+      "where": "Table tab:iclr-transfer-matched",
+      "what": "haiku_voice: D on 9-feature subsets minus L, paired accuracy (points) with 95% interval",
+      "value": [
+        -3.2,
+        -5.4,
+        -1.0
+      ]
+    },
+    {
+      "id": "matched.behind_L",
+      "where": "App. app:iclr-additional-results",
+      "what": "versions on which size-matched D is behind L (paired)",
+      "value": 3
+    },
+    {
+      "id": "matched.single",
+      "where": "App. app:iclr-additional-results",
+      "what": "single-review D on 9-feature subsets minus L, per version (AUC points)",
+      "value": [
+        -3.0,
+        -4.4,
+        7.1,
+        5.2
+      ]
+    }
+  ]
+}

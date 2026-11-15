@@ -29,10 +29,10 @@ import textwrap
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-from matplotlib.lines import Line2D
 from matplotlib.ticker import MaxNLocator
 
 from interp_common import (
+    ABSENT_LABEL,
     COLORS,
     CORPORA,
     EXPERIMENT,
@@ -40,7 +40,9 @@ from interp_common import (
     ORDER,
     OUT,
     Z95,
+    absent_legend_handle,
     criteria_frame,
+    draw_outline_and_absent,
     load_clusters,
 )
 from paper_style import FULL_W, GREY, apply_style, save
@@ -154,9 +156,10 @@ def radar(
     fig, ax = plt.subplots(figsize=(FULL_W, 4.4), subplot_kw={"projection": "polar"})
     ax.set_theta_offset(np.pi / 2)
     ax.set_theta_direction(-1)
-    # A small hole at the centre: absent criteria sit at `lo`, and without it every judge
-    # missing a criterion collapses onto the origin. The floor VALUE is unchanged.
-    buffer = 0.12 * (hi - lo)
+    # A hole at the centre: absent criteria sit at `lo`, and without it every judge missing a
+    # criterion collapses onto the origin. It is wide enough for one cross per (axis, judge)
+    # on the floor ring. The floor VALUE is unchanged.
+    buffer = 0.30 * (hi - lo)
     ax.set_ylim(lo - buffer, hi)
     ticks = [
         t
@@ -166,16 +169,25 @@ def radar(
     if ticks:
         ax.set_yticks(ticks)
 
-    for j in ORDER:
+    for ji, j in enumerate(ORDER):
         raw = series[j]
         v = [lo if x is None else min(x, hi) for x in raw]
-        ax.plot(closed, v + v[:1], color=COLORS[j], lw=1.2, label=j, zorder=3)
+        # Up to n x 4 crosses share the floor ring: spread the judges evenly over it so
+        # crosses on neighbouring axes do not collide either.
+        draw_outline_and_absent(
+            ax,
+            ang,
+            raw,
+            v,
+            lo,
+            COLORS[j],
+            j,
+            ji,
+            len(ORDER),
+            lw=1.2,
+            offset=2 * np.pi / (n * len(ORDER)),
+        )
         ax.fill(closed, v + v[:1], color=COLORS[j], alpha=0.08, zorder=2)
-        absent = [(a_, lo) for a_, x in zip(ang, raw) if x is None]
-        if absent:
-            ax.scatter(
-                *zip(*absent), s=20, facecolors="none", edgecolors=COLORS[j], lw=1.1, zorder=4
-            )
         # Radial +/- z*SE segments, per vertex: four shaded bands would be unreadable.
         capw = 0.035 * 2 * np.pi / max(n, 1)
         for a_, x, e in zip(ang, raw, errs[j]):
@@ -204,8 +216,8 @@ def radar(
 
     handles = ax.get_legend_handles_labels()[0]
     labels = list(ORDER)
-    handles += [Line2D([], [], color=GREY, lw=0, marker="o", mfc="none", ms=4.5)]
-    labels += ["absent for that judge"]
+    handles += [absent_legend_handle(GREY)]
+    labels += [ABSENT_LABEL]
 
     ax.set_xticks(ang)
     ax.set_xticklabels(["\n".join(textwrap.wrap(a["label"], 13)) for a in axes], fontsize=6.8)

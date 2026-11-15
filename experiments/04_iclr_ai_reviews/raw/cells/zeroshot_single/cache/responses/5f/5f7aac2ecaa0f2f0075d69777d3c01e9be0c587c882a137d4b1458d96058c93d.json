@@ -1,0 +1,1 @@
+{"request_hash": "5f7aac2ecaa0f2f0075d69777d3c01e9be0c587c882a137d4b1458d96058c93d", "custom_id": "zss:gpt_voice:HylcapVtvB", "model": "gpt-5.4-mini-2026-03-17", "endpoint": "/v1/responses", "text": "{\"probability_ai\": 18}", "usage": {"input_tokens": 1730, "output_tokens": 16}, "source": "batch", "batch_id": "batch_6af56ed20dc08190aeaa8fd175ba47dc", "error": null}

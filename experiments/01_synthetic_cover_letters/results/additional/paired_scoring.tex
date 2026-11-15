@@ -1,0 +1,65 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{l r c r}
+\toprule
+& Difference & 95\% CI & Statistical better \\
+\midrule
+\multicolumn{4}{l}{\textbf{Gated-21 (fixed features) $-$ LLM-21 (1 rep)}} \\
+\midrule
+$\Delta K$ & $+0.00$ & $[+0.00,\ +0.00]$ & --- \\
+$\Delta$ Tracked & $+0.034$ & $[+0.000,\ +0.062]$ & $54\%$ \\
+$\Delta$ Stat.R. & $+0.019$ & $[-0.010,\ +0.044]$ & $88\%$ \\
+$\Delta$ Sem.R. & $+0.033$ & $[+0.000,\ +0.062]$ & $52\%$ \\
+$\Delta$ \textbf{Attrib.}$^{*}$ & $+0.111$ & $[+0.048,\ +0.190]$ & $100\%$ \\
+$\Delta$ LK & $-0.005$ & $[-0.013,\ +0.002]$ & $84\%$ \\
+\midrule
+\multicolumn{4}{l}{\textbf{Gated-21 (fixed features) $-$ LLM-21 (n*=20)}} \\
+\midrule
+$\Delta K$ & $+0.00$ & $[+0.00,\ +0.00]$ & --- \\
+$\Delta$ Tracked & $-0.001$ & $[+0.000,\ +0.000]$ & $0\%$ \\
+$\Delta$ \textbf{Stat.R.}$^{*}$ & $-0.045$ & $[-0.063,\ -0.025]$ & $0\%$ \\
+$\Delta$ Sem.R. & $-0.004$ & $[-0.062,\ +0.000]$ & $0\%$ \\
+$\Delta$ \textbf{Attrib.}$^{*}$ & $+0.119$ & $[+0.048,\ +0.190]$ & $100\%$ \\
+$\Delta$ \textbf{LK}$^{*}$ & $-0.009$ & $[-0.017,\ -0.000]$ & $98\%$ \\
+\midrule
+\multicolumn{4}{l}{\textbf{Ours (frozen taxonomy) $-$ LLM-21 (1 rep)}} \\
+\midrule
+$\Delta K$ & $-5.08$ & $[-7.00,\ -2.23]$ & --- \\
+$\Delta$ Tracked & $-0.037$ & $[-0.125,\ +0.000]$ & $2\%$ \\
+$\Delta$ Stat.R. & $-0.008$ & $[-0.041,\ +0.022]$ & $34\%$ \\
+$\Delta$ \textbf{Sem.R.}$^{*}$ & $-0.099$ & $[-0.188,\ -0.014]$ & $2\%$ \\
+$\Delta$ \textbf{Attrib.}$^{*}$ & $+0.296$ & $[+0.184,\ +0.418]$ & $100\%$ \\
+$\Delta$ LK & $-0.005$ & $[-0.012,\ +0.004]$ & $86\%$ \\
+\midrule
+\multicolumn{4}{l}{\textbf{Ours (frozen taxonomy) $-$ LLM-21 (n*=20)}} \\
+\midrule
+$\Delta K$ & $-5.08$ & $[-7.00,\ -2.23]$ & --- \\
+$\Delta$ \textbf{Tracked}$^{*}$ & $-0.072$ & $[-0.125,\ -0.014]$ & $0\%$ \\
+$\Delta$ \textbf{Stat.R.}$^{*}$ & $-0.072$ & $[-0.097,\ -0.035]$ & $0\%$ \\
+$\Delta$ \textbf{Sem.R.}$^{*}$ & $-0.135$ & $[-0.188,\ -0.014]$ & $0\%$ \\
+$\Delta$ \textbf{Attrib.}$^{*}$ & $+0.303$ & $[+0.177,\ +0.429]$ & $100\%$ \\
+$\Delta$ LK & $-0.008$ & $[-0.016,\ +0.003]$ & $92\%$ \\
+\midrule
+\multicolumn{4}{l}{\textbf{Ours (frozen taxonomy) $-$ LLM-32 (1 rep)}} \\
+\midrule
+$\Delta K$ & $-16.08$ & $[-18.00,\ -13.23]$ & --- \\
+$\Delta$ Tracked & $-0.031$ & $[-0.125,\ +0.062]$ & $8\%$ \\
+$\Delta$ Stat.R. & $+0.013$ & $[-0.035,\ +0.063]$ & $66\%$ \\
+$\Delta$ Sem.R. & $-0.045$ & $[-0.188,\ +0.111]$ & $18\%$ \\
+$\Delta$ \textbf{Attrib.}$^{*}$ & $+0.517$ & $[+0.405,\ +0.618]$ & $100\%$ \\
+$\Delta$ LK & $-0.002$ & $[-0.014,\ +0.009]$ & $68\%$ \\
+\midrule
+\multicolumn{4}{l}{\textbf{Ours (frozen taxonomy) $-$ LLM-32 (n*=14)}} \\
+\midrule
+$\Delta K$ & $-16.08$ & $[-18.00,\ -13.23]$ & --- \\
+$\Delta$ \textbf{Tracked}$^{*}$ & $-0.072$ & $[-0.125,\ -0.014]$ & $0\%$ \\
+$\Delta$ \textbf{Stat.R.}$^{*}$ & $-0.064$ & $[-0.090,\ -0.030]$ & $0\%$ \\
+$\Delta$ \textbf{Sem.R.}$^{*}$ & $-0.135$ & $[-0.188,\ -0.014]$ & $0\%$ \\
+$\Delta$ \textbf{Attrib.}$^{*}$ & $+0.498$ & $[+0.372,\ +0.618]$ & $100\%$ \\
+$\Delta$ \textbf{LK}$^{*}$ & $-0.011$ & $[-0.018,\ -0.002]$ & $100\%$ \\
+\bottomrule
+\end{tabular}
+\caption{Statistical versus LLM scoring of the same discovered features, paired over the $B=50$ letter resamples of tab:paired. Mean difference, $95\%$ percentile CI ($^{*}$: excludes zero), share of replicates in which the statistical arm wins in the metric's preferred direction. Gated arms are fitted on comparisons with both endpoints drawn (average degree $25.3$ against the designed $40$); LLM arms are unaffected.}
+\label{tab:rr-scoring}
+\end{table}

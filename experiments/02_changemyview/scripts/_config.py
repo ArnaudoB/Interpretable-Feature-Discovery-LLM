@@ -49,14 +49,16 @@ SCORE_ARMS = {
 MAIN_ARMS = [
     "Tan",
     "D + PW",
-    "Emb.",
-    "D + BT",
     "Dr + PW",
+    "Emb.",
     "Dr + BT",
+    "D + BT",
     "P + PW",
     "P + BT",
     "S + PW",
+    "L + PW",
     "#words",
+    "H + PW",
     "Zero--shot",
 ]
 
@@ -74,15 +76,24 @@ ARM_ORDER = [
     "P + BT",
     "POS (full)",
     "S + PW",
+    "L + PW",
     "#words",
+    "H + PW",
     "Zero--shot",
+    "H-native",
+    "H-act",
 ]
+
+#: Arms of the external discovery baselines (HypotheSAEs, LLooM), refitted by step 22 and read
+#: from results/hypothesaes/predict.json.
+BASELINE_ARMS = ["L + PW", "H + PW", "H-native", "H-act"]
 
 #: How the paper typesets an arm name.
 ARM_TEX = {
     "Dr + PW": r"D$_{\mathrm{r}}$ + PW",
     "Dr + BT": r"D$_{\mathrm{r}}$ + BT",
     "#words": r"\#words",
+    "Zero--shot": "Zero-shot",
 }
 
 

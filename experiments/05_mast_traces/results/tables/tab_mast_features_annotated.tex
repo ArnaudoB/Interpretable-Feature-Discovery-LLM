@@ -1,0 +1,42 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.25\linewidth} X@{}}
+\toprule
+Feature & Definition \\
+\midrule
+Quantitative Modeling & Whether the execution translates the problem into the correct variables, equations, quantitative relationships, and decomposition before computing. \\
+Diagnostic Accuracy & Whether the execution identifies the true failure mechanism or bug cause rather than a wrong or vague explanation. \\
+Reasoning Coherence & Whether the reasoning, plans, and conclusions stay internally consistent and stable across the trace. \\
+Localization and Targeting & Whether the execution finds and works on the correct file, function, code path, component, or failure locus. \\
+Codebase Grounding & Whether the reasoning and proposed changes stay anchored to the actual repository structure, APIs, and implementation state instead of hallucinating code or ungrounded edits. \\
+Verification Follow-Through & Whether the execution actually carries out verification and validation steps to check that the solution works. \\
+Fix Alignment & Whether the chosen remedy matches the underlying bug, required behavior, and semantics of the system. \\
+Verification Fidelity & Whether the verification or reproduction actually exercises the intended behavior or failure in a relevant, realistic, and decisive way. \\
+Problem Interpretation & Whether the system correctly understands the task statement's meaning, constraints, semantics, time structure, and which details are relevant. \\
+Evidence Grounding & Whether diagnoses, answers, and fixes are justified by the observed evidence and trace rather than speculation or fabricated support. \\
+Final Correctness & Whether the execution ultimately reaches the correct final answer or successful task outcome. \\
+Convergence and Completion & Whether the process makes forward progress, recovers, converges, and finishes with a concrete answer or implementable resolution rather than looping or stalling. \\
+Unsupported Assumptions & Whether the reasoning invents missing facts, premises, values, or timelines that are not given by the task or evidence. \\
+Calculation Accuracy & Whether the arithmetic or algebra is carried out correctly once the setup has been chosen. \\
+Answer Targeting & Whether the final response gives the specific quantity or output the task asked for rather than a related intermediate or different result. \\
+Unsupported Closure & Whether the execution prematurely or overconfidently declares success or resolution without sufficient support. \\
+Execution Focus & Whether the run proceeds directly and efficiently on-task rather than getting lost in detours, unnecessary complexity, or unfocused tooling. \\
+Scope Control & Whether the intervention stays narrowly focused on the necessary change instead of drifting, overreaching, or overengineering. \\
+Edit Quality & Whether code modifications are coherent, structurally valid, applicable, and runtime-safe as edits. \\
+Result Interpretation & Whether the system correctly reads runtime or tool outputs and keeps its claims about outcomes consistent with those results. \\
+Output Format and Exactness & Whether the final answer is presented in the required form, precision, exactness, and formatting. \\
+Environment and Tool Hygiene & Whether failures arise from environment, setup, tool-invocation, or avoidable execution problems rather than the substantive reasoning itself. \\
+Sanity Checking & Whether the system checks intermediate or final results for plausibility and consistency with the problem conditions before committing to them. \\
+State Tracking & Whether the execution accurately tracks what has been changed or verified during the run. \\
+\midrule
+Other & Catch-all for idiosyncratic, meta-level, or style distinctions that do not clearly recur as the same evaluation construct as other groups. \\
+\midrule
+Plan coherence & This captures how consistently the agent follows one workable approach versus wandering through conflicting implementations and assumptions. \\
+Relevance filtering & This captures whether the execution cleanly separates the asked-for quantity from distracting extra details in the prompt. \\
+Hallucinated evidence & This captures whether the execution invents repository facts, commits, or investigations that are not grounded in the actual trace. \\
+\bottomrule
+\end{tabularx}
+\caption{Features found by our pipeline on the 54 MAST traces annotated by the researchers (26 AG2, 28 HyperAgent; 1,080 pairwise comparisons; taxonomy over the dimensions cited at least twice). All 28 features of the taxonomy are listed with the definitions it gave, most cited first. ``Other'' is the taxonomy's catch-all. The last three are single dimensions the taxonomy left unplaced, shown with the judge's own description.}
+\label{tab:reb-mast-features-annotated}
+\end{table}

@@ -164,6 +164,47 @@ def radar_axes(corpus: str, min_judges: int = 1, max_axes: int = MAX_AXES):
     return axes[:max_axes], total
 
 
+#: Angular offset (radians) between judges' absent markers on the same axis.
+ABSENT_OFFSET = 0.06
+ABSENT_LABEL = "construct absent for that judge (not a zero)"
+
+
+def absent_legend_handle(grey):
+    """Legend proxy for an absent construct: a cross on a dotted segment."""
+    from matplotlib.lines import Line2D
+
+    return Line2D([], [], color=grey, lw=0.7, ls=":", marker="x", ms=5, mew=1.2)
+
+
+def draw_outline_and_absent(
+    ax, ang, raw, v, lo, color, label, ji, n_judges, lw, offset=ABSENT_OFFSET
+):
+    """One judge's polygon outline and its absent-construct markers.
+
+    Segments between two measured vertices are solid; a segment touching an absent vertex is
+    dotted and thinner, so the dip to the floor does not read as a measurement. Absent vertices
+    get a cross (an open circle on the floor reads as a small value) offset by a judge-specific
+    angle, so crosses of different judges on the same axis never overlap.
+    """
+    ax.plot([], [], color=color, lw=lw, label=label)  # legend proxy
+    n = len(ang)
+    for i in range(n):
+        k = (i + 1) % n
+        a1, a2 = ang[i], ang[k] if k else ang[0] + 2 * np.pi
+        both = raw[i] is not None and raw[k] is not None
+        ax.plot(
+            [a1, a2],
+            [v[i], v[k]],
+            color=color,
+            zorder=3,
+            **({"lw": lw} if both else {"lw": 0.7, "ls": ":"}),
+        )
+    off = (ji - (n_judges - 1) / 2) * offset
+    absent = [(a_ + off, lo) for a_, x in zip(ang, raw) if x is None]
+    if absent:
+        ax.scatter(*zip(*absent), s=30, marker="x", color=color, lw=1.2, zorder=7)
+
+
 def draw_radar(
     ax, axes, order, colors, *, panel_label=None, z=Z95, grey="#7F7F7F", wrap=12, label_size=7.0
 ):
@@ -183,16 +224,11 @@ def draw_radar(
     # origin; the floor VALUE stays at lo.
     ax.set_ylim(lo - 0.12 * (hi - lo), hi)
 
-    for j in order:
+    for ji, j in enumerate(order):
         raw = series[j]
         v = [lo if x is None else x for x in raw]
-        ax.plot(closed, v + v[:1], color=colors[j], lw=1.1, label=j, zorder=3)
+        draw_outline_and_absent(ax, ang, raw, v, lo, colors[j], j, ji, len(order), lw=1.1)
         ax.fill(closed, v + v[:1], color=colors[j], alpha=0.08, zorder=2)
-        absent = [(a_, lo) for a_, x in zip(ang, raw) if x is None]
-        if absent:
-            ax.scatter(
-                *zip(*absent), s=14, facecolors="none", edgecolors=colors[j], lw=0.9, zorder=4
-            )
         cap = 0.035 * 2 * np.pi / max(n, 1)
         for a_, x, e in zip(ang, raw, errs[j]):
             if x is None or e is None or not np.isfinite(e):

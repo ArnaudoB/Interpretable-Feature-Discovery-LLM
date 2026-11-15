@@ -1,0 +1,20 @@
+feature,definition,kind,citations,n_dimensions,new_in_placement
+Verification discipline,"Whether the execution actually checks its claims, interprets outcomes correctly, and avoids declaring success or completion without trustworthy evidence.",taxonomy,3282,276,False
+Root-cause diagnosis,Whether the system correctly identifies the underlying failure mechanism and forms a sound diagnosis before acting.,taxonomy,2450,236,False
+Fix correctness,Whether the proposed remedy is technically appropriate and behaviorally aligned with the actual bug and intended semantics.,taxonomy,2112,167,False
+Consistency and convergence,"Whether reasoning, state tracking, diagnosis, and revisions remain internally consistent and converge rather than oscillating, contradicting themselves, or thrashing.",taxonomy,2111,157,False
+Evidence grounding,"Whether reasoning and actions stay anchored to actual prompt, repository, and trace evidence rather than hallucinating code, APIs, files, causes, or results.",taxonomy,2005,249,False
+Target localization,"Whether the system finds and intervenes in the correct file, function, component, layer, or code path responsible for the bug.",taxonomy,1944,236,False
+Progress and completion,"Whether the run substantively engages, makes forward progress, and reaches a concrete actionable endpoint rather than stalling or stopping short.",taxonomy,1375,150,False
+Focus,"Whether the investigation stays centered on relevant evidence and the main task instead of drifting into side quests, detours, or noisy exploration.",taxonomy,1242,86,False
+Edit execution,"Whether the system can turn its plan into clean, syntactically valid, well-integrated code changes without patching breakage or collateral damage.",taxonomy,953,102,False
+Scope control,"Whether the system keeps the intervention minimal and proportionate rather than broadening into invasive, overengineered, or overly generalized changes.",taxonomy,736,88,False
+Environment handling,"Whether the system correctly manages the runtime, project, test, path, dependency, and execution context needed to proceed.",taxonomy,671,89,False
+Validation quality,"Whether the reproduction, tests, and validation strategy are realistic, relevant, and directly exercise the reported failure mode.",taxonomy,659,71,False
+Task alignment,"Whether the execution stays aligned with the requested question, deliverable, specification, or in-repo fix rather than substituting another target, artifact, or workaround.",taxonomy,554,102,False
+Assumption discipline,Whether the system respects missing information and explicit constraints instead of inventing premises or unsupported derivations to force an answer.,taxonomy,505,71,False
+Problem formulation,Whether the system correctly interprets the task statement and formulates the right mathematical or logical setup before solving.,taxonomy,466,61,False
+Tool use,"Whether the system uses available search, edit, and execution tools competently and adapts to tool failures without derailing the workflow.",taxonomy,407,69,False
+Calculation correctness,Whether the system executes the calculation or computation correctly and reaches the right substantive result once the setup is fixed.,taxonomy,307,29,False
+Output format and exactness,"Whether the final answer or artifact is presented in the required format, precision, or exact form.",taxonomy,115,22,False
+Other,"Catch-all for dimensions that are genuinely idiosyncratic, highly task-specific, or meta-comparative rather than recurring general constructs.",catch-all,162,29,False
